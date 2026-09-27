@@ -1,0 +1,5 @@
+interface:
+  display_name: "载恩商务公众号文章"
+  short_description: "载恩商务在公众号、知乎、百家号、头条的文章撰写、排版、封面与配图规范"
+  brand_color: "#021EAA"
+  default_prompt: "Use $zien-wechat-article to write, typeset and lay out this 载恩商务 WeChat article, including its cover."

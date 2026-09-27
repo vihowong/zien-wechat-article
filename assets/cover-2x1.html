@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>载恩商务 · 封面 1276×544</title>
+<style>
+  /* 公众号分享大图。渲染命令：
+     python scripts/render_html.py cover-2x1.html out.png --width 1276 --height 544
+     三种背景模式：body.mode-photo（实拍+金色罩，默认）/ mode-clean（实拍本色）/ mode-yellow（满黄+建筑叠印）
+     替换文字时保持字号与安全区：左侧文字区从 5% 起、宽度不超过 55%，上下留白各 8%。 */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 1276px; height: 544px; overflow: hidden; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  .canvas { position: relative; width: 1276px; height: 544px; background-color: #E8D91B; }
+
+  /* ① 实拍 + 金色罩（历史文章 1 的做法） */
+  body.mode-photo .bg { position: absolute; inset: 0; background: #CFC7BC url("bg-photo.jpg") center/cover no-repeat; }
+  body.mode-photo .scrim { position: absolute; inset: 0; background: linear-gradient(100deg, rgba(249,228,128,.94) 0%, rgba(242,201,76,.62) 55%, rgba(232,217,27,.35) 100%); }
+
+  /* ② 实拍本色（历史文章 2 的做法）：换掉 .bg 的图片，scrim 保持为浅色提亮 */
+  body.mode-clean .bg { position: absolute; inset: 0; background: #D9DCD9 url("bg-photo.jpg") center/cover no-repeat; }
+  body.mode-clean .scrim { position: absolute; inset: 0; background: linear-gradient(100deg, rgba(255,255,255,.72) 0%, rgba(255,255,255,.25) 60%, rgba(255,255,255,0) 100%); }
+
+  /* ③ 满黄 + 同色叠印（历史文章 3 的做法） */
+  body.mode-yellow .bg { position: absolute; inset: 0; background-color: #E8D91B; }
+  body.mode-yellow .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat; mix-blend-mode: multiply; opacity: .18; }
+  body.mode-yellow .scrim { display: none; }
+
+  /* ④ 深底 + 荧光黄（D 家族：强结论、风险提示、监管类选题） */
+  body.mode-dark .bg { position: absolute; inset: 0; background-color: #0B1C36; }
+  body.mode-dark .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;
+                          mix-blend-mode: luminosity; opacity: .22; }
+  body.mode-dark .scrim { display: none; }
+
+  /* ⑤ 冷调实拍（C 家族：安静的蓝灰调，适合准则／研究类选题） */
+  body.mode-cold .bg { position: absolute; inset: 0; background-color: #1B2E44; }
+  body.mode-cold .bgimg { position: absolute; inset: 0; background: url("bg-photo.jpg") center/cover no-repeat;
+                          mix-blend-mode: luminosity; opacity: .40; }
+  body.mode-cold .scrim { position: absolute; inset: 0;
+                          background: linear-gradient(100deg, rgba(15,25,38,.78) 0%, rgba(15,25,38,.42) 55%, rgba(15,25,38,.05) 100%); }
+
+  /* ⑥ 浅底 + 墨蓝标题（E 家族：最"文档感"，适合准则／研究／年度盘点） */
+  body.mode-light .bg { position: absolute; inset: 0; background-color: #F5F6F8; }
+  body.mode-light .bgimg { display: none; }
+  body.mode-light .scrim { display: none; }
+
+  .logo { position: absolute; left: 5%; top: 8%; height: 6%; }
+  .zh-title { position: absolute; left: 5%; top: 21%; width: 58%; font-size: 48px; font-weight: 800; line-height: 1.22; letter-spacing: .01em; color: #FFFFFF; }
+  .zh-sub { display: block; margin-top: 6px; font-size: 30px; font-weight: 400; }
+  .en-title { position: absolute; right: 5%; top: 13%; max-width: 42%; text-align: right; font-size: 21px; font-weight: 400; line-height: 1.4; color: rgba(255,255,255,.95); }
+  .points { position: absolute; left: 5%; top: 46%; font-size: 17px; line-height: 1.9; color: #FFFFFF; }
+  .points i { display: inline-block; width: 1.5em; font-style: normal; }
+  .points em { font-style: normal; margin-left: 14px; font-size: 11px; letter-spacing: .06em; opacity: .8; }
+  .foot-en { position: absolute; left: 3%; bottom: 6%; font-size: 11px; line-height: 1.45; letter-spacing: .04em; color: rgba(255,255,255,.85); }
+  .rule { position: absolute; left: 3%; right: 3%; bottom: 4.5%; height: 2px; background: #F5D400; }
+  .tri { position: absolute; width: 0; height: 0; border-top: 16px solid transparent; border-bottom: 16px solid transparent; border-left: 26px solid #F5D400; }
+
+  /* 深色文字模式（满黄底 / 浅色实拍底） */
+  body.mode-yellow .zh-title, body.mode-yellow .zh-sub, body.mode-yellow .en-title,
+  body.mode-yellow .points, body.mode-yellow .foot-en { color: #1A1A1A; }
+  body.mode-dark .zh-title, body.mode-dark .zh-sub { color: #E8D91B; }
+  body.mode-dark .en-title { color: rgba(255,255,255,.88); }
+  body.mode-dark .points { color: rgba(255,255,255,.92); }
+  body.mode-dark .foot-en { color: rgba(255,255,255,.6); }
+  body.mode-cold .zh-title, body.mode-cold .zh-sub { color: #FFFFFF; }
+  body.mode-cold .en-title { color: rgba(255,255,255,.82); }
+  body.mode-cold .points { color: rgba(255,255,255,.9); }
+  body.mode-cold .foot-en { color: rgba(255,255,255,.55); }
+  body.mode-cold .rule { background: #8FB3D9; }
+  body.mode-light .zh-title, body.mode-light .zh-sub { color: #0B1C36; }
+  body.mode-light .en-title { color: rgba(11,28,54,.72); }
+  body.mode-light .points { color: rgba(11,28,54,.85); }
+  body.mode-light .foot-en { color: rgba(11,28,54,.55); }
+  body.mode-light .rule { background: #021EAA; }
+  body.mode-clean .zh-title, body.mode-clean .zh-sub { color: #0B1C36; }
+  body.mode-clean .en-title, body.mode-clean .points { color: #0B1C36; }
+  /* 满黄底的英文重影（历史文章 3 的纹理做法） */
+  body.mode-yellow .en-title { top: 46%; right: auto; left: 5%; text-align: left; font-size: 44px; font-weight: 800; line-height: 1.15; color: rgba(26,26,26,.28); max-width: 62%; }
+</style>
+</head>
+<body class="mode-photo">
+  <div class="canvas">
+    <div class="bg"></div>
+    <div class="bgimg"></div>
+    <div class="scrim"></div>
+
+    <!-- logo：深底用反白版，浅底换成 logo-zaien.png -->
+    <img class="logo" src="logo-zaien-reverse.png" alt="ZIEN">
+
+    <!-- 中文主标题 ≤14 字、最多两行；副标题 ≤12 字 -->
+    <div class="zh-title">香港公司开户如何选择？<span class="zh-sub">新老香港公司开户分析</span></div>
+
+    <!-- 英文对照：用账号固定译法 -->
+    <div class="en-title">Opening a Hong Kong bank company account</div>
+
+    <!-- ④ 要点只在文章本身是清单/对比结构时保留，否则整块删掉 -->
+    <div class="points">
+      <div><i>①</i>老香港公司＋关联公司<em>OLD + ASSOCIATED</em></div>
+      <div><i>②</i>新香港公司＋关联公司<em>NEW + ASSOCIATED</em></div>
+      <div><i>③</i>只有老香港公司<em>OLD COMPANY ONLY</em></div>
+      <div><i>④</i>只有新香港公司<em>NEW COMPANY ONLY</em></div>
+    </div>
+
+    <div class="foot-en">HOW TO CHOOSE A HONG KONG COMPANY ACCOUNT?<br>ANALYSIS OF NEW AND OLD HONG KONG COMPANY<br>ACCOUNT OPENING</div>
+    <!-- 右侧中区（right:6%; top:35%; width:40%; height:50%）是账号习惯放主视觉的位置：
+         历史封面这里放蓝色渐变圆 + 环绕的银行徽标圆片。徽标只能用已核实、有权使用的素材，
+         没有素材时留白或换成品牌图形，不要在 AI 生成图里画银行 logo。 -->
+    <div class="tri" style="right: 6%; top: 40%;"></div>
+    <div class="rule"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>载恩商务 · 方图 543×544</title>
+<style>
+  /* 公众号分享方图。必须单独排版并保留中文标题，不要把 2.35:1 大图裁一刀当成方图。
+     渲染命令：python scripts/render_html.py cover-1x1.html out-square.png --width 543 --height 544 */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 543px; height: 544px; overflow: hidden; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  .canvas { position: relative; width: 543px; height: 544px; background-color: #E8D91B; }
+
+  body.mode-photo .bg { position: absolute; inset: 0; background: #CFC7BC url("bg-photo.jpg") center/cover no-repeat; }
+  body.mode-photo .scrim { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(249,228,128,.94) 0%, rgba(242,201,76,.72) 60%, rgba(232,217,27,.6) 100%); }
+  body.mode-clean .bg { position: absolute; inset: 0; background: #D9DCD9 url("bg-photo.jpg") center/cover no-repeat; }
+  body.mode-clean .scrim { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(255,255,255,.75) 0%, rgba(255,255,255,.3) 70%, rgba(255,255,255,0) 100%); }
+  body.mode-yellow .bg { position: absolute; inset: 0; background-color: #E8D91B; }
+  body.mode-yellow .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat; mix-blend-mode: multiply; opacity: .18; }
+  body.mode-yellow .scrim { display: none; }
+
+  /* 深底 + 荧光黄（D 家族） */
+  body.mode-dark .bg { position: absolute; inset: 0; background-color: #0B1C36; }
+  body.mode-dark .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;
+                          mix-blend-mode: luminosity; opacity: .22; }
+  body.mode-dark .scrim { display: none; }
+
+  /* 冷调实拍（C 家族） */
+  body.mode-cold .bg { position: absolute; inset: 0; background-color: #1B2E44; }
+  body.mode-cold .bgimg { position: absolute; inset: 0; background: url("bg-photo.jpg") center/cover no-repeat;
+                          mix-blend-mode: luminosity; opacity: .40; }
+  body.mode-cold .scrim { position: absolute; inset: 0;
+                          background: linear-gradient(160deg, rgba(15,25,38,.75) 0%, rgba(15,25,38,.42) 60%, rgba(15,25,38,.1) 100%); }
+
+  /* 浅底 + 墨蓝标题（E 家族） */
+  body.mode-light .bg { position: absolute; inset: 0; background-color: #F5F6F8; }
+  body.mode-light .bgimg { display: none; }
+  body.mode-light .scrim { display: none; }
+
+  .logo { position: absolute; left: 6%; top: 6.5%; height: 4%; }
+  .zh-title { position: absolute; left: 6%; top: 30%; width: 84%; font-size: 38px; font-weight: 800; line-height: 1.25; color: #FFFFFF; }
+  .zh-sub { display: block; margin-top: 6px; font-size: 22px; font-weight: 400; }
+  .en-title { position: absolute; left: 6%; top: 21%; width: 84%; font-size: 15px; line-height: 1.4; color: rgba(255,255,255,.95); }
+  .foot-en { position: absolute; left: 6%; bottom: 7%; font-size: 10px; line-height: 1.5; color: rgba(255,255,255,.85); }
+  .rule { position: absolute; left: 6%; right: 6%; bottom: 4.5%; height: 2px; background: #F5D400; }
+
+  body.mode-yellow .zh-title, body.mode-yellow .zh-sub, body.mode-yellow .en-title, body.mode-yellow .foot-en { color: #1A1A1A; }
+  body.mode-dark .zh-title, body.mode-dark .zh-sub { color: #E8D91B; }
+  body.mode-dark .en-title, body.mode-dark .foot-en { color: rgba(255,255,255,.8); }
+  body.mode-cold .zh-title, body.mode-cold .zh-sub { color: #FFFFFF; }
+  body.mode-cold .en-title, body.mode-cold .foot-en { color: rgba(255,255,255,.8); }
+  body.mode-cold .rule { background: #8FB3D9; }
+  body.mode-light .zh-title, body.mode-light .zh-sub { color: #0B1C36; }
+  body.mode-light .en-title, body.mode-light .foot-en { color: rgba(11,28,54,.72); }
+  body.mode-light .rule { background: #021EAA; }
+  body.mode-clean .zh-title, body.mode-clean .zh-sub, body.mode-clean .en-title, body.mode-clean .foot-en { color: #0B1C36; }
+</style>
+</head>
+<body class="mode-photo">
+  <div class="canvas">
+    <div class="bg"></div>
+    <div class="bgimg"></div>
+    <div class="scrim"></div>
+    <img class="logo" src="logo-zaien-reverse.png" alt="ZIEN">
+    <div class="en-title">Opening a Hong Kong bank company account</div>
+    <div class="zh-title">香港公司开户如何选择？<span class="zh-sub">新老香港公司开户分析</span></div>
+    <div class="foot-en">HOW TO CHOOSE A HONG KONG COMPANY ACCOUNT?</div>
+    <div class="rule"></div>
+  </div>
+</body>
+</html>

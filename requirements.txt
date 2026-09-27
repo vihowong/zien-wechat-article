@@ -1,0 +1,9 @@
+# audit_article.py / crawl_account.py 需要
+lxml>=5.0
+
+# summarize_corpus.py 需要（封面拼图、图片尺寸统计）
+Pillow>=10.0
+
+# 可选：render_html.py 在没有 Chrome / Edge 时的兜底渲染
+# 装完还要跑一次 python -m playwright install chromium
+playwright>=1.40
