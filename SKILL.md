@@ -2,7 +2,7 @@
 name: zien-wechat-article
 description: 撰写、编辑、排版载恩商务（ZIEN）在微信公众号、知乎、百家号、今日头条的文章，产出与账号风格一致的标题、封面与配图。用于写稿改稿、起标题、做封面、图文配图、排版，以及发布前自检与多平台分发。海报、社媒图与短视频请改用 zien-visual-system。
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   updated: "2026-09-30"
   maintainer: "载恩国际商务（ZIEN）"
   brand_color: "#021EAA"
