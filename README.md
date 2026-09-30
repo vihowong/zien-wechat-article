@@ -1,6 +1,6 @@
 # zien-wechat-article
 
-载恩商务（ZIEN）的公众号文章技能。把一篇文章从选题做到能发出去：**撰写 → 排版 → 配图 → 封面 → 自检 → 交付**。
+载恩商务（ZIEN）的公众号文章技能。把一篇文章从选题做到能发出去：**撰写 → 原创度自检 → 排版 → 配图 → 封面 → 自检 → 交付**。
 
 一次成稿，四平台分发：微信公众号（正文样式生效）、知乎、百家号、今日头条（同稿分发，样式由平台渲染，跨平台的一致性由图片承担）。
 
@@ -33,6 +33,7 @@ Windows 默认路径：`C:\Users\<你>\.codex\skills\zien-wechat-article`。
 | 警示红 | `#FF2941`，只做边框或底色，不做文字色 |
 | 封面尺寸 | 1276×544（2.35:1）＋ 543×544（1:1），方图单独排版 |
 | 正文配图 | 1.9:1、居中、圆角 8px，每 250–350 字一张 |
+| 色彩基调 | 基调可多（浅底 / 深底 / 品牌蓝底轮转），色值只能出自品牌色域 |
 | 结尾三件套 | 免责声明 → 往期推荐（5–6 条）→ 平台引导 |
 | 交付格式 | 发布稿完整版 Markdown；公众号另出内联样式 HTML |
 | 项目路径 | `F:\文章\<栏目>\<YYYY-MM-DD>_<主题关键词>\`，一个项目一个文件夹 |
@@ -55,6 +56,7 @@ zien-wechat-article/
 │   ├── new_project.py           建项目目录（默认 F:\文章）
 │   ├── md_to_wechat_html.py     Markdown 排版稿 → 公众号内联样式 HTML
 │   ├── audit_article.py         排版体检（字号 / 段距 / 图片比例 / 结尾三件套）
+│   ├── check_originality.py     原创度检测（发布稿 vs 参考原文的连续重合字串）
 │   ├── render_html.py           HTML → PNG（封面、示意图、版式预览）
 │   ├── crawl_account.py         抓取账号语料
 │   └── summarize_corpus.py      全站统计与封面拼图
@@ -82,10 +84,26 @@ python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html
 # 3. 体检（也可以直接传已发布文章的链接）
 python scripts/audit_article.py 公众号粘贴版.html
 
-# 4. 出封面
+# 4. 有参考原文时，先做原创度检测
+python scripts/check_originality.py 发布稿.md 原文.txt
+
+# 5. 出封面
 python scripts/render_html.py assets/cover-2x1.html 封面/大图.png --width 1276 --height 544
 python scripts/render_html.py assets/cover-1x1.html 封面/方图.png --width 543 --height 544
 ```
+
+## 平台内容规则
+
+公众号把下面四类判为低创作度、不适合推荐，技能里对应了硬性做法：
+
+| 平台判定 | 技能里的做法 |
+| --- | --- |
+| 同质化内容 | 同一选题 30 天内不重复，每篇至少带 1 个新数据或新判断 |
+| 搬运、抄袭、洗稿 | 外部资料只当线索；交付前跑 `check_originality.py`，16 字窗口实质重合 ≤3 处才算 PASS |
+| 信息量不足 | 每篇至少 3 个可核验的数字或规则节点，标注来源与日期 |
+| 低价值 AIGC 内容 | AI 只做查证、改写、排版、出图；选题、结构、观点由人给出 |
+
+改写与洗稿的分界线：洗稿保留别人的结构与信息顺序、只换词；改写留下事实、换掉组织方式与切入角度。
 
 ## 版权
 

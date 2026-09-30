@@ -2,8 +2,8 @@
 name: zien-wechat-article
 description: 撰写、编辑、排版载恩商务（ZIEN）在微信公众号、知乎、百家号、今日头条的文章，产出与账号风格一致的标题、封面与配图。用于写稿改稿、起标题、做封面、图文配图、排版，以及发布前自检与多平台分发。海报、社媒图与短视频请改用 zien-visual-system。
 metadata:
-  version: "1.1.0"
-  updated: "2026-09-27"
+  version: "1.2.0"
+  updated: "2026-09-30"
   maintainer: "载恩国际商务（ZIEN）"
   brand_color: "#021EAA"
 ---
@@ -28,12 +28,15 @@ metadata:
 | 警示红 | `#FF2941`，只做边框或底色，不做文字色 | 3.72:1，够不上正文 4.5:1 门槛 |
 | 链接色 | 平台默认 `#576B95`，不要用品牌蓝 | 让读者分得清"重点"和"可点" |
 | 封面尺寸 | 1276×544（2.35:1）＋ 543×544（1:1），两张都要，方图单独排版 | 方图靠裁图会丢掉中文标题 |
+| 色彩基调 | 只能从品牌色域取：品牌蓝 `#021EAA`、品牌黄 `#E8D91B`、墨蓝 `#0B1C36`、纸白 `#F5F6F8`、实拍灰调。同篇可用多种基调轮转 | 基调可以换，色值不能换——出了这个色域就不是载恩 |
 | 正文配图 | 1.9:1、居中、圆角 8px、每 250–350 字一张 | 跨平台一致性由图片承担 |
 | 结尾三件套 | 免责声明 → 往期推荐（5–6 条）→ 平台引导 | 缺任何一项，老读者的入口就断了 |
 | 交付格式 | 发布稿完整版 Markdown；公众号另出内联样式 HTML | 用户 2026-09 指定 |
 | 项目路径 | `F:\文章\<栏目>\<YYYY-MM-DD>_<主题关键词>\` | 用户 2026-09 指定，全局生效 |
 
-**可以随内容演进的部分**：文章类型的结构模板、封面家族的选择（同月不超过两个）、配图种类、参考来源、标题公式与语料清单。
+**可以随内容演进的部分**：文章类型的结构模板、封面与配图的色彩基调搭配、版式与图形语言、配图种类、参考来源、标题公式与语料清单。
+
+**画面色彩的尺度**：封面和配图允许在品牌色域内使用多种基调。单篇可以用「浅底 / 深底 / 品牌色底」交替制造阅读节奏，也可以为某个题材换一套更强的商务调性——渐变底、色块分层、大留白对比、实拍叠色都可以用。要守住的是色值本身与品牌色的辨识度，不是"同一个月只能用一个家族"。
 
 判断标准很简单：改的是"讲什么、怎么讲"，属于可演进层；改的是"看到什么颜色、什么字号、什么尺寸"，属于契约层，要先问品牌方。
 
@@ -48,6 +51,28 @@ metadata:
 5. **自检与交付**：`python scripts/audit_article.py 公众号粘贴版.html` 修到没有 FAIL，交付 `发布稿.md`。
 
 素材没到齐时先把结构和图片位定下来，数字位置先留空——不要为了凑字数编数据。
+
+## 平台内容规则：不要写成低创作度内容
+
+公众号的推荐机制鼓励有信息增量的内容。下面四类会被判定为低创作度、不适合推荐，每一篇交付前都要逐条对照。
+
+| 平台判定 | 具体表现 | 我们的硬性做法 |
+| --- | --- | --- |
+| 同质化内容 | 频繁发布高度相似内容，缺乏信息增量 | 同一选题 30 天内不重复；每篇至少带 1 个上篇没有的新数据、新规则节点或新判断；系列化是升级，不是复制 |
+| 搬运、抄袭、洗稿 | 大篇幅引用他人创作内容，或重复发布同一内容 | 外部资料只当线索。改写必须换结构、换表达；交付前跑 `scripts/check_originality.py` |
+| 信息量不足 | 无法为用户提供有效价值 | 每篇至少 3 个可核验的数字或规则节点，全部标注来源与日期；没有出处的数据宁可删掉 |
+| 低价值 AIGC 内容 | 直接生成、批量制造低信息量内容 | AI 只做辅助：查证、改写、排版、出图。选题判断、结构设计、结论观点由人给出 |
+
+**"改写"与"洗稿"的分界线**：洗稿是保留别人的结构与信息顺序、只换词；改写是留下事实、换掉组织方式与切入角度。判断方法是把两篇放在一起看——读者会不会觉得这是同一篇的两个版本。如果会，就是后者。
+
+原创度自检：
+
+```bash
+python scripts/check_originality.py 发布稿.md 原文.txt
+python scripts/check_originality.py 发布稿.md https://example.com/article
+```
+
+16 字窗口下的实质重合片段 0–3 处才算 PASS；4–8 处要回去把那几段整段重写；9 处以上说明还贴着原文。专有名词与固定译名（如"责任方（Responsible Party）"）不计入。
 
 ## 项目存放规则（硬性）
 
@@ -97,15 +122,16 @@ F:\文章\
 
 ## 主流程
 
-1. **定位**：判断文章类型（账户开户 / 银行机构 / 支付工具 / 税务合规 / 公司文件 / 清单对比），选对应结构模板。
+1. **定位**：判断文章类型（账户开户 / 银行机构 / 支付工具 / 税务合规 / 公司文件 / 清单对比），选对应结构模板。先确认这个选题近 30 天没发过，并写下本篇要提供的 3 个新增信息点。
 2. **标题**：按 [references/titles-and-covers.md](references/titles-and-covers.md) 的公式出 3 个候选，再用自检表定稿。
 3. **大纲**：用 [references/writing.md](references/writing.md) 的结构模板，先定 3–6 个小标题，再填内容。
 4. **撰文**：段落 50–60 字、单段 ≤4 行（手机）、每 250–350 字一张图；术语首次出现给英文缩写。
-5. **配图**：按 [references/images.md](references/images.md) 选图种、比例与图注。
-6. **排版**：按 [references/typesetting.md](references/typesetting.md) 的规格表写成 Markdown 排版稿（格式见 [references/platforms.md](references/platforms.md)）；需要 HTML 起稿时用 `assets/article-template.html`。
-7. **封面**：用 `assets/cover-2x1.html` 与 `assets/cover-1x1.html` 各出一张（1276×544 与 543×544），文案核对见 titles-and-covers。
-8. **自检**：`python scripts/audit_article.py <草稿.html 或 文章链接>`，在有 FAIL 时修到达标。
-9. **交付**：按 [references/platforms.md](references/platforms.md) 的格式导出**发布稿完整版 Markdown**（一份文件含发布信息 + 正文 + 图片 + 结尾模块）；公众号需要粘贴版时再跑 `python scripts/md_to_wechat_html.py <发布稿.md> <输出.html>`。
+5. **原创度自检**（有参考原文时）：`python scripts/check_originality.py 发布稿.md 原文.txt`，结论为 PASS 再往下走；WARN 就把列出的段落整段重写。
+6. **配图**：按 [references/images.md](references/images.md) 选图种、比例、色彩基调与图注。
+7. **排版**：按 [references/typesetting.md](references/typesetting.md) 的规格表写成 Markdown 排版稿（格式见 [references/platforms.md](references/platforms.md)）；需要 HTML 起稿时用 `assets/article-template.html`。
+8. **封面**：用 `assets/cover-2x1.html` 与 `assets/cover-1x1.html` 各出一张（1276×544 与 543×544），基调按 titles-and-covers 的色域规则选，文案核对见同篇。
+9. **自检**：`python scripts/audit_article.py <草稿.html 或 文章链接>`，在有 FAIL 时修到达标。
+10. **交付**：按 [references/platforms.md](references/platforms.md) 的格式导出**发布稿完整版 Markdown**（一份文件含发布信息 + 正文 + 图片 + 结尾模块）；公众号需要粘贴版时再跑 `python scripts/md_to_wechat_html.py <发布稿.md> <输出.html>`。
 
 ## 品牌速查
 
@@ -121,7 +147,8 @@ F:\文章\
 | 正文字体 | 平台默认（PingFang SC / 系统黑体栈），不指定特殊字体 |
 | 正文规格 | **14.5px** / 行高 1.8 / 字距 0.02em / 段距 20px / 两端对齐 |
 | 封面尺寸 | 大图 1276×544（2.35:1）＋ 方图 543×544（1:1），两张都要 |
-| 封面家族（实测六族） | A 满黄+建筑叠印（默认）/ B 实拍+金色罩（默认）/ C 冷调实拍 / D 深底+荧光黄 / E 浅底深字 / F 机构专色；同月保持一致 |
+| 封面基调（色域内可多选） | 浅底深字 / 深底荧光黄 / 满黄+建筑叠印 / 实拍+金色罩 / 冷调实拍 / 品牌蓝渐变 / 双栏实拍拼贴；同篇可多基调轮转，相邻两条不重复 |
+| 正文配图基调 | 浅底白／深底墨蓝／品牌蓝底 三档轮转，相邻两图底色不重复；深底图用反白 logo |
 | 正文配图 | 统一 1.9:1、居中、圆角 8px、每 250–350 字一张 |
 | 单篇图片体积预算 | 合计 ≤3MB（历史文章 13.14MB，是反例） |
 | 发布渠道 | 公众号（样式生效）／知乎／百家号／今日头条（样式由平台渲染，图片统一） |
@@ -130,6 +157,9 @@ F:\文章\
 ## 交付前必过
 
 - `scripts/audit_article.py` 无 FAIL：正文字号 14.5px、无 `line-height: normal`、段距统一、图片比例一致、结尾三件套齐全。
+- 有参考原文的稿子，`scripts/check_originality.py` 结论为 PASS（16 字窗口实质重合 ≤3 处）。
+- 信息增量：本篇至少 3 个可核验的新增信息点，各自标了来源与日期；与 30 天内的旧文没有重复选题。
+- 画面色彩：封面与配图的所有用色都出自品牌色域，配图相邻两图的底色不重复。
 - 封面两张图都已渲染成 PNG；**1:1 方图单独排版并保留中文标题**（历史文章 1 的方图是把大图裁一刀得到的，中文标题被裁掉了）。
 - 文案合规：无极限词、无承诺性表述、无联系方式，数据有来源。
 - Markdown 排版稿已交付，且与公众号 HTML 版同源（同一份 md 生成，不手改两份）。
@@ -146,4 +176,4 @@ F:\文章\
 | 61 篇语料清单、封面与配图谱系、逐年漂移数据 | [references/account-corpus.md](references/account-corpus.md) |
 | 起稿骨架 | `assets/article-template.html`、`assets/cover-2x1.html`、`assets/cover-1x1.html` |
 | 参考资料图 | `assets/reference-covers.jpg`（63 张封面）、`assets/reference-content-images.jpg`（55 张正文配图） |
-| 工具 | `scripts/audit_article.py`（单篇体检）、`scripts/md_to_wechat_html.py`（Markdown→公众号粘贴版）、`scripts/render_html.py`（HTML→PNG）、`scripts/crawl_account.py`（抓语料）、`scripts/summarize_corpus.py`（全站统计+封面拼图） |
+| 工具 | `scripts/audit_article.py`（排版体检）、`scripts/check_originality.py`（原创度检测）、`scripts/md_to_wechat_html.py`（Markdown→公众号粘贴版）、`scripts/render_html.py`（HTML→PNG）、`scripts/crawl_account.py`（抓语料）、`scripts/summarize_corpus.py`（全站统计+封面拼图） |
