@@ -107,14 +107,23 @@ def find_runs(mine, src, n):
 
 
 def classify(runs):
-    """把重合片段归成专有名词型与实质重合型。"""
+    """把重合片段归成专有名词型与实质重合型。
+
+    只有三种情况算专有名词，其余一律算实质重合（宁可严一点）：
+    ① 中文成分少于 4 字——纯英文名、缩写、网址；
+    ② 「中文术语＋括号英文」的标准译法，如 注册代理地址（Registered Agent Address）；
+    ③ 整段全英文。
+    中文句子即使夹带表单名（如"提交 Form 5472 并附..."），仍按实质重合计。
+    """
     terms, real = [], []
     for r in runs:
-        # 专有名词/固定译名：含括号内的英文、全大写缩写、或含数字编号
-        if re.search(r"[（(][A-Za-z][^）)]*[）)]", r) or re.search(r"[A-Z]{2,}", r):
-            terms.append(r)
-        else:
-            real.append(r)
+        cjk = re.findall(r"[\u4e00-\u9fff]", r)
+        is_term = (
+            len(cjk) < 4
+            or re.fullmatch(r"[\u4e00-\u9fff]{2,12}[（(][A-Za-z0-9 .,&/'’-]+[）)]?", r)
+            or re.fullmatch(r"[A-Za-z0-9 .,:;/_()\-（）]+", r)
+        )
+        (terms if is_term else real).append(r)
     return terms, real
 
 
