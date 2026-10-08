@@ -67,10 +67,36 @@ def main():
             f"# {topic}\n\n"
             f"- 创建日期：{args.date}\n"
             f"- 栏目：{column}\n"
-            f"- 交付物：发布稿.md（完整版 Markdown）、公众号粘贴版.html、封面/、配图/\n"
+            f"- 交付物：发布稿.md（完整版 Markdown）、标题候选.md（6–8 个候选标题）、"
+            f"公众号粘贴版.html、封面/、配图/\n"
             f"- 素材：原始文档与参考图放 素材/\n"
             f"- _工作文件：中间产物（渲染预览、QA 页面图等），可随时删\n\n"
-            f"规范见 skill：zien-wechat-article（正文 14.5px、强调色 #021EAA、段距 20px）\n",
+            f"- 排版风格：先跑 `python scripts/pick_layout.py` 拿建议，再在发布稿.md 的元信息里写一行"
+            f"`> 排版风格：L3 杂志编者按`（六套版式见 layout-styles.md）\n"
+            f"- 标题候选：正文定稿后再出（`python scripts/check_titles.py 标题候选.md`）\n\n"
+            f"规范见 skill：zien-wechat-article（正文 14.5px、强调色 #021EAA、段距 20px；"
+            f"字号与色值不随版式变化）\n",
+            encoding="utf-8",
+        )
+    title_pool = project / "标题候选.md"
+    if not title_pool.exists():
+        title_pool.write_text(
+            "# 标题候选\n\n"
+            "> 正文定稿后再填（6–8 个，覆盖 ≥4 种读者动机）。\n"
+            "> 填完跑：python scripts/check_titles.py 标题候选.md --article 发布稿.md\n"
+            "> 选定首选后，回填到 发布稿.md 元信息的「首选标题」与封面主标题。\n\n"
+            "| # | 候选标题 | 动机 | 字数 | 最适合 | 推荐分 | 说明 |\n"
+            "| --- | --- | --- | --- | --- | --- | --- |\n"
+            "| 1 |  |  |  |  |  |  |\n"
+            "| 2 |  |  |  |  |  |  |\n"
+            "| 3 |  |  |  |  |  |  |\n"
+            "| 4 |  |  |  |  |  |  |\n"
+            "| 5 |  |  |  |  |  |  |\n"
+            "| 6 |  |  |  |  |  |  |\n\n"
+            "## 平台变体\n\n"
+            "- 公众号（首选）：\n"
+            "- 知乎（提问式）：\n"
+            "- 百家号 / 今日头条（结论直给，前 12 字独立成立）：\n",
             encoding="utf-8",
         )
     print(f"已创建：{project}")

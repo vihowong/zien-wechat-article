@@ -104,6 +104,22 @@ def contrast_on_white(color):
     return round(1.05 / (l + 0.05), 2), hexc
 
 
+def contrast_pair(fg, bg):
+    """前景色对指定底色的对比度；底色未知时按白底算。"""
+    hf = to_hex(fg)
+    hb = to_hex(bg or "#ffffff")
+    if not hf or not hb:
+        return None
+    l1, l2 = lum(hf), lum(hb)
+    hi, lo = max(l1, l2), min(l1, l2)
+    return round((hi + 0.05) / (lo + 0.05), 2)
+
+
+def is_dark_bg(bg):
+    h = to_hex(bg or "")
+    return bool(h) and lum(h) < 0.5
+
+
 def to_hex(color):
     """把 rgb()/rgba()/#rgb/#rrggbb 归一成小写 #rrggbb，用于颜色合规检查。"""
     c = (color or "").strip().lower().replace(" ", "")
@@ -118,13 +134,21 @@ def to_hex(color):
 
 
 # 允许出现的文字颜色（2026-09 定稿：强调色只有 #021EAA）
+# 允许出现的文字颜色（2026-09 定稿：强调色只有 #021EAA）
 ALLOWED_TEXT_HEX = {
     "#1a1a1a",    # 正文
     "#021eaa",    # 小标题 / 句内强调 / 往期箭头（唯一强调色）
     "#353535",    # 导语
     "#6b7280",    # 图注与免责声明
+    "#0b1c36",    # 墨蓝（封面与深底家族共用的深色）
     "#000000",    # 平台兜底的纯黑
     "#222222",
+}
+
+# 只允许出现在深底块上的文字色（L5 深底章节、墨蓝/品牌蓝结论卡）
+DARK_BG_TEXT_HEX = {
+    "#ffffff",    # 白字：深底块标题与结论卡
+    "#e8d91b",    # 品牌黄：深底块上的标签
 }
 
 
@@ -146,6 +170,13 @@ def collect(root):
         for key in ("line-height", "color", "font-weight"):
             if key in d:
                 cur[key] = d[key]
+        for key in ("background-color", "background"):
+            if key in d:
+                v = d[key].strip().lower()
+                if v in ("transparent", "none", "inherit") or "gradient" in v or "url(" in v:
+                    continue
+                cur["bg"] = v
+                break
         if "letter-spacing" in d:
             cur["letter-spacing"] = d["letter-spacing"]
             cur["ls_inline"] = True
@@ -158,7 +189,7 @@ def collect(root):
             runs.append({"n": len(own), "size": cur["font-size"], "line-height": cur["line-height"],
                          "letter-spacing": cur["letter-spacing"], "color": cur["color"],
                          "weight": cur["font-weight"], "tag": tag, "text": own[:30],
-                         "ls_inline": cur.get("ls_inline", False)})
+                         "ls_inline": cur.get("ls_inline", False), "bg": cur.get("bg")})
         for child in el:
             walk(child, cur)
             tail = re.sub(r"\s+", " ", child.tail or "").strip()
@@ -166,10 +197,11 @@ def collect(root):
                 runs.append({"n": len(tail), "size": cur["font-size"], "line-height": cur["line-height"],
                              "letter-spacing": cur["letter-spacing"], "color": cur["color"],
                              "weight": cur["font-weight"], "tag": tag, "text": tail[:30],
-                             "ls_inline": cur.get("ls_inline", False)})
+                             "ls_inline": cur.get("ls_inline", False), "bg": cur.get("bg")})
 
     base = dict(PLATFORM)
     base["ls_inline"] = False
+    base["bg"] = None
     walk(root, base)
     return [r for r in runs if r["n"] >= 4]
 
@@ -235,6 +267,20 @@ def audit(source, check_media=False):
 
     def add(level, name, detail, advice=""):
         out["checks"].append({"level": level, "name": name, "detail": detail, "advice": advice})
+
+    # 排版风格标记：元信息里的声明 + md_to_wechat_html.py 写入的生成标记
+    declared = re.search(r"排版风格：\s*(L\d)\s*([^\s（(【]*)", html_text)
+    generated = re.search(r"排版风格：\s*(L\d)\s*([^\s（(【]*)\s*（由 md_to_wechat_html", html_text)
+    if generated:
+        out["layout"] = f"{generated.group(1)} {generated.group(2)}".strip()
+        add("PASS", "排版风格", f"本篇使用 {out['layout']}（相邻两篇不要重复）")
+    elif declared:
+        out["layout"] = f"{declared.group(1)} {declared.group(2)}".strip()
+        add("PASS", "排版风格", f"本篇标注 {out['layout']}（草稿尚未按风格生成 HTML）")
+    if declared and generated and declared.group(1) != generated.group(1):
+        add("WARN", "排版风格与元信息不一致",
+            f"元信息写的是 {declared.group(1)}，HTML 实际按 {generated.group(1)} 生成",
+            "两处改成同一个再发布，否则下一篇的轮换判断会出错")
 
     if total == 0:
         add("FAIL", "没有正文文字", "解析后没有找到可统计的文字", "确认输入是文章 HTML（草稿或已发布链接）")
@@ -393,22 +439,23 @@ def audit(source, check_media=False):
     if hard_n:
         add("WARN", "图片写死像素宽", f"{hard_n} 张图片写了 width:Npx", "改为 width:100%")
 
+    # 对比度按"文字色 × 所在底色"算：深底块（L5 章节条、结论卡）用实际底色，不是白底
     colors = Counter()
     for r in runs:
         if r["size"] <= 15:
-            colors[r["color"].lower()] += r["n"]
+            colors[(r["color"].lower(), (r.get("bg") or "#ffffff").lower())] += r["n"]
     low = []
-    for col, n in colors.most_common(12):
-        c = contrast_on_white(col)
-        if c and c[0] < 4.5:
-            low.append((col, c[0], n))
+    for (col, bg), n in colors.most_common(14):
+        ratio = contrast_pair(col, bg)
+        if ratio and ratio < 4.5:
+            low.append((col, ratio, n, bg))
     out["low_contrast"] = low
     if low:
         add("WARN", "文字对比度不足",
-            "；".join(f"{c}（{r}:1，{n} 字）" for c, r, n in low),
-            "小字部分不低于 4.5:1；红色只做边框/底色")
+            "；".join(f"{c}（{r}:1，{n} 字，底色 {b}）" for c, r, n, b in low),
+            "正文小字不低于 4.5:1；深底上的白字/黄字按实际底色核算；红色只做边框/底色")
     else:
-        add("PASS", "文字对比度", "参与统计的颜色都在 4.5:1 以上")
+        add("PASS", "文字对比度", "参与统计的颜色相对所在底色都在 4.5:1 以上")
 
     # 文字颜色是否只用规范内的颜色（强调色必须 #021EAA）
     offenders = Counter()
@@ -416,16 +463,21 @@ def audit(source, check_media=False):
         if r["n"] < 20:
             continue
         h = to_hex(r["color"])
-        if h and h not in ALLOWED_TEXT_HEX:
-            offenders[f"{r['color']}（{h}）"] += r["n"]
+        if not h or h in ALLOWED_TEXT_HEX:
+            continue
+        if h in DARK_BG_TEXT_HEX and is_dark_bg(r.get("bg")):
+            continue
+        extra = "（不在深底上）" if h in DARK_BG_TEXT_HEX else ""
+        offenders[f"{r['color']}（{h}）{extra}"] += r["n"]
     out["off_palette"] = offenders.most_common(8)
     if offenders:
         add("WARN", "文字颜色超出规范",
             "；".join(f"{c}×{nn} 字" for c, nn in offenders.most_common(6)),
             "文字色只用 #021EAA（小标题 / 句内强调 / 往期箭头）、#1A1A1A（正文）、"
-            "#353535（导语）、#6B7280（图注与免责）；红色只做边框或底色，不做文字色")
+            "#353535（导语）、#6B7280（图注与免责）；白字与品牌黄只允许出现在深底块上；"
+            "红色只做边框或底色，不做文字色")
     else:
-        add("PASS", "文字颜色合规", "强调色只有 #021EAA，未出现规范外的文字颜色")
+        add("PASS", "文字颜色合规", "强调色只有 #021EAA；深底上的白字/黄字按规则使用")
 
     text_all = re.sub(r"\s+", "", "".join(root.itertext()))
     has_disclaimer = ("免责声明" in text_all) or ("整理来源于网络" in text_all)
@@ -495,6 +547,8 @@ def report(result):
     print("=" * 78)
     print(f"载恩商务 · 排版体检　{result['source']}")
     print(f"范围：{result['scope']}　统计文字：{result['chars']} 字")
+    if result.get("layout"):
+        print(f"排版风格：{result['layout']}")
     if result.get("main_body_px"):
         pxv = result["main_body_px"]
         print(f"正文主用字号：{pxv:g}px　手机每行约 {MOBILE_CONTENT_PX/(pxv+0.5):.0f} 字　"

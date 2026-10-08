@@ -16,6 +16,11 @@
 
 <!-- ===== 从这里开始，整段复制进公众号编辑器 ===== -->
 
+<!-- 本骨架 = L1 经典报告。其余五套版式（L2 编号清单 / L3 杂志编者按 / L4 问答解读 /
+     L5 深底章节 / L6 要点前置）用手排太费事，用脚本生成：
+     python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html --layout L3
+     选哪套见 references/layout-styles.md，轮换建议用 scripts/pick_layout.py。 -->
+
 <!-- 导语：2–3 行，回答"讲什么 / 适合谁 / 能拿到什么结论" -->
 <section style="background-color: #F7F8FA; border-radius: 8px; padding: 14px 16px; margin: 0 0 24px;">
   <p style="font-size: 15px; line-height: 1.8; letter-spacing: 0.02em; color: #353535; margin: 0;">
@@ -54,6 +59,13 @@
 <!-- 风险提示：红只做边框与底色，正文保持深色（避免低对比度） -->
 <section style="background-color: #FFF5F5; border-left: 3px solid #FF2941; padding: 12px 14px; margin: 20px 0;">
   <p style="font-size: 15px; line-height: 1.8; color: #1A1A1A; margin: 0;">银行可能要求补充关联公司的注册证明与财务报表。材料不齐全时会被要求补件，整体周期会拖长，以银行最新要求为准。</p>
+</section>
+
+<!-- 结论卡：每节给一个读者能直接拿走的判断或动作；一篇 2–5 个。
+     手排时按这个块复制；用脚本时在 Markdown 里写 `::: 结论` … `:::` 即可。 -->
+<section style="background-color: #F5F6F8; border-left: 4px solid #021EAA; border-radius: 0 8px 8px 0; padding: 12px 14px; margin: 24px 0;">
+  <p style="font-size: 13px; font-weight: 700; color: #021EAA; letter-spacing: 0.08em; margin: 0 0 6px;">结论</p>
+  <p style="font-size: 15px; line-height: 1.8; letter-spacing: 0.02em; color: #1A1A1A; margin: 0 0 20px;">先看自己落在四类情况里的哪一类，再决定去哪一类银行——顺序反了，材料准备的重点就会错。</p>
 </section>
 
 <!-- 分割线：换大章节时用 -->

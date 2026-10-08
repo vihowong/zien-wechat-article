@@ -1,18 +1,30 @@
 ---
 name: zien-wechat-article
-description: 撰写、编辑、排版载恩商务（ZIEN）在微信公众号、知乎、百家号、今日头条的文章，产出与账号风格一致的标题、封面与配图。用于写稿改稿、起标题、做封面、图文配图、排版，以及发布前自检与多平台分发。海报、社媒图与短视频请改用 zien-visual-system。
+description: 撰写、编辑、排版载恩商务（ZIEN）在微信公众号、知乎、百家号、今日头条的文章，产出与账号风格一致的标题候选、封面与配图，并按六套版式轮换排版，以提升点击率与读完率为目标。用于写稿改稿、起标题、做封面、图文配图、排版、留存优化，以及发布前自检与多平台分发。海报、社媒图与短视频请改用 zien-visual-system。
 metadata:
-  version: "1.3.0"
-  updated: "2026-09-30"
+  version: "1.4.0"
+  updated: "2026-10-08"
   maintainer: "载恩国际商务（ZIEN）"
   brand_color: "#021EAA"
 ---
 
 # 载恩商务公众号文章 ZIEN WeChat Article
 
-账号：载恩商务（微信号 ZAIENNN）。发布渠道：微信公众号、知乎、百家号、今日头条。本技能覆盖"一篇文章从选题到能发出去"的全过程：撰写 → 排版 → 配图 → 封面 → 自检 → 交付。
+账号：载恩商务（微信号 ZAIENNN）。发布渠道：微信公众号、知乎、百家号、今日头条。本技能覆盖"一篇文章从选题到能发出去"的全过程：**定版式 → 撰写（含留存写作法）→ 配图 → 封面 → 标题候选包 → 按风格排版 → 自检 → 交付**。
 
 **交付格式**：**发布稿完整版一律以 Markdown 交付**（用户 2026-09 指定）——发布信息、正文、图片引用、结尾模块都写在同一份 `.md` 里，拿到即可发布。格式规范与多平台差异见 [references/platforms.md](references/platforms.md)。公众号要粘贴时，用 `scripts/md_to_wechat_html.py` 把同一份 Markdown 转成带内联样式的 HTML。
+
+## 三个增长目标（每次交付都要对着看）
+
+技能里的每条规范都对准同一件事：**让文章被点开、被读完、被记住。**三类动作对应三个指标，交付前逐项确认。
+
+| 指标 | 靠什么拉起来 | 在哪落地 |
+| --- | --- | --- |
+| 点击率 | **标题候选包 6–8 个**（覆盖 ≥4 种读者动机，带推荐分与平台变体）＋ 封面家族按篇轮换 ＋ 摘要带钩子 | 主流程 8 / 9 / 12；[references/titles-and-covers.md](references/titles-and-covers.md) |
+| 读完率 | 开篇三句的钩子 ＋ 每 250–350 字一个停顿点 ＋ 每节末尾的推进钩子 ＋ **六套排版风格按篇轮换** | 主流程 2 / 5 / 10；[references/writing.md](references/writing.md)、[references/layout-styles.md](references/layout-styles.md) |
+| 留存与复访 | 结语三段收尾（结论 / 动作 / 互动）＋ 一份可带走的清单或结论卡 ＋ 系列化命名 ＋ 往期推荐按"读者下一步会问什么"排序 | 主流程 5 / 12；[references/writing.md](references/writing.md) |
+
+三个指标之外的事一律不做：不追热点造话题、不写标题党、不用诱导性文案。**拉点击的手段必须与正文一致**——这是这套技能的底线，也是平台判定"低创作度"的红线。
 
 ## 品牌语言契约（不可变层）
 
@@ -29,12 +41,13 @@ metadata:
 | 链接色 | 平台默认 `#576B95`，不要用品牌蓝 | 让读者分得清"重点"和"可点" |
 | 封面尺寸 | 1276×544（2.35:1）＋ 543×544（1:1），两张都要，方图单独排版 | 方图靠裁图会丢掉中文标题 |
 | 色彩基调 | 只能从品牌色域取：品牌蓝 `#021EAA`、品牌黄 `#E8D91B`、墨蓝 `#0B1C36`、纸白 `#F5F6F8`、实拍灰调。**按"篇"换基调，不按"张"换** | 基调可以换，色值不能换——出了这个色域就不是载恩 |
+| 版式轮换 | 六套版式（L1–L6）按篇轮换，相邻两篇不重复；正文 14.5px、色值、图片比例在六套里完全一致 | 换的是形状不是识别度——版式可以一版一换，字号不能一版一变 |
 | 正文配图 | 1.9:1、居中、圆角 8px、每 250–350 字一张 | 跨平台一致性由图片承担 |
 | 结尾三件套 | 免责声明 → 往期推荐（5–6 条）→ 平台引导 | 缺任何一项，老读者的入口就断了 |
 | 交付格式 | 发布稿完整版 Markdown；公众号另出内联样式 HTML | 用户 2026-09 指定 |
 | 项目路径 | `F:\文章\<栏目>\<YYYY-MM-DD>_<主题关键词>\` | 用户 2026-09 指定，全局生效 |
 
-**可以随内容演进的部分**：文章类型的结构模板、封面与配图的色彩基调搭配、版式与图形语言、配图种类、参考来源、标题公式与语料清单。
+**可以随内容演进的部分**：文章类型的结构模板、封面与配图的色彩基调搭配、**六套版式与图形语言（[references/layout-styles.md](references/layout-styles.md)）**、配图种类、参考来源、标题公式与标题候选。**字号、色值、图片比例、封面尺寸永远在这层之外**——版式可以一版一换，字号不能一版一变。
 
 **画面色彩的尺度**：允许在品牌色域内换基调，但要按"篇"换，不按"张"换。
 
@@ -50,10 +63,12 @@ metadata:
 新对话接手一篇稿子时按这个顺序走，不要跳步：
 
 1. **建项目**：`python scripts/new_project.py <主题关键词>`，默认建在 `F:\文章` 下。
-2. **定标题**：读 [references/titles-and-covers.md](references/titles-and-covers.md)，出 3 个候选再定稿。
-3. **写正文**：读 [references/writing.md](references/writing.md) 选结构模板；Markdown 排版稿的格式见 [references/platforms.md](references/platforms.md)。
-4. **出图**：读 [references/images.md](references/images.md) 定配图种类与节奏，封面按 titles-and-covers 出大小两张。
-5. **自检与交付**：`python scripts/audit_article.py 公众号粘贴版.html` 修到没有 FAIL，交付 `发布稿.md`。
+2. **定排版风格**：`python scripts/pick_layout.py` 看最近几篇用过哪套，按题材从 [references/layout-styles.md](references/layout-styles.md) 选一套（L1–L6）写进元信息。
+3. **定工作标题**：先写 1 个只用来组织内容的"工作标题"；正式的候选包成稿后再出（见第 6 步）。
+4. **写正文**：读 [references/writing.md](references/writing.md) 选结构模板，并过一遍留存写作法；Markdown 排版稿的格式见 [references/platforms.md](references/platforms.md)。
+5. **出图**：读 [references/images.md](references/images.md) 定配图种类与节奏，封面按 titles-and-covers 出大小两张。
+6. **出标题候选包**：正文定稿后按 [references/titles-and-covers.md](references/titles-and-covers.md) 出 6–8 个候选，存成 `标题候选.md`，跑 `python scripts/check_titles.py 标题候选.md`，选定首选回填元信息。
+7. **自检与交付**：`python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html --layout L3` 生成粘贴版，`python scripts/audit_article.py 公众号粘贴版.html` 修到没有 FAIL；交付 `发布稿.md` ＋ `标题候选.md`。
 
 素材没到齐时先把结构和图片位定下来，数字位置先留空——不要为了凑字数编数据。
 
@@ -94,6 +109,7 @@ F:\文章\
 └── 载恩国际公众号\                          ← 第一层：栏目
     └── 2026-09-26_香港全球最低税\            ← 第二层：项目
         ├── 发布稿.md            ← 主交付：发布信息 + 正文 + 图片引用 + 结尾模块
+        ├── 标题候选.md           ← 6–8 个候选标题 + 动机 / 字数 / 适合平台 / 推荐分（不发布）
         ├── 公众号粘贴版.html     ← 由发布稿.md 生成，浏览器打开即可整段复制
         ├── 发布稿.docx           ← 可选，给内部批阅用
         ├── 封面\                ← 1276×544 与 543×544 两张
@@ -128,15 +144,17 @@ F:\文章\
 ## 主流程
 
 1. **定位**：判断文章类型（账户开户 / 银行机构 / 支付工具 / 税务合规 / 公司文件 / 清单对比），选对应结构模板。先确认这个选题近 30 天没发过，并写下本篇要提供的 3 个新增信息点。
-2. **标题**：按 [references/titles-and-covers.md](references/titles-and-covers.md) 的公式出 3 个候选，再用自检表定稿。
-3. **大纲**：用 [references/writing.md](references/writing.md) 的结构模板，先定 3–6 个小标题，再填内容。
-4. **撰文**：段落 50–60 字、单段 ≤4 行（手机）、每 250–350 字一张图；术语首次出现给英文缩写。
-5. **原创度自检**（有参考原文时）：`python scripts/check_originality.py 发布稿.md 原文.txt`，结论为 PASS 再往下走；WARN 就把列出的段落整段重写。
-6. **配图**：按 [references/images.md](references/images.md) 选图种、比例、色彩基调与图注。
-7. **排版**：按 [references/typesetting.md](references/typesetting.md) 的规格表写成 Markdown 排版稿（格式见 [references/platforms.md](references/platforms.md)）；需要 HTML 起稿时用 `assets/article-template.html`。
+2. **定排版风格**：`python scripts/pick_layout.py` 查最近几篇用过的版式，按题材从 [references/layout-styles.md](references/layout-styles.md) 选一套（L1–L6）写进元信息；相邻两篇不用同一套。
+3. **工作标题**：先写 1 个"工作标题"用来组织内容，正式候选包留到成稿后（第 9 步）。
+4. **大纲**：用 [references/writing.md](references/writing.md) 的结构模板，先定 3–6 个小标题，再填内容；小标题尽量写成读者会问的问题。
+5. **撰文**：段落 50–60 字、单段 ≤4 行（手机）、每 250–350 字一张图或一个结论卡；开篇三句用钩子；术语首次出现给英文缩写。留存写作法与完稿自检见 [references/writing.md](references/writing.md)。
+6. **原创度自检**（有参考原文时）：`python scripts/check_originality.py 发布稿.md 原文.txt`，结论为 PASS 再往下走；WARN 就把列出的段落整段重写。
+7. **配图**：按 [references/images.md](references/images.md) 选图种、比例、色彩基调与图注。
 8. **封面**：用 `assets/cover-2x1.html` 与 `assets/cover-1x1.html` 各出一张（1276×544 与 543×544），基调按 titles-and-covers 的色域规则选，文案核对见同篇。
-9. **自检**：`python scripts/audit_article.py <草稿.html 或 文章链接>`，在有 FAIL 时修到达标。
-10. **交付**：按 [references/platforms.md](references/platforms.md) 的格式导出**发布稿完整版 Markdown**（一份文件含发布信息 + 正文 + 图片 + 结尾模块）；公众号需要粘贴版时再跑 `python scripts/md_to_wechat_html.py <发布稿.md> <输出.html>`。
+9. **标题候选包**：正文定稿后按 [references/titles-and-covers.md](references/titles-and-covers.md) 出 6–8 个候选（覆盖 ≥4 种动机，各带字数、适合平台、推荐分），存 `标题候选.md`，跑 `python scripts/check_titles.py 标题候选.md`；选定首选后回填元信息与封面主标题。
+10. **排版**：按选定风格生成：`python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html --layout L3`；规格、结构件与六套版式见 [references/typesetting.md](references/typesetting.md) 与 [references/layout-styles.md](references/layout-styles.md)。
+11. **自检**：`python scripts/audit_article.py 公众号粘贴版.html`，有 FAIL 时修到达标；再过一遍 [references/writing.md](references/writing.md) 的完稿自检 8 条。
+12. **交付**：按 [references/platforms.md](references/platforms.md) 导出**发布稿完整版 Markdown** ＋ `标题候选.md`；公众号粘贴版由脚本按选定风格生成。
 
 ## 品牌速查
 
@@ -151,6 +169,7 @@ F:\文章\
 | 链接色 | 保持平台默认 `#576B95`，不要用品牌蓝 |
 | 正文字体 | 平台默认（PingFang SC / 系统黑体栈），不指定特殊字体 |
 | 正文规格 | **14.5px** / 行高 1.8 / 字距 0.02em / 段距 20px / 两端对齐 |
+| 排版风格 | 六套轮换（L1 经典报告 / L2 编号清单 / L3 杂志编者按 / L4 问答解读 / L5 深底章节 / L6 要点前置）；相邻两篇不重复，字号色值不变 |
 | 封面尺寸 | 大图 1276×544（2.35:1）＋ 方图 543×544（1:1），两张都要 |
 | 封面基调（色域内可多选） | 浅底深字 / 深底荧光黄 / 满黄+建筑叠印 / 实拍+金色罩 / 冷调实拍 / 品牌蓝渐变 / 双栏实拍拼贴；每篇选一个，相邻两篇的底色不重复 |
 | 正文配图基调 | **一篇只用一个基调**：纸白报告（默认）／墨蓝权威／品牌蓝主调；不做轮转，与封面同族但分量不同 |
@@ -161,7 +180,10 @@ F:\文章\
 
 ## 交付前必过
 
-- `scripts/audit_article.py` 无 FAIL：正文字号 14.5px、无 `line-height: normal`、段距统一、图片比例一致、结尾三件套齐全。
+- `scripts/audit_article.py` 无 FAIL：正文字号 14.5px、无 `line-height: normal`、段距统一、图片比例一致、文字颜色出自品牌色域（深底块上的白字/黄字按实际底色核算）、结尾三件套齐全。
+- **标题候选包**：≥6 个候选、覆盖 ≥4 种读者动机、各带字数与适合平台、按评分表给出首选；`scripts/check_titles.py` 过一遍；首选标题与封面主标题、摘要同源。
+- **排版风格轮换**：本篇风格与上一篇不同、与最近 2 篇不重复、30 天内不超过 2 次（`scripts/pick_layout.py` 确认）；元信息里写明风格 ID。
+- **留存自检**：开篇钩子、每节末尾的推进钩子、一份可带走的清单或结论卡、结语三段收尾——[references/writing.md](references/writing.md) 的完稿自检 8 条全过。
 - 有参考原文的稿子，`scripts/check_originality.py` 结论为 PASS（16 字窗口实质重合 ≤3 处）。
 - 信息增量：本篇至少 3 个可核验的新增信息点，各自标了来源与日期；与 30 天内的旧文没有重复选题。
 - 画面色彩：封面与配图的所有用色都出自品牌色域；**整组配图只有一个基调**，与封面同族但分量不同。
@@ -173,12 +195,13 @@ F:\文章\
 
 | 要做的事 | 读哪个 |
 | --- | --- |
-| 起标题、写封面文案、做封面图 | [references/titles-and-covers.md](references/titles-and-covers.md) |
+| 起标题与标题候选包、写封面文案、做封面图 | [references/titles-and-covers.md](references/titles-and-covers.md) |
 | 定结构、写正文、写导语与摘要、维护往期 | [references/writing.md](references/writing.md) |
 | 配图、图注、生成图提示词、动图与体积 | [references/images.md](references/images.md) |
 | 正文排版规格、平台底座事实、历史问题清单 | [references/typesetting.md](references/typesetting.md) |
 | Markdown 排版稿格式、四平台差异与一稿多发顺序 | [references/platforms.md](references/platforms.md) |
+| 选排版风格、轮换规则、结论卡与结构件语法 | [references/layout-styles.md](references/layout-styles.md) |
 | 61 篇语料清单、封面与配图谱系、逐年漂移数据 | [references/account-corpus.md](references/account-corpus.md) |
 | 起稿骨架 | `assets/article-template.html`、`assets/cover-2x1.html`、`assets/cover-1x1.html` |
 | 参考资料图 | `assets/reference-covers.jpg`（63 张封面）、`assets/reference-content-images.jpg`（55 张正文配图） |
-| 工具 | `scripts/audit_article.py`（排版体检）、`scripts/check_originality.py`（原创度检测）、`scripts/md_to_wechat_html.py`（Markdown→公众号粘贴版）、`scripts/render_html.py`（HTML→PNG）、`scripts/crawl_account.py`（抓语料）、`scripts/summarize_corpus.py`（全站统计+封面拼图） |
+| 工具 | `scripts/audit_article.py`（排版体检）、`scripts/md_to_wechat_html.py`（Markdown→公众号粘贴版，`--layout` 选六套版式）、`scripts/pick_layout.py`（排版风格轮换建议）、`scripts/check_titles.py`（标题候选体检）、`scripts/layout_preview.py`（六套版式预览）、`scripts/check_originality.py`（原创度检测）、`scripts/render_html.py`（HTML→PNG）、`scripts/crawl_account.py`（抓语料）、`scripts/summarize_corpus.py`（全站统计+封面拼图） |
