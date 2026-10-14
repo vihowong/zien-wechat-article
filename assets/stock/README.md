@@ -24,7 +24,32 @@ assets/stock/
   analyze_stock.py    全库测量 + 重建 manifest / CREDITS / contact sheet
   pick_stock.py       选图器 + 使用台账
   rebuild_sources.py  从抓取日志恢复授权记录（断点续跑用）
+  check_brand_tokens.py  品牌色审计：找出绕过令牌、写死的品牌色字面量
 ```
+
+## 品牌黄只允许定义一次（2026-10-14）
+
+品牌黄 `#E8D91B` 是全技能**唯一锁定的品牌常量**。两个封面模板现在只在
+`:root { --yellow: #E8D91B; }` 里声明一次，其余 13 处 CSS 值全部走 `var(--yellow)`——
+这是审计查出来的：之前它们各自写死了 7 处 / 6 处，换品牌黄必然漏改。
+
+```bash
+python assets/stock/check_brand_tokens.py            # 报告
+python assets/stock/check_brand_tokens.py --strict   # 品牌黄有违规时退出码 1
+```
+
+审计分两级：
+
+| 级别 | 内容 | `--strict` 是否失败 |
+| --- | --- | --- |
+| **必须修** | 品牌黄 `#E8D91B` 的字面量 | **是**（唯一锁定常量，必须只定义一处） |
+| 已知待办 | 品牌蓝 `#021EAA` / 墨蓝 `#0B1C36` / 正文 `#1A1A1A` / 警示红 `#FF2941` | 否（报告但不阻塞） |
+
+两个刻意的例外（不要"修"它们）：
+
+- `assets/article-template.html` —— 公众号正文模板**必须写内联样式**（公众号会剥掉 `<style>`），
+  走 CSS 变量会直接失效，所以它的色值字面量是刻意的。
+- `scripts/audit_article.py` —— 它的**职责就是拿字面量白名单比对**，换成变量就没意义了。
 
 ## 每期怎么用（五步）
 

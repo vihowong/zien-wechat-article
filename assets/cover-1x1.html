@@ -10,15 +10,19 @@
      mode-dark / mode-cold / mode-light / mode-card（色卡底色，改 --base 与 --ink）。
      唯一锁定的品牌常量是品牌黄 #E8D91B：任何模式下都要有它在场（3–10%，一处）。 */
   * { box-sizing: border-box; }
+  /* 品牌黄令牌（2026-10-14）：唯一锁定的品牌常量。
+     全模板只在这里声明一次；换品牌黄只改这一个值。
+     references/ 与脚本里的字面量是文档与校验白名单，另算。 */
+  :root { --yellow: #E8D91B; }
   html, body { margin: 0; padding: 0; }
   body { width: 543px; height: 544px; overflow: hidden; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
-  .canvas { position: relative; width: 543px; height: 544px; background-color: #E8D91B; }
+  .canvas { position: relative; width: 543px; height: 544px; background-color: var(--yellow); }
 
   body.mode-photo .bg { position: absolute; inset: 0; background: #CFC7BC url("bg-photo.jpg") center/cover no-repeat; }
   body.mode-photo .scrim { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(249,228,128,.94) 0%, rgba(242,201,76,.72) 60%, rgba(232,217,27,.6) 100%); }
   body.mode-clean .bg { position: absolute; inset: 0; background: #D9DCD9 url("bg-photo.jpg") center/cover no-repeat; }
   body.mode-clean .scrim { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(255,255,255,.75) 0%, rgba(255,255,255,.3) 70%, rgba(255,255,255,0) 100%); }
-  body.mode-yellow .bg { position: absolute; inset: 0; background-color: #E8D91B; }
+  body.mode-yellow .bg { position: absolute; inset: 0; background-color: var(--yellow); }
   body.mode-yellow .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat; mix-blend-mode: multiply; opacity: .18; }
   body.mode-yellow .scrim { display: none; }
 
@@ -55,10 +59,10 @@
   .zh-sub { display: block; margin-top: 6px; font-size: 22px; font-weight: 400; }
   .en-title { position: absolute; left: 6%; top: 21%; width: 84%; font-size: 15px; line-height: 1.4; color: rgba(255,255,255,.95); }
   .foot-en { position: absolute; left: 6%; bottom: 7%; font-size: 10px; line-height: 1.5; color: rgba(255,255,255,.85); }
-  .rule { position: absolute; left: 6%; right: 6%; bottom: 4.5%; height: 2px; background: #E8D91B; }
+  .rule { position: absolute; left: 6%; right: 6%; bottom: 4.5%; height: 2px; background: var(--yellow); }
 
   body.mode-yellow .zh-title, body.mode-yellow .zh-sub, body.mode-yellow .en-title, body.mode-yellow .foot-en { color: #1A1A1A; }
-  body.mode-dark .zh-title, body.mode-dark .zh-sub { color: #E8D91B; }
+  body.mode-dark .zh-title, body.mode-dark .zh-sub { color: var(--yellow); }
   body.mode-dark .en-title, body.mode-dark .foot-en { color: rgba(255,255,255,.8); }
   body.mode-cold .zh-title, body.mode-cold .zh-sub { color: #FFFFFF; }
   body.mode-cold .en-title, body.mode-cold .foot-en { color: rgba(255,255,255,.8); }
@@ -71,8 +75,8 @@
   body.mode-card .zh-title, body.mode-card .zh-sub,
   body.mode-card .en-title { color: var(--ink); }
   body.mode-card .foot-en { color: rgba(255,255,255,.6); }
-  body.mode-card .zh-title em { font-style: normal; color: #E8D91B; }
-  body.mode-card .rule { background: #E8D91B; }
+  body.mode-card .zh-title em { font-style: normal; color: var(--yellow); }
+  body.mode-card .rule { background: var(--yellow); }
 </style>
 </head>
 <body class="mode-photo">
