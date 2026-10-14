@@ -56,18 +56,39 @@
 
 logo 跟着基调走：浅底 / 纸白用 `logo-zaien.png`，深底与主调铺满用 `logo-zaien-reverse.png`。
 
-### 素材与图文合成（2026-10-14 新增）
+### 素材与图文合成（2026-10-14 新增，2026-10-14 扩充为可持续图库）
 
-**不要临时上网找图。** 配图与封面一律从 `assets/stock/` 里选——28 张全部可商用（Pexels License 或 CC0），**免署名、无传染性**，逐图授权与来源见 `assets/stock/CREDITS.md`。库里没有合适的再谈补图。
+**不要临时上网找图。** 配图与封面一律从 `assets/stock/img/` 里选——全部可商用（Pexels License / CC0 / CC BY），**免署名、无传染性**，逐图授权与来源见 `assets/stock/CREDITS.md`。系统说明与运维手册见 [../assets/stock/README.md](../assets/stock/README.md)。
 
-**选图三步（用实测值，不靠感觉）**，打开 `assets/stock/manifest.json`：
+**每期不重复**：图库带使用台账。写新的一期之前先跑选图器，它只从**没用过**的图里挑，并自动记账：
 
-1. 按 `role` 找行业：公司注册 / 银行开户 / 物流贸易 / 国际空运 / 机场出行 / 会议咨询 / 办公文件 / 香港城市与地标；
-2. 看 `recommend` 三项：
-   - `contrast_raw ≥ 4.5` → 可以直接压字，**不用遮罩**；低于 4.5 的用 `scrim_alpha_needed` 的浓度（全库只有 `hk-skyline-night` 与 `port-cranes` 两张需要）；
-   - `text_side` → 文字放 `left` 还是 `right`（脚本比过两侧的纹理密度与明度方差）；
-   - `ink` → 白字还是近黑字；
-3. 看 `card_matches[0]` → **这就是本篇该用的色卡**（脚本把它和 60 套色卡逐色比过，`cost` 越小越配），底色取该卡的最暗一格（深底）或最亮一格（浅底）。
+```bash
+cd assets/stock
+python pick_stock.py --report                                  # 还剩多少新图、还能撑几期
+python pick_stock.py --plan --n 6                              # 挑一套（默认 6 张，含 1 张封面）
+python pick_stock.py --commit --issue 2026-10-20_香港公司注册 --n 6   # 定了就记账
+```
+
+选图器打分的依据是设计规则而非随机：优先选**不需要遮罩**（`scrim_alpha_needed` 为空）、对比度余量大、构图方向匹配、与某套色卡最配（`card_matches[0].cost` 小）的图，且同一业务线一期最多 2 张。
+
+**如果库里没有合适的**，可以任意主题现抓（无需密钥）：
+
+```bash
+python expand_stock.py --query "customs declaration shipping documents" \
+                       --role "贸易 / 报关" --slug customs-docs --count 3
+python analyze_stock.py         # 抓完重测全库，重建 manifest / CREDITS / contact-sheet
+```
+
+批量补货可用 `fetch_api.py`（需 Pexels / Pixabay 免费密钥，见 README）。**库里没有的题材不要去库外找图**——库外的图没有授权记录，也没有实测数据，压字会出事。
+
+**选图看四个字段**（打开 `assets/stock/manifest.json`）：
+
+1. `role` / `group` → 找业务线：香港城市与地标 / 公司注册与法务 / 银行支付金融 / 税务与合规 / 物流与贸易 / 办公团队咨询 / 跨境出行；
+2. `recommend.contrast_raw ≥ 4.5` → 可以直接压字，**不用遮罩**；低于 4.5 的用 `scrim_alpha_needed` 的浓度（全库只有极少数需要）；
+3. `recommend.text_side` / `ink` → 文字放左还是右、用白字还是近黑字（脚本比过两侧的纹理密度与明度方差）；
+4. `card_matches[0]` → **这就是本篇该用的色卡**（和 60 套色卡逐色比过，`cost` 越小越配），底色取该卡最暗一格（深底）或最亮一格（浅底）。
+
+**分辨率要够**：封面（1276 宽）用 `out_size[0] ≥ 1280` 的图，正文配图（1080）用 `≥1024` 的图。授权干净的图池里很多图长边只有 1024px，别拿它硬做封面。
 
 **出图模板**：
 

@@ -1,0 +1,987 @@
+{
+  "hk-skyline-dusk": {
+    "role": "公司注册 / 通用封面",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/27228741/pexels-photo-27228741.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hk-victoria-harbour": {
+    "role": "品牌气质 / 通栏",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/16895144/pexels-photo-16895144.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hk-skyline-night": {
+    "role": "深底封面 / 夜景",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/36606754/pexels-photo-36606754.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hk-street-cityscape": {
+    "role": "通用配图 / 城市",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/31310125/pexels-photo-31310125.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hk-central-street": {
+    "role": "银行开户 / 中环",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/37815942/pexels-photo-37815942.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hk-tram-street": {
+    "role": "城市生活 / 通栏",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/37815922/pexels-photo-37815922.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "star-ferry": {
+    "role": "品牌气质 / 维港",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/33297390/pexels-photo-33297390.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "port-cranes": {
+    "role": "物流与贸易 / 码头",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38424255/pexels-photo-38424255.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "port-lively": {
+    "role": "物流与贸易 / 码头",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/31244440/pexels-photo-31244440.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "crane-loading": {
+    "role": "物流与贸易 / 装柜",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/28438281/pexels-photo-28438281.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "cargo-plane": {
+    "role": "国际往来 / 空运",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/33805265/pexels-photo-33805265.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "cargolux": {
+    "role": "国际往来 / 货运航空",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/33902229/pexels-photo-33902229.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hkia-checkin": {
+    "role": "跨境出行 / 机场",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/37335356/pexels-photo-37335356.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hkia-roof": {
+    "role": "商务出行 / 机场建筑",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38347862/pexels-photo-38347862.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "travel-map": {
+    "role": "跨境出行 / 地图",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7662165/pexels-photo-7662165.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "meeting-agreement": {
+    "role": "咨询服务 / 会谈",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/6147028/pexels-photo-6147028.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hiring-meeting": {
+    "role": "咨询服务 / 洽谈",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/5439373/pexels-photo-5439373.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "business-people": {
+    "role": "团队 / 商务人士",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7414275/pexels-photo-7414275.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "office-supplies": {
+    "role": "通用配图 / 办公",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/5208354/pexels-photo-5208354.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "ballpens-notebook": {
+    "role": "公司文件 / 文具",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7657385/pexels-photo-7657385.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "finance-district": {
+    "role": "银行金融 / 金融区",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/36685872/pexels-photo-36685872.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "hsbc-building": {
+    "role": "银行开户 / 银行建筑",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38351398/pexels-photo-38351398.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "skyscrapers-up": {
+    "role": "封面竖构图 / 仰视",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/9602807/pexels-photo-9602807.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "highrise-up": {
+    "role": "封面 / 仰视高楼",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/8758152/pexels-photo-8758152.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "origin": "curated"
+  },
+  "icc-harbour": {
+    "role": "跨境商务 / 地标",
+    "license": "CC0",
+    "credit": "Wikimedia Commons (User:Wilfredor)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg",
+    "origin": "curated"
+  },
+  "busy-harbour": {
+    "role": "深底 / 维港",
+    "license": "CC0",
+    "credit": "Wikimedia Commons (Flickr)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Busy_harbour_Hong_Kong._(14143972495).jpg",
+    "origin": "curated"
+  },
+  "hkia-arrival": {
+    "role": "商务出行 / 机场",
+    "license": "CC0",
+    "credit": "Wikimedia Commons (User:Naha Mama Pavilionz)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HK_Chek_Lap_Kok_Hong_Kong_International_Airport_Terminal_arrival_zone_January_2025_R12S_02.jpg",
+    "origin": "curated"
+  },
+  "hk-kowloon-skyline": {
+    "role": "强题深底 / 九龙",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://www.pexels.com/photo/37202910/",
+    "origin": "curated"
+  },
+  "hk-aerial": {
+    "role": "香港全景 / 通用封面",
+    "license": "BY 2.0",
+    "credit": "Phillie Casablanca",
+    "source_url": "https://www.flickr.com/photos/19451080@N00/3150117823",
+    "origin": "openverse",
+    "query": "Hong Kong aerial view skyline harbour",
+    "title": "The Peak"
+  },
+  "hk-peak": {
+    "role": "香港地标 / 品牌气质",
+    "license": "CC0 1.0",
+    "credit": "Bernard Spragg",
+    "source_url": "https://www.flickr.com/photos/88123769@N02/15395121094",
+    "origin": "openverse",
+    "query": "Victoria Peak Hong Kong view skyline",
+    "title": "Avenue of the Stars.Hong Kong."
+  },
+  "hk-peak-2": {
+    "role": "香港地标 / 品牌气质",
+    "license": "BY 3.0",
+    "credit": "Diliff",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=3963125",
+    "origin": "openverse",
+    "query": "Victoria Peak Hong Kong view skyline",
+    "title": "File:Hong Kong Skyline Restitch - Dec 2007.jpg"
+  },
+  "hk-convention": {
+    "role": "会展与商务活动",
+    "license": "CC0 1.0",
+    "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=70555580",
+    "origin": "openverse",
+    "query": "Hong Kong Convention Exhibition Centre Wan Chai",
+    "title": "Golden Bauhinia Square. Hong Kong. (16034131277)"
+  },
+  "hk-convention-2": {
+    "role": "会展与商务活动",
+    "license": "CC0 1.0",
+    "credit": "rawpixel",
+    "source_url": "https://www.rawpixel.com/image/4022344/photo-image-water-city-building",
+    "origin": "openverse",
+    "query": "Hong Kong Convention Exhibition Centre Wan Chai",
+    "title": "Convention Centre. Hong Kong. Hong"
+  },
+  "hk-bridge": {
+    "role": "基建与联通",
+    "license": "CC0 1.0",
+    "credit": "Wilfredor",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=34451629",
+    "origin": "openverse",
+    "query": "Stonecutters Bridge Hong Kong",
+    "title": "View from International Commerce Center Building, Hong Kong"
+  },
+  "hk-bridge-2": {
+    "role": "基建与联通",
+    "license": "BY 3.0",
+    "credit": "Ralf Roletschek",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=31847448",
+    "origin": "openverse",
+    "query": "Stonecutters Bridge Hong Kong",
+    "title": "13-08-hongkong-Ralf-16"
+  },
+  "hk-mtr": {
+    "role": "城市交通 / 通勤",
+    "license": "CC0 1.0",
+    "credit": "Wilfredor",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=28342242",
+    "origin": "openverse",
+    "query": "Hong Kong MTR station platform",
+    "title": "Metro Station in Hong Kong Island"
+  },
+  "hk-mtr-2": {
+    "role": "城市交通 / 通勤",
+    "license": "CC0 1.0",
+    "credit": "ZSRAIL ISLAN AB090",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=150932233",
+    "origin": "openverse",
+    "query": "Hong Kong MTR station platform",
+    "title": "HK MTR Central Station platform escalators n visitors queue July 2024 "
+  },
+  "hk-night-street": {
+    "role": "夜经济 / 深底封面",
+    "license": "BY 2.0",
+    "credit": "VasenkaPhotography",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=90214556",
+    "origin": "openverse",
+    "query": "Hong Kong street night neon signs",
+    "title": "廟街永鴻麻雀館, Hong Kong ~ Kowloon Neon ~ Near Temple Street Night Market"
+  },
+  "hk-night-street-2": {
+    "role": "夜经济 / 深底封面",
+    "license": "BY 2.0",
+    "credit": "laszlo-photo",
+    "source_url": "https://www.flickr.com/photos/40467171@N00/391656842",
+    "origin": "openverse",
+    "query": "Hong Kong street night neon signs",
+    "title": "Neon Clutter"
+  },
+  "hk-market": {
+    "role": "市井与零售",
+    "license": "CC0 1.0",
+    "credit": "Bernard Spragg",
+    "source_url": "https://www.flickr.com/photos/88123769@N02/40434642195",
+    "origin": "openverse",
+    "query": "Hong Kong street market stalls",
+    "title": "Hong Kong street market."
+  },
+  "hk-market-2": {
+    "role": "市井与零售",
+    "license": "PDM 1.0",
+    "credit": "Bernard Spragg",
+    "source_url": "https://www.flickr.com/photos/88123769@N02/39703519610",
+    "origin": "openverse",
+    "query": "Hong Kong street market stalls",
+    "title": "Busy Mong Kok. Hong Kong."
+  },
+  "signing-contract": {
+    "role": "公司文件 / 合同签署",
+    "license": "BY 2.0",
+    "credit": "chrismear",
+    "source_url": "https://www.flickr.com/photos/89536127@N00/4132167000",
+    "origin": "openverse",
+    "query": "signing business contract pen paper",
+    "title": "'First contract of the new era'"
+  },
+  "signing-contract-2": {
+    "role": "公司文件 / 合同签署",
+    "license": "BY 2.0",
+    "credit": "Homedust",
+    "source_url": "https://www.flickr.com/photos/159630537@N08/28861151058",
+    "origin": "openverse",
+    "query": "signing business contract pen paper",
+    "title": "Two Person Shaking Each Others Hands - Credit to http://homedust.com/"
+  },
+  "biz-card": {
+    "role": "商务往来 / 名片",
+    "license": "BY 2.0",
+    "credit": "ITU Pictures",
+    "source_url": "https://www.flickr.com/photos/42121221@N07/18708635155",
+    "origin": "openverse",
+    "query": "business card exchange handshake",
+    "title": "GSR15 Day 3"
+  },
+  "certificate-doc": {
+    "role": "资质与证书",
+    "license": "BY 4.0",
+    "credit": "Adygrafix250",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=152082971",
+    "origin": "openverse",
+    "query": "certificate official document diploma",
+    "title": "Rwanda Maps Archives 1"
+  },
+  "certificate-doc-2": {
+    "role": "资质与证书",
+    "license": "BY 4.0",
+    "credit": "Adygrafix250",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=152083021",
+    "origin": "openverse",
+    "query": "certificate official document diploma",
+    "title": "'Enhanced Map of Rwanda in 1896-1916'"
+  },
+  "currency-notes": {
+    "role": "跨境结算 / 货币",
+    "license": "CC0 1.0",
+    "credit": "FlippyFlink",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=136952214",
+    "origin": "openverse",
+    "query": "banknotes currency money exchange",
+    "title": "Nederlandse-10 Gulden-Mei 1945-Tientje van Lieftnick-voorkant"
+  },
+  "currency-notes-2": {
+    "role": "跨境结算 / 货币",
+    "license": "BY 2.0",
+    "credit": "Images_of_Money",
+    "source_url": "https://www.flickr.com/photos/59937401@N07/5856675881",
+    "origin": "openverse",
+    "query": "banknotes currency money exchange",
+    "title": "Foreign Exchange"
+  },
+  "coins-finance": {
+    "role": "金融 / 储蓄",
+    "license": "BY 2.0",
+    "credit": "Images_of_Money",
+    "source_url": "https://www.flickr.com/photos/59937401@N07/5930116778",
+    "origin": "openverse",
+    "query": "coins stack savings finance",
+    "title": "Stacks of pound coins"
+  },
+  "coins-finance-2": {
+    "role": "金融 / 储蓄",
+    "license": "BY 2.0",
+    "credit": "Jeff Belmonte",
+    "source_url": "https://www.flickr.com/photos/72236935@N00/8228640",
+    "origin": "openverse",
+    "query": "coins stack savings finance",
+    "title": "Contando Dinheiro"
+  },
+  "tax-form": {
+    "role": "税务合规 / 报税",
+    "license": "BY 2.0",
+    "credit": "Senior Guidance",
+    "source_url": "https://www.flickr.com/photos/146515428@N03/31420923303",
+    "origin": "openverse",
+    "query": "tax form filling paperwork pen",
+    "title": "IRS 1040 Form Being Filled Out - Doing Taxes"
+  },
+  "tax-form-2": {
+    "role": "税务合规 / 报税",
+    "license": "BY 2.0",
+    "credit": "GoSimpleTax",
+    "source_url": "https://www.flickr.com/photos/143133125@N02/47971007057",
+    "origin": "openverse",
+    "query": "tax form filling paperwork pen",
+    "title": "Expenses stock photo which shows a standard UK expense form, not yet f"
+  },
+  "calendar-plan": {
+    "role": "合规时点 / 日历",
+    "license": "BY 2.0",
+    "credit": "Rawpixel Ltd",
+    "source_url": "https://www.flickr.com/photos/147875007@N03/27665169798",
+    "origin": "openverse",
+    "query": "calendar planner deadline schedule",
+    "title": "Flat lay of business agenda"
+  },
+  "calendar-plan-2": {
+    "role": "合规时点 / 日历",
+    "license": "BY 2.0",
+    "credit": "Rawpixel Ltd",
+    "source_url": "https://www.flickr.com/photos/147875007@N03/30849309937",
+    "origin": "openverse",
+    "query": "calendar planner deadline schedule",
+    "title": "Flat lay of business agenda"
+  },
+  "archive-files": {
+    "role": "档案管理 / 留存",
+    "license": "PDM 1.0",
+    "credit": "NavyMedicine",
+    "source_url": "https://www.flickr.com/photos/61270229@N05/49435716896",
+    "origin": "openverse",
+    "query": "archive files shelves records office",
+    "title": "20-0017-002"
+  },
+  "warehouse-racks": {
+    "role": "物流 / 仓储",
+    "license": "CC0 1.0",
+    "credit": "rawpixel",
+    "source_url": "https://www.rawpixel.com/image/3298148/free-photo-image-warehouse-aisle-book",
+    "origin": "openverse",
+    "query": "warehouse shelves boxes storage",
+    "title": "Binders boxes shelves large archive"
+  },
+  "warehouse-racks-2": {
+    "role": "物流 / 仓储",
+    "license": "BY 2.0",
+    "credit": "rob.wall",
+    "source_url": "https://www.flickr.com/photos/49503072941@N01/2262564867",
+    "origin": "openverse",
+    "query": "warehouse shelves boxes storage",
+    "title": "Textbooks"
+  },
+  "forklift": {
+    "role": "物流 / 作业",
+    "license": "BY 2.0",
+    "credit": "toolstop",
+    "source_url": "https://www.flickr.com/photos/42408834@N06/4325153724",
+    "origin": "openverse",
+    "query": "forklift warehouse logistics pallet",
+    "title": "Sealey Forklift"
+  },
+  "forklift-2": {
+    "role": "物流 / 作业",
+    "license": "BY 2.0",
+    "credit": "JeepersMedia",
+    "source_url": "https://www.flickr.com/photos/39160147@N03/14629264481",
+    "origin": "openverse",
+    "query": "forklift warehouse logistics pallet",
+    "title": "Caterpillar Forklift"
+  },
+  "truck-logistics": {
+    "role": "物流 / 陆运",
+    "license": "BY 2.0",
+    "credit": "futureatlas.com",
+    "source_url": "https://www.flickr.com/photos/87913776@N00/422603859",
+    "origin": "openverse",
+    "query": "logistics truck highway transport",
+    "title": "Container trucks on an American highway"
+  },
+  "truck-logistics-2": {
+    "role": "物流 / 陆运",
+    "license": "BY 2.0",
+    "credit": "Public Domain Photos",
+    "source_url": "https://www.flickr.com/photos/28958738@N06/7002031233",
+    "origin": "openverse",
+    "query": "logistics truck highway transport",
+    "title": "Road-And-Highway-Construction__600610"
+  },
+  "customs-docs": {
+    "role": "贸易 / 报关",
+    "license": "BY 2.0",
+    "credit": "Archives New Zealand",
+    "source_url": "https://www.flickr.com/photos/35759981@N08/35559659575",
+    "origin": "openverse",
+    "query": "customs declaration shipping documents",
+    "title": "James Busby's 'Address to the Chiefs on the Adoption of a Flag', 1834"
+  },
+  "office-team": {
+    "role": "团队 / 协作",
+    "license": "CC0 1.0",
+    "credit": "Startup Stock Photos",
+    "source_url": "https://stocksnap.io/photo/team-meeting-2R1OMUFVO5",
+    "origin": "openverse",
+    "query": "business team office meeting table",
+    "title": "Team Meeting"
+  },
+  "office-team-2": {
+    "role": "团队 / 协作",
+    "license": "CC0 1.0",
+    "credit": "ChristopherA",
+    "source_url": "https://www.flickr.com/photos/32641495@N00/33286674502",
+    "origin": "openverse",
+    "query": "business team office meeting table",
+    "title": "startup-594091"
+  },
+  "coworking": {
+    "role": "办公空间 / 现代",
+    "license": "BY 2.0",
+    "credit": "homethods",
+    "source_url": "https://www.flickr.com/photos/146625745@N08/31356496935",
+    "origin": "openverse",
+    "query": "modern coworking office space interior",
+    "title": "Office Coworking Space - Design Home DecorBuddha Statue - Credit to ht"
+  },
+  "coworking-2": {
+    "role": "办公空间 / 现代",
+    "license": "BY 2.0",
+    "credit": "homethods",
+    "source_url": "https://www.flickr.com/photos/146625745@N08/30987152210",
+    "origin": "openverse",
+    "query": "modern coworking office space interior",
+    "title": "Office Coworking Space - Design Home DecorBuddha Statue - Credit to ht"
+  },
+  "advisor-meeting": {
+    "role": "咨询服务 / 顾问",
+    "license": "BY 2.0",
+    "credit": "Tatiana12",
+    "source_url": "https://www.flickr.com/photos/98826299@N00/7045899425",
+    "origin": "openverse",
+    "query": "business consulting advisor client meeting",
+    "title": "One of the sit-down groups, Open Space, Trusted Advisors, ACMP 2012"
+  },
+  "whiteboard": {
+    "role": "策略 / 规划",
+    "license": "BY 2.0",
+    "credit": "userpilot1",
+    "source_url": "https://www.flickr.com/photos/198537127@N06/52968310602",
+    "origin": "openverse",
+    "query": "whiteboard strategy planning office",
+    "title": "Businesswoman Brainstorming Marketing Strategy"
+  },
+  "passport-doc": {
+    "role": "跨境出行 / 证件",
+    "license": "CC0 1.0",
+    "credit": "basd12334",
+    "source_url": "https://www.flickr.com/photos/196677211@N03/52414562379",
+    "origin": "openverse",
+    "query": "passport document closeup travel",
+    "title": "COVID-19 vaccination record card close up on table in hospital"
+  },
+  "passport-doc-2": {
+    "role": "跨境出行 / 证件",
+    "license": "BY 2.0",
+    "credit": "jjes84",
+    "source_url": "https://www.flickr.com/photos/37779177@N03/52200880828",
+    "origin": "openverse",
+    "query": "passport document closeup travel",
+    "title": "220304184815"
+  },
+  "boarding-pass": {
+    "role": "跨境出行 / 登机",
+    "license": "CC0 1.0",
+    "credit": "rawpixel",
+    "source_url": "https://www.rawpixel.com/image/8723776/photo-image-hand-public-domain-person",
+    "origin": "openverse",
+    "query": "boarding pass ticket airport",
+    "title": "Biometric Facial Recognition Houston International"
+  },
+  "boarding-pass-2": {
+    "role": "跨境出行 / 登机",
+    "license": "BY 2.0",
+    "credit": "Eric Fischer",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=76853629",
+    "origin": "openverse",
+    "query": "boarding pass ticket airport",
+    "title": "Transit fare media Barcelona airport express bus (from ticket vending "
+  },
+  "departure-board": {
+    "role": "跨境出行 / 航班",
+    "license": "BY 2.0",
+    "credit": "mikecogh",
+    "source_url": "https://www.flickr.com/photos/89165847@N00/400672707",
+    "origin": "openverse",
+    "query": "airport departure board flights information",
+    "title": "HK Airport Sign"
+  },
+  "departure-board-2": {
+    "role": "跨境出行 / 航班",
+    "license": "BY 2.0",
+    "credit": "expertinfantry",
+    "source_url": "https://www.flickr.com/photos/58297778@N04/5417089584",
+    "origin": "openverse",
+    "query": "airport departure board flights information",
+    "title": "U.S Military Forces in Bosnia - Operation Joint Endeavor"
+  },
+  "luggage": {
+    "role": "跨境出行 / 行李",
+    "license": "BY 2.0",
+    "credit": "skyepeale",
+    "source_url": "https://www.flickr.com/photos/36373626@N02/4105786757",
+    "origin": "openverse",
+    "query": "suitcase luggage travel airport",
+    "title": "Mulholland Brothers Safari Bag"
+  },
+  "luggage-2": {
+    "role": "跨境出行 / 行李",
+    "license": "BY 2.0",
+    "credit": "kalleboo",
+    "source_url": "https://www.flickr.com/photos/82365211@N00/6623729071",
+    "origin": "openverse",
+    "query": "suitcase luggage travel airport",
+    "title": "Packed and ready to go"
+  },
+  "globe-map": {
+    "role": "跨境 / 全球",
+    "license": "BY 2.0",
+    "credit": "Me in ME",
+    "source_url": "https://www.flickr.com/photos/12357841@N02/14755115057",
+    "origin": "openverse",
+    "query": "globe world map business desktop",
+    "title": "DeLorme Globe"
+  },
+  "globe-map-2": {
+    "role": "跨境 / 全球",
+    "license": "BY 2.0",
+    "credit": "Norman B. Leventhal Map Center at the BPL",
+    "source_url": "https://www.flickr.com/photos/24528911@N05/2710794900",
+    "origin": "openverse",
+    "query": "globe world map business desktop",
+    "title": "Noua totius terrarum orbis geographica ac hydrographica tabula"
+  },
+  "airplane-window": {
+    "role": "跨境 / 航程",
+    "license": "BY 2.0",
+    "credit": "Fraser Mummery",
+    "source_url": "https://www.flickr.com/photos/73014677@N05/6592161589",
+    "origin": "openverse",
+    "query": "airplane wing window sky clouds",
+    "title": "Wing"
+  },
+  "airplane-window-2": {
+    "role": "跨境 / 航程",
+    "license": "BY 2.0",
+    "credit": "laszlo-photo",
+    "source_url": "https://www.flickr.com/photos/40467171@N00/3412829468",
+    "origin": "openverse",
+    "query": "airplane wing window sky clouds",
+    "title": "Wales by Window"
+  },
+  "mobile-pay-phones": {
+    "role": "支付工具 / 移动支付",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7621384/pexels-photo-7621384.jpeg",
+    "origin": "curated"
+  },
+  "desk-topdown": {
+    "role": "办公 / 远程协作",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/5239870/pexels-photo-5239870.jpeg",
+    "origin": "curated"
+  },
+  "finance-night": {
+    "role": "税务合规 / 财务核算",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/34862432/pexels-photo-34862432.jpeg",
+    "origin": "curated"
+  },
+  "strategy-meeting": {
+    "role": "咨询服务 / 策略会",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/36766684/pexels-photo-36766684.jpeg",
+    "origin": "curated"
+  },
+  "office-plant-dark": {
+    "role": "办公空间 / 氛围",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/25524617/pexels-photo-25524617.jpeg",
+    "origin": "curated"
+  },
+  "bank-heritage": {
+    "role": "银行开户 / 银行建筑",
+    "license": "Pexels License",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38081993/pexels-photo-38081993.jpeg",
+    "origin": "curated"
+  },
+  "hk-city-iso": {
+    "role": "香港城市与地标",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "hong kong",
+    "title": "iso republic hong kong city by ocean at sunset"
+  },
+  "hk-city-iso-2": {
+    "role": "香港城市与地标",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "hong kong",
+    "title": "iso republic a misty view over a suburb in hong kong"
+  },
+  "hk-city-iso-3": {
+    "role": "香港城市与地标",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "hong kong",
+    "title": "hong kong building"
+  },
+  "skyscraper-iso": {
+    "role": "香港城市与地标",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "skyscraper",
+    "title": "iso republic skyscraper_double_perspective_tall"
+  },
+  "skyscraper-iso-2": {
+    "role": "香港城市与地标",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "skyscraper",
+    "title": "iso republic nyc skyscraper blue sky free stock photo"
+  },
+  "skyscraper-iso-3": {
+    "role": "香港城市与地标",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "skyscraper",
+    "title": "iso republic skyscraper"
+  },
+  "legal-desk-iso": {
+    "role": "公司注册与法务",
+    "license": "BY 2.0",
+    "credit": "Steve Snodgrass",
+    "source_url": "https://www.flickr.com/photos/10710442@N08/5480863464",
+    "origin": "openverse",
+    "query": "contract",
+    "title": "CONTRACT"
+  },
+  "legal-desk-iso-2": {
+    "role": "公司注册与法务",
+    "license": "BY 2.0",
+    "credit": "NobMouse",
+    "source_url": "https://www.flickr.com/photos/14652415@N07/4052848608",
+    "origin": "openverse",
+    "query": "contract",
+    "title": "Contracts"
+  },
+  "legal-desk-iso-3": {
+    "role": "公司注册与法务",
+    "license": "BY 2.0",
+    "credit": "U.S. Army Combat Capabilities Development Command",
+    "source_url": "https://www.flickr.com/photos/34402227@N03/15651131037",
+    "origin": "openverse",
+    "query": "contract",
+    "title": "RDECOM shares contracting priorities with industry at 2014 APBI"
+  },
+  "office-desk-iso": {
+    "role": "办公团队咨询",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "office desk",
+    "title": "iso republic keyboard plant desk free stock photo"
+  },
+  "office-desk-iso-2": {
+    "role": "办公团队咨询",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "office desk",
+    "title": "iso republic shoes on desk"
+  },
+  "office-desk-iso-3": {
+    "role": "办公团队咨询",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "office desk",
+    "title": "iso republic photographer desk lens phone"
+  },
+  "team-meeting-iso": {
+    "role": "办公团队咨询",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "team meeting",
+    "title": "iso republic meeting ipad blonde"
+  },
+  "team-meeting-iso-2": {
+    "role": "办公团队咨询",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "team meeting",
+    "title": "iso republic women meeting boss"
+  },
+  "team-meeting-iso-3": {
+    "role": "办公团队咨询",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "team meeting",
+    "title": "iso republic people having meeting outside"
+  },
+  "passport-iso": {
+    "role": "跨境出行 / 证件",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "passport",
+    "title": "iso republic american passport"
+  },
+  "passport-iso-2": {
+    "role": "跨境出行 / 证件",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "passport",
+    "title": "iso republic passports travel wooden"
+  },
+  "passport-iso-3": {
+    "role": "跨境出行 / 证件",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "passport",
+    "title": "passport map"
+  },
+  "airport-iso": {
+    "role": "跨境出行 / 机场",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "airport",
+    "title": "bangkok airport architecture plane black white 1"
+  },
+  "airport-iso-2": {
+    "role": "跨境出行 / 机场",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "airport",
+    "title": "airport wait"
+  },
+  "airport-iso-3": {
+    "role": "跨境出行 / 机场",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "airport",
+    "title": "airport passengers"
+  },
+  "container-iso": {
+    "role": "物流与贸易 / 货柜",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "shipping container",
+    "title": "blue containers"
+  },
+  "container-iso-2": {
+    "role": "物流与贸易 / 货柜",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "shipping container",
+    "title": "shipping containers"
+  },
+  "container-iso-3": {
+    "role": "物流与贸易 / 货柜",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "shipping container",
+    "title": "container crop"
+  },
+  "warehouse-iso": {
+    "role": "物流与贸易 / 仓储",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "warehouse",
+    "title": "iso republic brick warehouse free stock photo"
+  },
+  "accounting-iso": {
+    "role": "税务与合规",
+    "license": "BY 2.0",
+    "credit": "born1945",
+    "source_url": "https://www.flickr.com/photos/12567713@N00/2662247465",
+    "origin": "openverse",
+    "query": "accounting",
+    "title": "IBM 403 Accounting Machine"
+  },
+  "accounting-iso-2": {
+    "role": "税务与合规",
+    "license": "BY 2.0",
+    "credit": "Anoka County Library",
+    "source_url": "https://www.flickr.com/photos/62258409@N06/7129117969",
+    "origin": "openverse",
+    "query": "accounting",
+    "title": "RUM Small Business Accounting"
+  },
+  "accounting-iso-3": {
+    "role": "税务与合规",
+    "license": "BY 2.0",
+    "credit": "Dennis Wong",
+    "source_url": "https://www.flickr.com/photos/97247234@N00/3867706307",
+    "origin": "openverse",
+    "query": "accounting",
+    "title": "Relax, Mr. Accountant"
+  },
+  "banking-iso": {
+    "role": "银行支付金融",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "bank",
+    "title": "iso republic piggy bank finance"
+  },
+  "banking-iso-2": {
+    "role": "银行支付金融",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "bank",
+    "title": "picography bank sunrise 1"
+  },
+  "banking-iso-3": {
+    "role": "银行支付金融",
+    "license": "CC0 1.0",
+    "credit": "ISO Republic",
+    "source_url": "https://isorepublic.com/",
+    "origin": "openverse",
+    "query": "bank",
+    "title": "southbank"
+  }
+}
