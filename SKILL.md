@@ -201,6 +201,7 @@ F:\文章\
 | 正文排版规格、平台底座事实、历史问题清单 | [references/typesetting.md](references/typesetting.md) |
 | Markdown 排版稿格式、四平台差异与一稿多发顺序 | [references/platforms.md](references/platforms.md) |
 | 选排版风格、轮换规则、结论卡与结构件语法 | [references/layout-styles.md](references/layout-styles.md) |
+| 参考图色彩研究、深底构图与安静区、强调色占比 | [references/visual-composition.md](references/visual-composition.md) |
 | 61 篇语料清单、封面与配图谱系、逐年漂移数据 | [references/account-corpus.md](references/account-corpus.md) |
 | 起稿骨架 | `assets/article-template.html`、`assets/cover-2x1.html`、`assets/cover-1x1.html` |
 | 参考资料图 | `assets/reference-covers.jpg`（63 张封面）、`assets/reference-content-images.jpg`（55 张正文配图） |
