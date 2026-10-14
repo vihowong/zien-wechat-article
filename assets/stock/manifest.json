@@ -1,0 +1,4314 @@
+[
+  {
+    "slug": "ballpens-notebook",
+    "src_size": [
+      1800,
+      2699
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#C1BEB6",
+        "rgb": [
+          193,
+          190,
+          182
+        ],
+        "share": 0.345
+      },
+      {
+        "hex": "#C4C3BC",
+        "rgb": [
+          196,
+          195,
+          188
+        ],
+        "share": 0.281
+      },
+      {
+        "hex": "#C9CAC4",
+        "rgb": [
+          201,
+          202,
+          196
+        ],
+        "share": 0.25
+      },
+      {
+        "hex": "#998E83",
+        "rgb": [
+          153,
+          142,
+          131
+        ],
+        "share": 0.125
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 188.1,
+        "std_luma": 25.8,
+        "edge_density": 4.7
+      },
+      "right": {
+        "mean_luma": 180.1,
+        "std_luma": 33.7,
+        "edge_density": 5.3
+      },
+      "top": {
+        "mean_luma": 181.1,
+        "std_luma": 30.7,
+        "edge_density": 4.2
+      },
+      "bottom": {
+        "mean_luma": 183.1,
+        "std_luma": 34.2,
+        "edge_density": 7.7
+      },
+      "left-upper": {
+        "mean_luma": 188.5,
+        "std_luma": 18.5,
+        "edge_density": 3.0
+      },
+      "left-lower": {
+        "mean_luma": 188.4,
+        "std_luma": 30.3,
+        "edge_density": 6.1
+      },
+      "right-upper": {
+        "mean_luma": 181.8,
+        "std_luma": 32.8,
+        "edge_density": 3.7
+      },
+      "right-lower": {
+        "mean_luma": 182.3,
+        "std_luma": 32.3,
+        "edge_density": 6.3
+      },
+      "centre": {
+        "mean_luma": 190.2,
+        "std_luma": 26.3,
+        "edge_density": 4.2
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 1.89,
+      "contrast_ink": 9.21,
+      "ink": "dark",
+      "contrast_raw": 9.21,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 19.2
+      },
+      {
+        "no": "34",
+        "name": "THE PARTING GLASS",
+        "key": "#027991",
+        "swatches": [
+          "#439B85",
+          "#027991",
+          "#212E50",
+          "#BCD8C1",
+          "#E9D984"
+        ],
+        "cost": 32.1
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 33.7
+      }
+    ],
+    "file": "img/ballpens-notebook.jpg",
+    "out_size": [
+      1400,
+      2099
+    ],
+    "out_bytes": 152893,
+    "role": "公司文件 / 文具",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7657385/pexels-photo-7657385.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "business-people",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#26231C",
+        "rgb": [
+          38,
+          35,
+          28
+        ],
+        "share": 0.285
+      },
+      {
+        "hex": "#99908A",
+        "rgb": [
+          153,
+          144,
+          138
+        ],
+        "share": 0.284
+      },
+      {
+        "hex": "#E5E5E5",
+        "rgb": [
+          229,
+          229,
+          229
+        ],
+        "share": 0.232
+      },
+      {
+        "hex": "#534E49",
+        "rgb": [
+          83,
+          78,
+          73
+        ],
+        "share": 0.199
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 82.6,
+        "std_luma": 56.8,
+        "edge_density": 16.4
+      },
+      "right": {
+        "mean_luma": 162.5,
+        "std_luma": 73.6,
+        "edge_density": 13.9
+      },
+      "top": {
+        "mean_luma": 159.3,
+        "std_luma": 75.4,
+        "edge_density": 17.0
+      },
+      "bottom": {
+        "mean_luma": 93.3,
+        "std_luma": 63.8,
+        "edge_density": 13.3
+      },
+      "left-upper": {
+        "mean_luma": 104.5,
+        "std_luma": 62.7,
+        "edge_density": 19.6
+      },
+      "left-lower": {
+        "mean_luma": 68.5,
+        "std_luma": 48.8,
+        "edge_density": 13.6
+      },
+      "right-upper": {
+        "mean_luma": 188.6,
+        "std_luma": 64.2,
+        "edge_density": 14.9
+      },
+      "right-lower": {
+        "mean_luma": 128.5,
+        "std_luma": 64.4,
+        "edge_density": 14.9
+      },
+      "centre": {
+        "mean_luma": 92.5,
+        "std_luma": 58.2,
+        "edge_density": 20.6
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-lower",
+      "contrast_white": 9.66,
+      "contrast_ink": 1.8,
+      "ink": "white",
+      "contrast_raw": 9.66,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 38.3
+      },
+      {
+        "no": "16",
+        "name": "FALLING SHORT",
+        "key": "#B36E63",
+        "swatches": [
+          "#352044",
+          "#B36E63",
+          "#69355B",
+          "#B379A0",
+          "#EAD4C9"
+        ],
+        "cost": 39.1
+      },
+      {
+        "no": "77",
+        "name": "WASTELAND",
+        "key": "#A56700",
+        "swatches": [
+          "#EACCF2",
+          "#958ACE",
+          "#1A1D0C",
+          "#4D7960",
+          "#A56700"
+        ],
+        "cost": 41.8
+      }
+    ],
+    "file": "img/business-people.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 152624,
+    "role": "团队 / 商务人士",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7414275/pexels-photo-7414275.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "busy-harbour",
+    "src_size": [
+      1920,
+      1190
+    ],
+    "ratio": 1.61,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#384043",
+        "rgb": [
+          56,
+          64,
+          67
+        ],
+        "share": 0.266
+      },
+      {
+        "hex": "#7F9BC5",
+        "rgb": [
+          127,
+          155,
+          197
+        ],
+        "share": 0.258
+      },
+      {
+        "hex": "#646763",
+        "rgb": [
+          100,
+          103,
+          99
+        ],
+        "share": 0.246
+      },
+      {
+        "hex": "#A1BBE1",
+        "rgb": [
+          161,
+          187,
+          225
+        ],
+        "share": 0.229
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 135.2,
+        "std_luma": 54.8,
+        "edge_density": 10.8
+      },
+      "right": {
+        "mean_luma": 116.3,
+        "std_luma": 44.6,
+        "edge_density": 11.1
+      },
+      "top": {
+        "mean_luma": 170.3,
+        "std_luma": 24.7,
+        "edge_density": 3.8
+      },
+      "bottom": {
+        "mean_luma": 83.8,
+        "std_luma": 34.5,
+        "edge_density": 16.3
+      },
+      "left-upper": {
+        "mean_luma": 171.3,
+        "std_luma": 33.6,
+        "edge_density": 5.6
+      },
+      "left-lower": {
+        "mean_luma": 95.8,
+        "std_luma": 39.9,
+        "edge_density": 16.2
+      },
+      "right-upper": {
+        "mean_luma": 146.7,
+        "std_luma": 29.8,
+        "edge_density": 7.7
+      },
+      "right-lower": {
+        "mean_luma": 84.3,
+        "std_luma": 35.9,
+        "edge_density": 16.2
+      },
+      "centre": {
+        "mean_luma": 123.8,
+        "std_luma": 52.3,
+        "edge_density": 12.1
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 3.08,
+      "contrast_ink": 5.64,
+      "ink": "dark",
+      "contrast_raw": 5.64,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 24.7
+      },
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 34.8
+      },
+      {
+        "no": "39",
+        "name": "GHOST TOWN",
+        "key": "#568C68",
+        "swatches": [
+          "#568C68",
+          "#A6A6A6",
+          "#595959",
+          "#585858",
+          "#0D0D0D"
+        ],
+        "cost": 44.6
+      }
+    ],
+    "file": "img/busy-harbour.jpg",
+    "out_size": [
+      1400,
+      867
+    ],
+    "out_bytes": 170121,
+    "role": "深底 / 维港",
+    "license": "CC0 / Public Domain (no attribution, no share-alike)",
+    "credit": "Wikimedia Commons (CC0)",
+    "source_url": ""
+  },
+  {
+    "slug": "cargo-plane",
+    "src_size": [
+      1800,
+      1013
+    ],
+    "ratio": 1.78,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#6D7C72",
+        "rgb": [
+          109,
+          124,
+          114
+        ],
+        "share": 0.309
+      },
+      {
+        "hex": "#61746B",
+        "rgb": [
+          97,
+          116,
+          107
+        ],
+        "share": 0.301
+      },
+      {
+        "hex": "#90ABA0",
+        "rgb": [
+          144,
+          171,
+          160
+        ],
+        "share": 0.204
+      },
+      {
+        "hex": "#415343",
+        "rgb": [
+          65,
+          83,
+          67
+        ],
+        "share": 0.186
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 122.1,
+        "std_luma": 36.7,
+        "edge_density": 11.3
+      },
+      "right": {
+        "mean_luma": 115.7,
+        "std_luma": 38.7,
+        "edge_density": 13.1
+      },
+      "top": {
+        "mean_luma": 114.5,
+        "std_luma": 11.3,
+        "edge_density": 1.4
+      },
+      "bottom": {
+        "mean_luma": 126.9,
+        "std_luma": 43.0,
+        "edge_density": 19.1
+      },
+      "left-upper": {
+        "mean_luma": 110.0,
+        "std_luma": 25.3,
+        "edge_density": 5.4
+      },
+      "left-lower": {
+        "mean_luma": 128.4,
+        "std_luma": 47.4,
+        "edge_density": 18.3
+      },
+      "right-upper": {
+        "mean_luma": 106.5,
+        "std_luma": 28.0,
+        "edge_density": 6.1
+      },
+      "right-lower": {
+        "mean_luma": 121.0,
+        "std_luma": 47.4,
+        "edge_density": 21.4
+      },
+      "centre": {
+        "mean_luma": 119.7,
+        "std_luma": 46.1,
+        "edge_density": 14.7
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 5.1,
+      "contrast_ink": 3.41,
+      "ink": "white",
+      "contrast_raw": 5.1,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 26.5
+      },
+      {
+        "no": "39",
+        "name": "GHOST TOWN",
+        "key": "#568C68",
+        "swatches": [
+          "#568C68",
+          "#A6A6A6",
+          "#595959",
+          "#585858",
+          "#0D0D0D"
+        ],
+        "cost": 27.8
+      },
+      {
+        "no": "102",
+        "name": "DRUNKEN SAILER",
+        "key": "#BA8A2E",
+        "swatches": [
+          "#CCB366",
+          "#BA8A2E",
+          "#9D8854",
+          "#6D7F87",
+          "#364A51"
+        ],
+        "cost": 32.6
+      }
+    ],
+    "file": "img/cargo-plane.jpg",
+    "out_size": [
+      1400,
+      787
+    ],
+    "out_bytes": 136074,
+    "role": "国际往来 / 空运",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/33805265/pexels-photo-33805265.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "cargolux",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#7DB4DA",
+        "rgb": [
+          125,
+          180,
+          218
+        ],
+        "share": 0.368
+      },
+      {
+        "hex": "#71A0C4",
+        "rgb": [
+          113,
+          160,
+          196
+        ],
+        "share": 0.275
+      },
+      {
+        "hex": "#99BED8",
+        "rgb": [
+          153,
+          190,
+          216
+        ],
+        "share": 0.188
+      },
+      {
+        "hex": "#4B575D",
+        "rgb": [
+          75,
+          87,
+          93
+        ],
+        "share": 0.169
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 138.2,
+        "std_luma": 53.1,
+        "edge_density": 10.4
+      },
+      "right": {
+        "mean_luma": 158.7,
+        "std_luma": 36.0,
+        "edge_density": 6.2
+      },
+      "top": {
+        "mean_luma": 155.8,
+        "std_luma": 22.4,
+        "edge_density": 4.3
+      },
+      "bottom": {
+        "mean_luma": 146.4,
+        "std_luma": 56.7,
+        "edge_density": 7.7
+      },
+      "left-upper": {
+        "mean_luma": 150.0,
+        "std_luma": 34.1,
+        "edge_density": 9.2
+      },
+      "left-lower": {
+        "mean_luma": 126.4,
+        "std_luma": 66.0,
+        "edge_density": 14.6
+      },
+      "right-upper": {
+        "mean_luma": 154.8,
+        "std_luma": 33.1,
+        "edge_density": 8.3
+      },
+      "right-lower": {
+        "mean_luma": 156.2,
+        "std_luma": 44.9,
+        "edge_density": 6.3
+      },
+      "centre": {
+        "mean_luma": 127.3,
+        "std_luma": 64.3,
+        "edge_density": 20.4
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 2.79,
+      "contrast_ink": 6.25,
+      "ink": "dark",
+      "contrast_raw": 6.25,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "21",
+        "name": "LETHARGY",
+        "key": "#5FABA7",
+        "swatches": [
+          "#417975",
+          "#5FABA7",
+          "#6BB1AD",
+          "#96CEC9",
+          "#E1F0F1"
+        ],
+        "cost": 34.1
+      },
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 36.3
+      },
+      {
+        "no": "103",
+        "name": "DANCE MONKEY",
+        "key": "#E27000",
+        "swatches": [
+          "#DC3433",
+          "#E27000",
+          "#ED928D",
+          "#6E96BC",
+          "#6DC4D8"
+        ],
+        "cost": 40.5
+      }
+    ],
+    "file": "img/cargolux.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 82570,
+    "role": "国际往来 / 货运航空",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/33902229/pexels-photo-33902229.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "crane-loading",
+    "src_size": [
+      1800,
+      1197
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#6A4443",
+        "rgb": [
+          106,
+          68,
+          67
+        ],
+        "share": 0.34
+      },
+      {
+        "hex": "#35201F",
+        "rgb": [
+          53,
+          32,
+          31
+        ],
+        "share": 0.238
+      },
+      {
+        "hex": "#891E1C",
+        "rgb": [
+          137,
+          30,
+          28
+        ],
+        "share": 0.225
+      },
+      {
+        "hex": "#857B77",
+        "rgb": [
+          133,
+          123,
+          119
+        ],
+        "share": 0.197
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 79.4,
+        "std_luma": 45.2,
+        "edge_density": 15.0
+      },
+      "right": {
+        "mean_luma": 66.7,
+        "std_luma": 30.6,
+        "edge_density": 12.9
+      },
+      "top": {
+        "mean_luma": 65.0,
+        "std_luma": 35.1,
+        "edge_density": 18.0
+      },
+      "bottom": {
+        "mean_luma": 81.6,
+        "std_luma": 40.0,
+        "edge_density": 9.2
+      },
+      "left-upper": {
+        "mean_luma": 70.9,
+        "std_luma": 38.7,
+        "edge_density": 18.7
+      },
+      "left-lower": {
+        "mean_luma": 85.0,
+        "std_luma": 48.6,
+        "edge_density": 12.0
+      },
+      "right-upper": {
+        "mean_luma": 61.0,
+        "std_luma": 33.0,
+        "edge_density": 16.8
+      },
+      "right-lower": {
+        "mean_luma": 75.0,
+        "std_luma": 32.4,
+        "edge_density": 9.4
+      },
+      "centre": {
+        "mean_luma": 82.8,
+        "std_luma": 41.7,
+        "edge_density": 15.9
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 8.72,
+      "contrast_ink": 2.0,
+      "ink": "white",
+      "contrast_raw": 8.72,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 33.7
+      },
+      {
+        "no": "19",
+        "name": "DNA",
+        "key": "#B3A131",
+        "swatches": [
+          "#AB4439",
+          "#742731",
+          "#76523C",
+          "#B3A131",
+          "#516D19"
+        ],
+        "cost": 43.8
+      },
+      {
+        "no": "93",
+        "name": "CAROLINE",
+        "key": "#63264F",
+        "swatches": [
+          "#818C81",
+          "#745B85",
+          "#745983",
+          "#4E2A55",
+          "#63264F"
+        ],
+        "cost": 44.0
+      }
+    ],
+    "file": "img/crane-loading.jpg",
+    "out_size": [
+      1400,
+      931
+    ],
+    "out_bytes": 260793,
+    "role": "物流与贸易 / 装柜",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/28438281/pexels-photo-28438281.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "finance-district",
+    "src_size": [
+      1800,
+      2701
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#394878",
+        "rgb": [
+          57,
+          72,
+          120
+        ],
+        "share": 0.407
+      },
+      {
+        "hex": "#A4A3A6",
+        "rgb": [
+          164,
+          163,
+          166
+        ],
+        "share": 0.249
+      },
+      {
+        "hex": "#676D80",
+        "rgb": [
+          103,
+          109,
+          128
+        ],
+        "share": 0.207
+      },
+      {
+        "hex": "#2D3556",
+        "rgb": [
+          45,
+          53,
+          86
+        ],
+        "share": 0.136
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 97.3,
+        "std_luma": 46.7,
+        "edge_density": 16.3
+      },
+      "right": {
+        "mean_luma": 103.3,
+        "std_luma": 51.0,
+        "edge_density": 17.0
+      },
+      "top": {
+        "mean_luma": 76.8,
+        "std_luma": 31.9,
+        "edge_density": 3.7
+      },
+      "bottom": {
+        "mean_luma": 115.8,
+        "std_luma": 54.9,
+        "edge_density": 28.7
+      },
+      "left-upper": {
+        "mean_luma": 77.5,
+        "std_luma": 27.1,
+        "edge_density": 3.7
+      },
+      "left-lower": {
+        "mean_luma": 120.0,
+        "std_luma": 51.8,
+        "edge_density": 28.8
+      },
+      "right-upper": {
+        "mean_luma": 93.5,
+        "std_luma": 45.6,
+        "edge_density": 9.3
+      },
+      "right-lower": {
+        "mean_luma": 113.8,
+        "std_luma": 52.9,
+        "edge_density": 24.4
+      },
+      "centre": {
+        "mean_luma": 109.3,
+        "std_luma": 45.9,
+        "edge_density": 12.7
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 8.39,
+      "contrast_ink": 2.08,
+      "ink": "white",
+      "contrast_raw": 8.39,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 29.1
+      },
+      {
+        "no": "92",
+        "name": "FAR AWAY",
+        "key": "#0C0C56",
+        "swatches": [
+          "#B59A7D",
+          "#7F6378",
+          "#544E72",
+          "#503768",
+          "#0C0C56"
+        ],
+        "cost": 33.8
+      },
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 34.7
+      }
+    ],
+    "file": "img/finance-district.jpg",
+    "out_size": [
+      1400,
+      2100
+    ],
+    "out_bytes": 442494,
+    "role": "银行金融 / 金融区",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/36685872/pexels-photo-36685872.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "highrise-up",
+    "src_size": [
+      1800,
+      2705
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#EAF6FE",
+        "rgb": [
+          234,
+          246,
+          254
+        ],
+        "share": 0.311
+      },
+      {
+        "hex": "#5D8598",
+        "rgb": [
+          93,
+          133,
+          152
+        ],
+        "share": 0.306
+      },
+      {
+        "hex": "#2F3E42",
+        "rgb": [
+          47,
+          62,
+          66
+        ],
+        "share": 0.219
+      },
+      {
+        "hex": "#99C7E2",
+        "rgb": [
+          153,
+          199,
+          226
+        ],
+        "share": 0.164
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 173.4,
+        "std_luma": 75.3,
+        "edge_density": 21.5
+      },
+      "right": {
+        "mean_luma": 137.5,
+        "std_luma": 71.1,
+        "edge_density": 18.8
+      },
+      "top": {
+        "mean_luma": 194.8,
+        "std_luma": 58.2,
+        "edge_density": 10.3
+      },
+      "bottom": {
+        "mean_luma": 121.6,
+        "std_luma": 71.2,
+        "edge_density": 29.0
+      },
+      "left-upper": {
+        "mean_luma": 194.0,
+        "std_luma": 61.6,
+        "edge_density": 13.3
+      },
+      "left-lower": {
+        "mean_luma": 142.8,
+        "std_luma": 82.3,
+        "edge_density": 33.1
+      },
+      "right-upper": {
+        "mean_luma": 161.0,
+        "std_luma": 71.3,
+        "edge_density": 16.9
+      },
+      "right-lower": {
+        "mean_luma": 102.2,
+        "std_luma": 57.2,
+        "edge_density": 24.3
+      },
+      "centre": {
+        "mean_luma": 115.6,
+        "std_luma": 60.8,
+        "edge_density": 32.7
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 5.72,
+      "contrast_ink": 3.04,
+      "ink": "white",
+      "contrast_raw": 5.72,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "21",
+        "name": "LETHARGY",
+        "key": "#5FABA7",
+        "swatches": [
+          "#417975",
+          "#5FABA7",
+          "#6BB1AD",
+          "#96CEC9",
+          "#E1F0F1"
+        ],
+        "cost": 39.6
+      },
+      {
+        "no": "34",
+        "name": "THE PARTING GLASS",
+        "key": "#027991",
+        "swatches": [
+          "#439B85",
+          "#027991",
+          "#212E50",
+          "#BCD8C1",
+          "#E9D984"
+        ],
+        "cost": 51.4
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 53.2
+      }
+    ],
+    "file": "img/highrise-up.jpg",
+    "out_size": [
+      1400,
+      2103
+    ],
+    "out_bytes": 537167,
+    "role": "封面 / 仰视高楼",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/8758152/pexels-photo-8758152.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hiring-meeting",
+    "src_size": [
+      1800,
+      2700
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#2B2521",
+        "rgb": [
+          43,
+          37,
+          33
+        ],
+        "share": 0.282
+      },
+      {
+        "hex": "#BDBBB4",
+        "rgb": [
+          189,
+          187,
+          180
+        ],
+        "share": 0.269
+      },
+      {
+        "hex": "#F1F2F3",
+        "rgb": [
+          241,
+          242,
+          243
+        ],
+        "share": 0.258
+      },
+      {
+        "hex": "#76746D",
+        "rgb": [
+          118,
+          116,
+          109
+        ],
+        "share": 0.191
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 162.4,
+        "std_luma": 58.4,
+        "edge_density": 11.4
+      },
+      "right": {
+        "mean_luma": 129.3,
+        "std_luma": 93.7,
+        "edge_density": 8.7
+      },
+      "top": {
+        "mean_luma": 188.4,
+        "std_luma": 70.4,
+        "edge_density": 11.4
+      },
+      "bottom": {
+        "mean_luma": 114.5,
+        "std_luma": 71.8,
+        "edge_density": 6.8
+      },
+      "left-upper": {
+        "mean_luma": 174.5,
+        "std_luma": 63.6,
+        "edge_density": 14.3
+      },
+      "left-lower": {
+        "mean_luma": 150.9,
+        "std_luma": 54.5,
+        "edge_density": 9.0
+      },
+      "right-upper": {
+        "mean_luma": 181.0,
+        "std_luma": 86.7,
+        "edge_density": 8.9
+      },
+      "right-lower": {
+        "mean_luma": 83.3,
+        "std_luma": 72.2,
+        "edge_density": 9.5
+      },
+      "centre": {
+        "mean_luma": 156.5,
+        "std_luma": 77.7,
+        "edge_density": 14.2
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-lower",
+      "contrast_white": 2.92,
+      "contrast_ink": 5.95,
+      "ink": "dark",
+      "contrast_raw": 5.95,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 39.5
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 40.5
+      },
+      {
+        "no": "77",
+        "name": "WASTELAND",
+        "key": "#A56700",
+        "swatches": [
+          "#EACCF2",
+          "#958ACE",
+          "#1A1D0C",
+          "#4D7960",
+          "#A56700"
+        ],
+        "cost": 44.6
+      }
+    ],
+    "file": "img/hiring-meeting.jpg",
+    "out_size": [
+      1400,
+      2100
+    ],
+    "out_bytes": 257182,
+    "role": "咨询服务 / 洽谈",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/5439373/pexels-photo-5439373.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hk-central-street",
+    "src_size": [
+      1800,
+      1350
+    ],
+    "ratio": 1.33,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#B3A697",
+        "rgb": [
+          179,
+          166,
+          151
+        ],
+        "share": 0.302
+      },
+      {
+        "hex": "#3C312E",
+        "rgb": [
+          60,
+          49,
+          46
+        ],
+        "share": 0.256
+      },
+      {
+        "hex": "#736E69",
+        "rgb": [
+          115,
+          110,
+          105
+        ],
+        "share": 0.221
+      },
+      {
+        "hex": "#D9CCAD",
+        "rgb": [
+          217,
+          204,
+          173
+        ],
+        "share": 0.22
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 130.1,
+        "std_luma": 64.4,
+        "edge_density": 23.8
+      },
+      "right": {
+        "mean_luma": 137.4,
+        "std_luma": 64.1,
+        "edge_density": 20.3
+      },
+      "top": {
+        "mean_luma": 138.0,
+        "std_luma": 61.8,
+        "edge_density": 26.0
+      },
+      "bottom": {
+        "mean_luma": 160.5,
+        "std_luma": 54.3,
+        "edge_density": 16.3
+      },
+      "left-upper": {
+        "mean_luma": 111.0,
+        "std_luma": 60.4,
+        "edge_density": 28.5
+      },
+      "left-lower": {
+        "mean_luma": 133.8,
+        "std_luma": 67.7,
+        "edge_density": 20.6
+      },
+      "right-upper": {
+        "mean_luma": 127.3,
+        "std_luma": 66.5,
+        "edge_density": 25.0
+      },
+      "right-lower": {
+        "mean_luma": 136.3,
+        "std_luma": 63.3,
+        "edge_density": 16.6
+      },
+      "centre": {
+        "mean_luma": 95.9,
+        "std_luma": 60.2,
+        "edge_density": 32.8
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 3.53,
+      "contrast_ink": 4.93,
+      "ink": "dark",
+      "contrast_raw": 4.93,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 28.3
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 29.1
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 33.0
+      }
+    ],
+    "file": "img/hk-central-street.jpg",
+    "out_size": [
+      1400,
+      1050
+    ],
+    "out_bytes": 400653,
+    "role": "银行开户 / 中环",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/37815942/pexels-photo-37815942.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hk-kowloon-skyline",
+    "src_size": [
+      1800,
+      2527
+    ],
+    "ratio": 0.71,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#7FA9AD",
+        "rgb": [
+          127,
+          169,
+          173
+        ],
+        "share": 0.282
+      },
+      {
+        "hex": "#2B3637",
+        "rgb": [
+          43,
+          54,
+          55
+        ],
+        "share": 0.282
+      },
+      {
+        "hex": "#B9CACB",
+        "rgb": [
+          185,
+          202,
+          203
+        ],
+        "share": 0.265
+      },
+      {
+        "hex": "#596A67",
+        "rgb": [
+          89,
+          106,
+          103
+        ],
+        "share": 0.171
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 120.7,
+        "std_luma": 60.3,
+        "edge_density": 9.4
+      },
+      "right": {
+        "mean_luma": 136.2,
+        "std_luma": 58.7,
+        "edge_density": 16.3
+      },
+      "top": {
+        "mean_luma": 156.1,
+        "std_luma": 48.5,
+        "edge_density": 8.8
+      },
+      "bottom": {
+        "mean_luma": 85.3,
+        "std_luma": 48.7,
+        "edge_density": 18.5
+      },
+      "left-upper": {
+        "mean_luma": 154.8,
+        "std_luma": 50.2,
+        "edge_density": 5.4
+      },
+      "left-lower": {
+        "mean_luma": 97.9,
+        "std_luma": 56.5,
+        "edge_density": 13.1
+      },
+      "right-upper": {
+        "mean_luma": 167.6,
+        "std_luma": 43.6,
+        "edge_density": 11.2
+      },
+      "right-lower": {
+        "mean_luma": 111.6,
+        "std_luma": 58.6,
+        "edge_density": 19.3
+      },
+      "centre": {
+        "mean_luma": 161.6,
+        "std_luma": 49.7,
+        "edge_density": 7.7
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 2.79,
+      "contrast_ink": 6.25,
+      "ink": "dark",
+      "contrast_raw": 6.25,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 34.9
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 39.1
+      },
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 41.2
+      }
+    ],
+    "file": "img/hk-kowloon-skyline.jpg",
+    "out_size": [
+      1400,
+      1965
+    ],
+    "out_bytes": 487307,
+    "role": "强题深底 / 风险与税制",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": ""
+  },
+  {
+    "slug": "hk-skyline-dusk",
+    "src_size": [
+      1800,
+      1202
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#374268",
+        "rgb": [
+          55,
+          66,
+          104
+        ],
+        "share": 0.3
+      },
+      {
+        "hex": "#5F86CF",
+        "rgb": [
+          95,
+          134,
+          207
+        ],
+        "share": 0.276
+      },
+      {
+        "hex": "#222B4F",
+        "rgb": [
+          34,
+          43,
+          79
+        ],
+        "share": 0.242
+      },
+      {
+        "hex": "#49639F",
+        "rgb": [
+          73,
+          99,
+          159
+        ],
+        "share": 0.182
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 78.3,
+        "std_luma": 32.5,
+        "edge_density": 11.2
+      },
+      "right": {
+        "mean_luma": 91.9,
+        "std_luma": 40.2,
+        "edge_density": 12.8
+      },
+      "top": {
+        "mean_luma": 110.7,
+        "std_luma": 27.9,
+        "edge_density": 4.6
+      },
+      "bottom": {
+        "mean_luma": 66.1,
+        "std_luma": 31.5,
+        "edge_density": 16.7
+      },
+      "left-upper": {
+        "mean_luma": 93.7,
+        "std_luma": 29.8,
+        "edge_density": 8.1
+      },
+      "left-lower": {
+        "mean_luma": 63.3,
+        "std_luma": 28.3,
+        "edge_density": 15.3
+      },
+      "right-upper": {
+        "mean_luma": 106.7,
+        "std_luma": 37.1,
+        "edge_density": 7.7
+      },
+      "right-lower": {
+        "mean_luma": 72.0,
+        "std_luma": 32.9,
+        "edge_density": 17.4
+      },
+      "centre": {
+        "mean_luma": 82.2,
+        "std_luma": 36.5,
+        "edge_density": 17.7
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 6.51,
+      "contrast_ink": 2.67,
+      "ink": "white",
+      "contrast_raw": 6.51,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "20",
+        "name": "HOMELAND",
+        "key": "#D58A46",
+        "swatches": [
+          "#192B36",
+          "#295664",
+          "#56838B",
+          "#D58A46",
+          "#9D5D31"
+        ],
+        "cost": 40.1
+      },
+      {
+        "no": "32",
+        "name": "UP THE WOLVES",
+        "key": "#0F3059",
+        "swatches": [
+          "#3F6E8E",
+          "#293D42",
+          "#152518",
+          "#0F3059",
+          "#59301A"
+        ],
+        "cost": 42.8
+      },
+      {
+        "no": "102",
+        "name": "DRUNKEN SAILER",
+        "key": "#BA8A2E",
+        "swatches": [
+          "#CCB366",
+          "#BA8A2E",
+          "#9D8854",
+          "#6D7F87",
+          "#364A51"
+        ],
+        "cost": 46.0
+      }
+    ],
+    "file": "img/hk-skyline-dusk.jpg",
+    "out_size": [
+      1400,
+      934
+    ],
+    "out_bytes": 228431,
+    "role": "公司注册 / 通用封面",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/27228741/pexels-photo-27228741.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hk-skyline-night",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#3E75A1",
+        "rgb": [
+          62,
+          117,
+          161
+        ],
+        "share": 0.315
+      },
+      {
+        "hex": "#141718",
+        "rgb": [
+          20,
+          23,
+          24
+        ],
+        "share": 0.271
+      },
+      {
+        "hex": "#5F9CCA",
+        "rgb": [
+          95,
+          156,
+          202
+        ],
+        "share": 0.218
+      },
+      {
+        "hex": "#3C4351",
+        "rgb": [
+          60,
+          67,
+          81
+        ],
+        "share": 0.196
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 84.3,
+        "std_luma": 50.5,
+        "edge_density": 14.4
+      },
+      "right": {
+        "mean_luma": 89.4,
+        "std_luma": 50.8,
+        "edge_density": 14.2
+      },
+      "top": {
+        "mean_luma": 122.5,
+        "std_luma": 25.1,
+        "edge_density": 6.7
+      },
+      "bottom": {
+        "mean_luma": 46.4,
+        "std_luma": 35.3,
+        "edge_density": 18.3
+      },
+      "left-upper": {
+        "mean_luma": 117.7,
+        "std_luma": 39.4,
+        "edge_density": 11.5
+      },
+      "left-lower": {
+        "mean_luma": 54.7,
+        "std_luma": 41.2,
+        "edge_density": 18.7
+      },
+      "right-upper": {
+        "mean_luma": 122.8,
+        "std_luma": 34.1,
+        "edge_density": 9.8
+      },
+      "right-lower": {
+        "mean_luma": 62.7,
+        "std_luma": 49.1,
+        "edge_density": 19.5
+      },
+      "centre": {
+        "mean_luma": 106.1,
+        "std_luma": 55.9,
+        "edge_density": 20.4
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 4.24,
+      "contrast_ink": 4.1,
+      "ink": "white",
+      "contrast_raw": 4.24,
+      "scrim_alpha_needed": 6
+    },
+    "card_matches": [
+      {
+        "no": "32",
+        "name": "UP THE WOLVES",
+        "key": "#0F3059",
+        "swatches": [
+          "#3F6E8E",
+          "#293D42",
+          "#152518",
+          "#0F3059",
+          "#59301A"
+        ],
+        "cost": 33.0
+      },
+      {
+        "no": "20",
+        "name": "HOMELAND",
+        "key": "#D58A46",
+        "swatches": [
+          "#192B36",
+          "#295664",
+          "#56838B",
+          "#D58A46",
+          "#9D5D31"
+        ],
+        "cost": 42.4
+      },
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 42.5
+      }
+    ],
+    "file": "img/hk-skyline-night.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 253832,
+    "role": "深底封面 / 夜景",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/36606754/pexels-photo-36606754.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hk-street-cityscape",
+    "src_size": [
+      1800,
+      2696
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#111F27",
+        "rgb": [
+          17,
+          31,
+          39
+        ],
+        "share": 0.29
+      },
+      {
+        "hex": "#4F504E",
+        "rgb": [
+          79,
+          80,
+          78
+        ],
+        "share": 0.279
+      },
+      {
+        "hex": "#959184",
+        "rgb": [
+          149,
+          145,
+          132
+        ],
+        "share": 0.216
+      },
+      {
+        "hex": "#382E29",
+        "rgb": [
+          56,
+          46,
+          41
+        ],
+        "share": 0.214
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 72.9,
+        "std_luma": 43.7,
+        "edge_density": 19.0
+      },
+      "right": {
+        "mean_luma": 77.8,
+        "std_luma": 56.9,
+        "edge_density": 17.5
+      },
+      "top": {
+        "mean_luma": 78.5,
+        "std_luma": 56.6,
+        "edge_density": 17.9
+      },
+      "bottom": {
+        "mean_luma": 75.0,
+        "std_luma": 46.3,
+        "edge_density": 14.5
+      },
+      "left-upper": {
+        "mean_luma": 65.7,
+        "std_luma": 44.4,
+        "edge_density": 20.4
+      },
+      "left-lower": {
+        "mean_luma": 81.8,
+        "std_luma": 43.2,
+        "edge_density": 19.3
+      },
+      "right-upper": {
+        "mean_luma": 88.5,
+        "std_luma": 59.8,
+        "edge_density": 20.1
+      },
+      "right-lower": {
+        "mean_luma": 67.4,
+        "std_luma": 47.5,
+        "edge_density": 17.3
+      },
+      "centre": {
+        "mean_luma": 93.9,
+        "std_luma": 51.2,
+        "edge_density": 28.4
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-lower",
+      "contrast_white": 7.84,
+      "contrast_ink": 2.22,
+      "ink": "white",
+      "contrast_raw": 7.84,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 33.7
+      },
+      {
+        "no": "76",
+        "name": "WAIT FOR IT",
+        "key": "#FDE102",
+        "swatches": [
+          "#172E3E",
+          "#8B8C84",
+          "#584A19",
+          "#C2790E",
+          "#FDE102"
+        ],
+        "cost": 34.0
+      },
+      {
+        "no": "39",
+        "name": "GHOST TOWN",
+        "key": "#568C68",
+        "swatches": [
+          "#568C68",
+          "#A6A6A6",
+          "#595959",
+          "#585858",
+          "#0D0D0D"
+        ],
+        "cost": 36.0
+      }
+    ],
+    "file": "img/hk-street-cityscape.jpg",
+    "out_size": [
+      1400,
+      2096
+    ],
+    "out_bytes": 576216,
+    "role": "通用配图 / 城市",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/31310125/pexels-photo-31310125.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hk-tram-street",
+    "src_size": [
+      1800,
+      2400
+    ],
+    "ratio": 0.75,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#7A7775",
+        "rgb": [
+          122,
+          119,
+          117
+        ],
+        "share": 0.273
+      },
+      {
+        "hex": "#B5ABA1",
+        "rgb": [
+          181,
+          171,
+          161
+        ],
+        "share": 0.272
+      },
+      {
+        "hex": "#DAD1BD",
+        "rgb": [
+          218,
+          209,
+          189
+        ],
+        "share": 0.229
+      },
+      {
+        "hex": "#403E3E",
+        "rgb": [
+          64,
+          62,
+          62
+        ],
+        "share": 0.227
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 155.9,
+        "std_luma": 58.7,
+        "edge_density": 21.4
+      },
+      "right": {
+        "mean_luma": 128.0,
+        "std_luma": 61.3,
+        "edge_density": 21.1
+      },
+      "top": {
+        "mean_luma": 136.6,
+        "std_luma": 63.7,
+        "edge_density": 20.6
+      },
+      "bottom": {
+        "mean_luma": 169.7,
+        "std_luma": 49.2,
+        "edge_density": 18.9
+      },
+      "left-upper": {
+        "mean_luma": 153.6,
+        "std_luma": 62.6,
+        "edge_density": 21.0
+      },
+      "left-lower": {
+        "mean_luma": 150.7,
+        "std_luma": 53.8,
+        "edge_density": 23.0
+      },
+      "right-upper": {
+        "mean_luma": 108.2,
+        "std_luma": 52.4,
+        "edge_density": 23.3
+      },
+      "right-lower": {
+        "mean_luma": 146.8,
+        "std_luma": 65.6,
+        "edge_density": 19.8
+      },
+      "centre": {
+        "mean_luma": 127.1,
+        "std_luma": 60.6,
+        "edge_density": 30.2
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-lower",
+      "contrast_white": 2.93,
+      "contrast_ink": 5.94,
+      "ink": "dark",
+      "contrast_raw": 5.94,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 25.1
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 35.1
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 37.0
+      }
+    ],
+    "file": "img/hk-tram-street.jpg",
+    "out_size": [
+      1400,
+      1866
+    ],
+    "out_bytes": 621966,
+    "role": "城市生活 / 通栏",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/37815922/pexels-photo-37815922.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hk-victoria-harbour",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#D2DFEA",
+        "rgb": [
+          210,
+          223,
+          234
+        ],
+        "share": 0.319
+      },
+      {
+        "hex": "#97BBCF",
+        "rgb": [
+          151,
+          187,
+          207
+        ],
+        "share": 0.299
+      },
+      {
+        "hex": "#5B92A8",
+        "rgb": [
+          91,
+          146,
+          168
+        ],
+        "share": 0.203
+      },
+      {
+        "hex": "#BDD2E2",
+        "rgb": [
+          189,
+          210,
+          226
+        ],
+        "share": 0.18
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 178.9,
+        "std_luma": 38.7,
+        "edge_density": 5.6
+      },
+      "right": {
+        "mean_luma": 194.5,
+        "std_luma": 28.5,
+        "edge_density": 3.7
+      },
+      "top": {
+        "mean_luma": 216.0,
+        "std_luma": 8.7,
+        "edge_density": 0.7
+      },
+      "bottom": {
+        "mean_luma": 155.9,
+        "std_luma": 29.5,
+        "edge_density": 8.1
+      },
+      "left-upper": {
+        "mean_luma": 207.1,
+        "std_luma": 16.6,
+        "edge_density": 2.0
+      },
+      "left-lower": {
+        "mean_luma": 155.0,
+        "std_luma": 33.0,
+        "edge_density": 9.0
+      },
+      "right-upper": {
+        "mean_luma": 215.3,
+        "std_luma": 11.4,
+        "edge_density": 1.1
+      },
+      "right-lower": {
+        "mean_luma": 174.3,
+        "std_luma": 22.6,
+        "edge_density": 6.3
+      },
+      "centre": {
+        "mean_luma": 195.2,
+        "std_luma": 25.0,
+        "edge_density": 5.5
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 1.44,
+      "contrast_ink": 12.13,
+      "ink": "dark",
+      "contrast_raw": 12.13,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "21",
+        "name": "LETHARGY",
+        "key": "#5FABA7",
+        "swatches": [
+          "#417975",
+          "#5FABA7",
+          "#6BB1AD",
+          "#96CEC9",
+          "#E1F0F1"
+        ],
+        "cost": 27.0
+      },
+      {
+        "no": "34",
+        "name": "THE PARTING GLASS",
+        "key": "#027991",
+        "swatches": [
+          "#439B85",
+          "#027991",
+          "#212E50",
+          "#BCD8C1",
+          "#E9D984"
+        ],
+        "cost": 44.5
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 44.8
+      }
+    ],
+    "file": "img/hk-victoria-harbour.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 131326,
+    "role": "品牌气质 / 通栏",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/16895144/pexels-photo-16895144.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hkia-arrival",
+    "src_size": [
+      1920,
+      1440
+    ],
+    "ratio": 1.33,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#97958A",
+        "rgb": [
+          151,
+          149,
+          138
+        ],
+        "share": 0.26
+      },
+      {
+        "hex": "#6C6461",
+        "rgb": [
+          108,
+          100,
+          97
+        ],
+        "share": 0.255
+      },
+      {
+        "hex": "#C4C8D3",
+        "rgb": [
+          196,
+          200,
+          211
+        ],
+        "share": 0.249
+      },
+      {
+        "hex": "#3D2A2D",
+        "rgb": [
+          61,
+          42,
+          45
+        ],
+        "share": 0.236
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 133.3,
+        "std_luma": 64.7,
+        "edge_density": 13.5
+      },
+      "right": {
+        "mean_luma": 115.3,
+        "std_luma": 54.1,
+        "edge_density": 11.4
+      },
+      "top": {
+        "mean_luma": 101.7,
+        "std_luma": 71.6,
+        "edge_density": 13.1
+      },
+      "bottom": {
+        "mean_luma": 148.6,
+        "std_luma": 40.9,
+        "edge_density": 9.8
+      },
+      "left-upper": {
+        "mean_luma": 112.7,
+        "std_luma": 73.4,
+        "edge_density": 16.3
+      },
+      "left-lower": {
+        "mean_luma": 147.1,
+        "std_luma": 46.9,
+        "edge_density": 12.8
+      },
+      "right-upper": {
+        "mean_luma": 101.7,
+        "std_luma": 64.5,
+        "edge_density": 12.7
+      },
+      "right-lower": {
+        "mean_luma": 132.0,
+        "std_luma": 37.9,
+        "edge_density": 11.9
+      },
+      "centre": {
+        "mean_luma": 148.9,
+        "std_luma": 55.3,
+        "edge_density": 16.4
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 3.74,
+      "contrast_ink": 4.65,
+      "ink": "dark",
+      "contrast_raw": 4.65,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 32.3
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 33.5
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 35.0
+      }
+    ],
+    "file": "img/hkia-arrival.jpg",
+    "out_size": [
+      1400,
+      1050
+    ],
+    "out_bytes": 229264,
+    "role": "商务出行 / 机场",
+    "license": "CC0 / Public Domain (no attribution, no share-alike)",
+    "credit": "Wikimedia Commons (CC0)",
+    "source_url": ""
+  },
+  {
+    "slug": "hkia-checkin",
+    "src_size": [
+      1800,
+      1350
+    ],
+    "ratio": 1.33,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#BBB2BB",
+        "rgb": [
+          187,
+          178,
+          187
+        ],
+        "share": 0.271
+      },
+      {
+        "hex": "#D0D0D9",
+        "rgb": [
+          208,
+          208,
+          217
+        ],
+        "share": 0.268
+      },
+      {
+        "hex": "#EAE3E9",
+        "rgb": [
+          234,
+          227,
+          233
+        ],
+        "share": 0.259
+      },
+      {
+        "hex": "#7C747A",
+        "rgb": [
+          124,
+          116,
+          122
+        ],
+        "share": 0.202
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 179.0,
+        "std_luma": 54.3,
+        "edge_density": 17.7
+      },
+      "right": {
+        "mean_luma": 189.8,
+        "std_luma": 45.7,
+        "edge_density": 17.2
+      },
+      "top": {
+        "mean_luma": 179.1,
+        "std_luma": 63.7,
+        "edge_density": 25.7
+      },
+      "bottom": {
+        "mean_luma": 187.7,
+        "std_luma": 36.2,
+        "edge_density": 9.4
+      },
+      "left-upper": {
+        "mean_luma": 176.0,
+        "std_luma": 63.7,
+        "edge_density": 23.8
+      },
+      "left-lower": {
+        "mean_luma": 188.6,
+        "std_luma": 37.0,
+        "edge_density": 10.2
+      },
+      "right-upper": {
+        "mean_luma": 184.8,
+        "std_luma": 54.4,
+        "edge_density": 23.6
+      },
+      "right-lower": {
+        "mean_luma": 194.9,
+        "std_luma": 34.6,
+        "edge_density": 10.1
+      },
+      "centre": {
+        "mean_luma": 176.9,
+        "std_luma": 60.6,
+        "edge_density": 22.2
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 1.76,
+      "contrast_ink": 9.86,
+      "ink": "dark",
+      "contrast_raw": 9.86,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 29.0
+      },
+      {
+        "no": "26",
+        "name": "CARMEN",
+        "key": "#DE577F",
+        "swatches": [
+          "#530D1F",
+          "#E5DFDD",
+          "#DAB2BB",
+          "#8C264E",
+          "#DE577F"
+        ],
+        "cost": 37.3
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 38.5
+      }
+    ],
+    "file": "img/hkia-checkin.jpg",
+    "out_size": [
+      1400,
+      1050
+    ],
+    "out_bytes": 314485,
+    "role": "跨境出行 / 机场",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/37335356/pexels-photo-37335356.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hkia-roof",
+    "src_size": [
+      1800,
+      2105
+    ],
+    "ratio": 0.86,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#95A7AE",
+        "rgb": [
+          149,
+          167,
+          174
+        ],
+        "share": 0.314
+      },
+      {
+        "hex": "#182D40",
+        "rgb": [
+          24,
+          45,
+          64
+        ],
+        "share": 0.262
+      },
+      {
+        "hex": "#C3CFD3",
+        "rgb": [
+          195,
+          207,
+          211
+        ],
+        "share": 0.219
+      },
+      {
+        "hex": "#5E737B",
+        "rgb": [
+          94,
+          115,
+          123
+        ],
+        "share": 0.205
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 128.0,
+        "std_luma": 66.7,
+        "edge_density": 15.9
+      },
+      "right": {
+        "mean_luma": 133.1,
+        "std_luma": 64.8,
+        "edge_density": 16.1
+      },
+      "top": {
+        "mean_luma": 144.6,
+        "std_luma": 57.5,
+        "edge_density": 14.0
+      },
+      "bottom": {
+        "mean_luma": 104.0,
+        "std_luma": 68.9,
+        "edge_density": 19.6
+      },
+      "left-upper": {
+        "mean_luma": 143.1,
+        "std_luma": 59.6,
+        "edge_density": 14.6
+      },
+      "left-lower": {
+        "mean_luma": 113.4,
+        "std_luma": 69.8,
+        "edge_density": 18.9
+      },
+      "right-upper": {
+        "mean_luma": 147.7,
+        "std_luma": 55.1,
+        "edge_density": 15.4
+      },
+      "right-lower": {
+        "mean_luma": 119.8,
+        "std_luma": 70.1,
+        "edge_density": 18.4
+      },
+      "centre": {
+        "mean_luma": 182.2,
+        "std_luma": 43.6,
+        "edge_density": 16.6
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 3.05,
+      "contrast_ink": 5.72,
+      "ink": "dark",
+      "contrast_raw": 5.72,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 31.2
+      },
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 35.8
+      },
+      {
+        "no": "34",
+        "name": "THE PARTING GLASS",
+        "key": "#027991",
+        "swatches": [
+          "#439B85",
+          "#027991",
+          "#212E50",
+          "#BCD8C1",
+          "#E9D984"
+        ],
+        "cost": 40.1
+      }
+    ],
+    "file": "img/hkia-roof.jpg",
+    "out_size": [
+      1400,
+      1637
+    ],
+    "out_bytes": 507449,
+    "role": "商务出行 / 机场建筑",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38347862/pexels-photo-38347862.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "hsbc-building",
+    "src_size": [
+      1800,
+      2400
+    ],
+    "ratio": 0.75,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#E5EFF3",
+        "rgb": [
+          229,
+          239,
+          243
+        ],
+        "share": 0.314
+      },
+      {
+        "hex": "#0E303B",
+        "rgb": [
+          14,
+          48,
+          59
+        ],
+        "share": 0.265
+      },
+      {
+        "hex": "#3D6E7D",
+        "rgb": [
+          61,
+          110,
+          125
+        ],
+        "share": 0.235
+      },
+      {
+        "hex": "#A5C2CC",
+        "rgb": [
+          165,
+          194,
+          204
+        ],
+        "share": 0.186
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 113.6,
+        "std_luma": 74.4,
+        "edge_density": 18.6
+      },
+      "right": {
+        "mean_luma": 172.0,
+        "std_luma": 76.6,
+        "edge_density": 15.6
+      },
+      "top": {
+        "mean_luma": 187.5,
+        "std_luma": 72.7,
+        "edge_density": 11.0
+      },
+      "bottom": {
+        "mean_luma": 99.8,
+        "std_luma": 66.8,
+        "edge_density": 22.3
+      },
+      "left-upper": {
+        "mean_luma": 141.5,
+        "std_luma": 77.8,
+        "edge_density": 19.2
+      },
+      "left-lower": {
+        "mean_luma": 83.9,
+        "std_luma": 57.4,
+        "edge_density": 19.8
+      },
+      "right-upper": {
+        "mean_luma": 207.1,
+        "std_luma": 55.9,
+        "edge_density": 9.7
+      },
+      "right-lower": {
+        "mean_luma": 131.8,
+        "std_luma": 72.4,
+        "edge_density": 23.4
+      },
+      "centre": {
+        "mean_luma": 115.1,
+        "std_luma": 69.8,
+        "edge_density": 22.1
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 1.56,
+      "contrast_ink": 11.18,
+      "ink": "dark",
+      "contrast_raw": 11.18,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "21",
+        "name": "LETHARGY",
+        "key": "#5FABA7",
+        "swatches": [
+          "#417975",
+          "#5FABA7",
+          "#6BB1AD",
+          "#96CEC9",
+          "#E1F0F1"
+        ],
+        "cost": 36.5
+      },
+      {
+        "no": "77",
+        "name": "WASTELAND",
+        "key": "#A56700",
+        "swatches": [
+          "#EACCF2",
+          "#958ACE",
+          "#1A1D0C",
+          "#4D7960",
+          "#A56700"
+        ],
+        "cost": 44.0
+      },
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 44.1
+      }
+    ],
+    "file": "img/hsbc-building.jpg",
+    "out_size": [
+      1400,
+      1866
+    ],
+    "out_bytes": 395480,
+    "role": "银行开户 / 银行建筑",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38351398/pexels-photo-38351398.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "icc-harbour",
+    "src_size": [
+      1920,
+      1122
+    ],
+    "ratio": 1.71,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#403120",
+        "rgb": [
+          64,
+          49,
+          32
+        ],
+        "share": 0.295
+      },
+      {
+        "hex": "#52473C",
+        "rgb": [
+          82,
+          71,
+          60
+        ],
+        "share": 0.287
+      },
+      {
+        "hex": "#20170E",
+        "rgb": [
+          32,
+          23,
+          14
+        ],
+        "share": 0.217
+      },
+      {
+        "hex": "#76756E",
+        "rgb": [
+          118,
+          117,
+          110
+        ],
+        "share": 0.201
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 46.1,
+        "std_luma": 28.4,
+        "edge_density": 7.7
+      },
+      "right": {
+        "mean_luma": 86.3,
+        "std_luma": 36.2,
+        "edge_density": 9.0
+      },
+      "top": {
+        "mean_luma": 72.2,
+        "std_luma": 37.4,
+        "edge_density": 2.0
+      },
+      "bottom": {
+        "mean_luma": 61.3,
+        "std_luma": 43.6,
+        "edge_density": 15.7
+      },
+      "left-upper": {
+        "mean_luma": 48.3,
+        "std_luma": 23.2,
+        "edge_density": 3.3
+      },
+      "left-lower": {
+        "mean_luma": 48.0,
+        "std_luma": 32.9,
+        "edge_density": 11.8
+      },
+      "right-upper": {
+        "mean_luma": 90.5,
+        "std_luma": 27.9,
+        "edge_density": 1.8
+      },
+      "right-lower": {
+        "mean_luma": 74.4,
+        "std_luma": 39.5,
+        "edge_density": 14.6
+      },
+      "centre": {
+        "mean_luma": 62.7,
+        "std_luma": 25.5,
+        "edge_density": 7.3
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 13.14,
+      "contrast_ink": 1.32,
+      "ink": "white",
+      "contrast_raw": 13.14,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 31.5
+      },
+      {
+        "no": "89",
+        "name": "COMPASS",
+        "key": "#D2B17E",
+        "swatches": [
+          "#D2B17E",
+          "#716B5B",
+          "#443F3B",
+          "#A3C2DF",
+          "#3F5C7E"
+        ],
+        "cost": 33.3
+      },
+      {
+        "no": "32",
+        "name": "UP THE WOLVES",
+        "key": "#0F3059",
+        "swatches": [
+          "#3F6E8E",
+          "#293D42",
+          "#152518",
+          "#0F3059",
+          "#59301A"
+        ],
+        "cost": 36.8
+      }
+    ],
+    "file": "img/icc-harbour.jpg",
+    "out_size": [
+      1400,
+      818
+    ],
+    "out_bytes": 146356,
+    "role": "跨境商务 / 地标",
+    "license": "CC0 / Public Domain (no attribution, no share-alike)",
+    "credit": "Wikimedia Commons (CC0)",
+    "source_url": ""
+  },
+  {
+    "slug": "meeting-agreement",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#E0CFBE",
+        "rgb": [
+          224,
+          207,
+          190
+        ],
+        "share": 0.307
+      },
+      {
+        "hex": "#5C4641",
+        "rgb": [
+          92,
+          70,
+          65
+        ],
+        "share": 0.306
+      },
+      {
+        "hex": "#37221F",
+        "rgb": [
+          55,
+          34,
+          31
+        ],
+        "share": 0.24
+      },
+      {
+        "hex": "#A18C80",
+        "rgb": [
+          161,
+          140,
+          128
+        ],
+        "share": 0.147
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 132.1,
+        "std_luma": 74.6,
+        "edge_density": 14.1
+      },
+      "right": {
+        "mean_luma": 102.4,
+        "std_luma": 62.7,
+        "edge_density": 14.0
+      },
+      "top": {
+        "mean_luma": 115.9,
+        "std_luma": 74.1,
+        "edge_density": 16.4
+      },
+      "bottom": {
+        "mean_luma": 122.1,
+        "std_luma": 71.6,
+        "edge_density": 13.1
+      },
+      "left-upper": {
+        "mean_luma": 118.5,
+        "std_luma": 74.9,
+        "edge_density": 16.7
+      },
+      "left-lower": {
+        "mean_luma": 138.2,
+        "std_luma": 71.5,
+        "edge_density": 12.5
+      },
+      "right-upper": {
+        "mean_luma": 106.8,
+        "std_luma": 66.9,
+        "edge_density": 15.1
+      },
+      "right-lower": {
+        "mean_luma": 93.8,
+        "std_luma": 57.6,
+        "edge_density": 12.9
+      },
+      "centre": {
+        "mean_luma": 98.5,
+        "std_luma": 67.3,
+        "edge_density": 16.5
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 6.5,
+      "contrast_ink": 2.68,
+      "ink": "white",
+      "contrast_raw": 6.5,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 23.1
+      },
+      {
+        "no": "16",
+        "name": "FALLING SHORT",
+        "key": "#B36E63",
+        "swatches": [
+          "#352044",
+          "#B36E63",
+          "#69355B",
+          "#B379A0",
+          "#EAD4C9"
+        ],
+        "cost": 30.1
+      },
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 41.9
+      }
+    ],
+    "file": "img/meeting-agreement.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 186632,
+    "role": "咨询服务 / 会谈",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/6147028/pexels-photo-6147028.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "office-supplies",
+    "src_size": [
+      1800,
+      2700
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#D1DDDE",
+        "rgb": [
+          209,
+          221,
+          222
+        ],
+        "share": 0.332
+      },
+      {
+        "hex": "#CFDBDB",
+        "rgb": [
+          207,
+          219,
+          219
+        ],
+        "share": 0.29
+      },
+      {
+        "hex": "#D7E0E1",
+        "rgb": [
+          215,
+          224,
+          225
+        ],
+        "share": 0.273
+      },
+      {
+        "hex": "#ACAFAC",
+        "rgb": [
+          172,
+          175,
+          172
+        ],
+        "share": 0.106
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 204.2,
+        "std_luma": 43.2,
+        "edge_density": 4.3
+      },
+      "right": {
+        "mean_luma": 215.3,
+        "std_luma": 15.4,
+        "edge_density": 2.1
+      },
+      "top": {
+        "mean_luma": 219.5,
+        "std_luma": 2.2,
+        "edge_density": 0.3
+      },
+      "bottom": {
+        "mean_luma": 198.6,
+        "std_luma": 49.0,
+        "edge_density": 7.5
+      },
+      "left-upper": {
+        "mean_luma": 218.5,
+        "std_luma": 7.8,
+        "edge_density": 0.4
+      },
+      "left-lower": {
+        "mean_luma": 193.0,
+        "std_luma": 53.1,
+        "edge_density": 7.6
+      },
+      "right-upper": {
+        "mean_luma": 217.9,
+        "std_luma": 2.4,
+        "edge_density": 0.3
+      },
+      "right-lower": {
+        "mean_luma": 213.0,
+        "std_luma": 20.6,
+        "edge_density": 4.0
+      },
+      "centre": {
+        "mean_luma": 218.0,
+        "std_luma": 3.7,
+        "edge_density": 0.4
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 1.4,
+      "contrast_ink": 12.44,
+      "ink": "dark",
+      "contrast_raw": 12.44,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "26",
+        "name": "CARMEN",
+        "key": "#DE577F",
+        "swatches": [
+          "#530D1F",
+          "#E5DFDD",
+          "#DAB2BB",
+          "#8C264E",
+          "#DE577F"
+        ],
+        "cost": 22.3
+      },
+      {
+        "no": "78",
+        "name": "BIT BY BIT",
+        "key": "#E2B03D",
+        "swatches": [
+          "#E3E0D7",
+          "#4D1E32",
+          "#AE2129",
+          "#B7442C",
+          "#E2B03D"
+        ],
+        "cost": 25.9
+      },
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 30.1
+      }
+    ],
+    "file": "img/office-supplies.jpg",
+    "out_size": [
+      1400,
+      2100
+    ],
+    "out_bytes": 110873,
+    "role": "通用配图 / 办公",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/5208354/pexels-photo-5208354.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "port-cranes",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#2C5366",
+        "rgb": [
+          44,
+          83,
+          102
+        ],
+        "share": 0.276
+      },
+      {
+        "hex": "#2476AC",
+        "rgb": [
+          36,
+          118,
+          172
+        ],
+        "share": 0.272
+      },
+      {
+        "hex": "#77A6C5",
+        "rgb": [
+          119,
+          166,
+          197
+        ],
+        "share": 0.25
+      },
+      {
+        "hex": "#0F3F5F",
+        "rgb": [
+          15,
+          63,
+          95
+        ],
+        "share": 0.202
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 94.6,
+        "std_luma": 42.4,
+        "edge_density": 11.0
+      },
+      "right": {
+        "mean_luma": 103.8,
+        "std_luma": 44.0,
+        "edge_density": 11.8
+      },
+      "top": {
+        "mean_luma": 119.1,
+        "std_luma": 31.7,
+        "edge_density": 2.8
+      },
+      "bottom": {
+        "mean_luma": 64.3,
+        "std_luma": 20.4,
+        "edge_density": 12.4
+      },
+      "left-upper": {
+        "mean_luma": 121.2,
+        "std_luma": 36.2,
+        "edge_density": 8.3
+      },
+      "left-lower": {
+        "mean_luma": 75.0,
+        "std_luma": 38.3,
+        "edge_density": 17.8
+      },
+      "right-upper": {
+        "mean_luma": 127.8,
+        "std_luma": 39.8,
+        "edge_density": 10.7
+      },
+      "right-lower": {
+        "mean_luma": 85.9,
+        "std_luma": 42.9,
+        "edge_density": 17.0
+      },
+      "centre": {
+        "mean_luma": 133.5,
+        "std_luma": 45.8,
+        "edge_density": 15.9
+      }
+    },
+    "recommend": {
+      "text_side": "left",
+      "text_quadrant": "left-upper",
+      "contrast_white": 4.34,
+      "contrast_ink": 4.01,
+      "ink": "white",
+      "contrast_raw": 4.34,
+      "scrim_alpha_needed": 4
+    },
+    "card_matches": [
+      {
+        "no": "20",
+        "name": "HOMELAND",
+        "key": "#D58A46",
+        "swatches": [
+          "#192B36",
+          "#295664",
+          "#56838B",
+          "#D58A46",
+          "#9D5D31"
+        ],
+        "cost": 43.9
+      },
+      {
+        "no": "86",
+        "name": "PROVIDENCE",
+        "key": "#D57425",
+        "swatches": [
+          "#25515C",
+          "#417E38",
+          "#79C49B",
+          "#98401A",
+          "#D57425"
+        ],
+        "cost": 46.1
+      },
+      {
+        "no": "84",
+        "name": "TRINITY",
+        "key": "#D17218",
+        "swatches": [
+          "#2C6366",
+          "#D17218",
+          "#789688",
+          "#77978A",
+          "#DCCDA2"
+        ],
+        "cost": 48.9
+      }
+    ],
+    "file": "img/port-cranes.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 224950,
+    "role": "物流与贸易 / 码头",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/38424255/pexels-photo-38424255.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "port-lively",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#3BA7D4",
+        "rgb": [
+          59,
+          167,
+          212
+        ],
+        "share": 0.364
+      },
+      {
+        "hex": "#6BB6CD",
+        "rgb": [
+          107,
+          182,
+          205
+        ],
+        "share": 0.252
+      },
+      {
+        "hex": "#505F66",
+        "rgb": [
+          80,
+          95,
+          102
+        ],
+        "share": 0.225
+      },
+      {
+        "hex": "#428FAD",
+        "rgb": [
+          66,
+          143,
+          173
+        ],
+        "share": 0.159
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 136.6,
+        "std_luma": 33.9,
+        "edge_density": 11.2
+      },
+      "right": {
+        "mean_luma": 133.0,
+        "std_luma": 30.3,
+        "edge_density": 8.8
+      },
+      "top": {
+        "mean_luma": 144.4,
+        "std_luma": 12.7,
+        "edge_density": 1.2
+      },
+      "bottom": {
+        "mean_luma": 113.5,
+        "std_luma": 34.9,
+        "edge_density": 17.8
+      },
+      "left-upper": {
+        "mean_luma": 151.0,
+        "std_luma": 19.0,
+        "edge_density": 4.4
+      },
+      "left-lower": {
+        "mean_luma": 126.3,
+        "std_luma": 40.6,
+        "edge_density": 18.0
+      },
+      "right-upper": {
+        "mean_luma": 145.9,
+        "std_luma": 17.8,
+        "edge_density": 2.6
+      },
+      "right-lower": {
+        "mean_luma": 126.6,
+        "std_luma": 37.7,
+        "edge_density": 14.3
+      },
+      "centre": {
+        "mean_luma": 148.4,
+        "std_luma": 33.2,
+        "edge_density": 18.2
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 3.12,
+      "contrast_ink": 5.59,
+      "ink": "dark",
+      "contrast_raw": 5.59,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "21",
+        "name": "LETHARGY",
+        "key": "#5FABA7",
+        "swatches": [
+          "#417975",
+          "#5FABA7",
+          "#6BB1AD",
+          "#96CEC9",
+          "#E1F0F1"
+        ],
+        "cost": 43.2
+      },
+      {
+        "no": "97",
+        "name": "ELEANOR RIGBY",
+        "key": "#4F87B1",
+        "swatches": [
+          "#4F87B1",
+          "#9BA097",
+          "#CB7D82",
+          "#CF6C71",
+          "#7B467E"
+        ],
+        "cost": 49.2
+      },
+      {
+        "no": "23",
+        "name": "IMPOSSIBLE YEAR",
+        "key": "#34D2C3",
+        "swatches": [
+          "#CFF09D",
+          "#34D2C3",
+          "#189AAC",
+          "#331A63",
+          "#040142"
+        ],
+        "cost": 56.5
+      }
+    ],
+    "file": "img/port-lively.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 160232,
+    "role": "物流与贸易 / 码头",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/31244440/pexels-photo-31244440.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "skyscrapers-up",
+    "src_size": [
+      1800,
+      2700
+    ],
+    "ratio": 0.67,
+    "orientation": "portrait",
+    "dominant": [
+      {
+        "hex": "#F9F8FB",
+        "rgb": [
+          249,
+          248,
+          251
+        ],
+        "share": 0.326
+      },
+      {
+        "hex": "#909CA6",
+        "rgb": [
+          144,
+          156,
+          166
+        ],
+        "share": 0.265
+      },
+      {
+        "hex": "#252F37",
+        "rgb": [
+          37,
+          47,
+          55
+        ],
+        "share": 0.242
+      },
+      {
+        "hex": "#D6D7DF",
+        "rgb": [
+          214,
+          215,
+          223
+        ],
+        "share": 0.166
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 154.8,
+        "std_luma": 90.7,
+        "edge_density": 12.4
+      },
+      "right": {
+        "mean_luma": 178.3,
+        "std_luma": 69.6,
+        "edge_density": 10.7
+      },
+      "top": {
+        "mean_luma": 228.5,
+        "std_luma": 24.6,
+        "edge_density": 1.2
+      },
+      "bottom": {
+        "mean_luma": 95.7,
+        "std_luma": 72.9,
+        "edge_density": 20.5
+      },
+      "left-upper": {
+        "mean_luma": 212.7,
+        "std_luma": 44.4,
+        "edge_density": 6.5
+      },
+      "left-lower": {
+        "mean_luma": 98.7,
+        "std_luma": 82.5,
+        "edge_density": 20.4
+      },
+      "right-upper": {
+        "mean_luma": 226.3,
+        "std_luma": 30.3,
+        "edge_density": 2.1
+      },
+      "right-lower": {
+        "mean_luma": 136.4,
+        "std_luma": 67.0,
+        "edge_density": 18.6
+      },
+      "centre": {
+        "mean_luma": 182.6,
+        "std_luma": 66.5,
+        "edge_density": 13.7
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 1.29,
+      "contrast_ink": 13.47,
+      "ink": "dark",
+      "contrast_raw": 13.47,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "77",
+        "name": "WASTELAND",
+        "key": "#A56700",
+        "swatches": [
+          "#EACCF2",
+          "#958ACE",
+          "#1A1D0C",
+          "#4D7960",
+          "#A56700"
+        ],
+        "cost": 43.7
+      },
+      {
+        "no": "16",
+        "name": "FALLING SHORT",
+        "key": "#B36E63",
+        "swatches": [
+          "#352044",
+          "#B36E63",
+          "#69355B",
+          "#B379A0",
+          "#EAD4C9"
+        ],
+        "cost": 45.0
+      },
+      {
+        "no": "80",
+        "name": "DEREZZED",
+        "key": "#01877E",
+        "swatches": [
+          "#01877E",
+          "#48C6A1",
+          "#E7EED6",
+          "#F0EED9",
+          "#0A1C2A"
+        ],
+        "cost": 47.6
+      }
+    ],
+    "file": "img/skyscrapers-up.jpg",
+    "out_size": [
+      1400,
+      2100
+    ],
+    "out_bytes": 481058,
+    "role": "封面竖构图 / 仰视",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/9602807/pexels-photo-9602807.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "star-ferry",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#405E73",
+        "rgb": [
+          64,
+          94,
+          115
+        ],
+        "share": 0.285
+      },
+      {
+        "hex": "#566F82",
+        "rgb": [
+          86,
+          111,
+          130
+        ],
+        "share": 0.277
+      },
+      {
+        "hex": "#738595",
+        "rgb": [
+          115,
+          133,
+          149
+        ],
+        "share": 0.237
+      },
+      {
+        "hex": "#2B4558",
+        "rgb": [
+          43,
+          69,
+          88
+        ],
+        "share": 0.2
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 99.8,
+        "std_luma": 30.7,
+        "edge_density": 13.6
+      },
+      "right": {
+        "mean_luma": 97.0,
+        "std_luma": 27.5,
+        "edge_density": 13.6
+      },
+      "top": {
+        "mean_luma": 97.3,
+        "std_luma": 26.8,
+        "edge_density": 11.8
+      },
+      "bottom": {
+        "mean_luma": 105.7,
+        "std_luma": 29.1,
+        "edge_density": 15.0
+      },
+      "left-upper": {
+        "mean_luma": 93.7,
+        "std_luma": 32.5,
+        "edge_density": 14.1
+      },
+      "left-lower": {
+        "mean_luma": 102.0,
+        "std_luma": 29.4,
+        "edge_density": 13.6
+      },
+      "right-upper": {
+        "mean_luma": 93.1,
+        "std_luma": 21.2,
+        "edge_density": 9.6
+      },
+      "right-lower": {
+        "mean_luma": 97.8,
+        "std_luma": 32.6,
+        "edge_density": 17.3
+      },
+      "centre": {
+        "mean_luma": 93.3,
+        "std_luma": 33.9,
+        "edge_density": 18.0
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-upper",
+      "contrast_white": 6.57,
+      "contrast_ink": 2.65,
+      "ink": "white",
+      "contrast_raw": 6.57,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "20",
+        "name": "HOMELAND",
+        "key": "#D58A46",
+        "swatches": [
+          "#192B36",
+          "#295664",
+          "#56838B",
+          "#D58A46",
+          "#9D5D31"
+        ],
+        "cost": 25.7
+      },
+      {
+        "no": "102",
+        "name": "DRUNKEN SAILER",
+        "key": "#BA8A2E",
+        "swatches": [
+          "#CCB366",
+          "#BA8A2E",
+          "#9D8854",
+          "#6D7F87",
+          "#364A51"
+        ],
+        "cost": 26.2
+      },
+      {
+        "no": "31",
+        "name": "LIKE THE MOON",
+        "key": "#8FA2A8",
+        "swatches": [
+          "#0D0D0D",
+          "#4D5958",
+          "#748688",
+          "#8FA2A8",
+          "#A4B5BC"
+        ],
+        "cost": 30.2
+      }
+    ],
+    "file": "img/star-ferry.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 302482,
+    "role": "品牌气质 / 维港",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/33297390/pexels-photo-33297390.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  },
+  {
+    "slug": "travel-map",
+    "src_size": [
+      1800,
+      1200
+    ],
+    "ratio": 1.5,
+    "orientation": "landscape",
+    "dominant": [
+      {
+        "hex": "#EDEEF6",
+        "rgb": [
+          237,
+          238,
+          246
+        ],
+        "share": 0.298
+      },
+      {
+        "hex": "#9E9A89",
+        "rgb": [
+          158,
+          154,
+          137
+        ],
+        "share": 0.265
+      },
+      {
+        "hex": "#CFD2D6",
+        "rgb": [
+          207,
+          210,
+          214
+        ],
+        "share": 0.219
+      },
+      {
+        "hex": "#463D34",
+        "rgb": [
+          70,
+          61,
+          52
+        ],
+        "share": 0.218
+      }
+    ],
+    "zones": {
+      "left": {
+        "mean_luma": 155.3,
+        "std_luma": 78.1,
+        "edge_density": 21.6
+      },
+      "right": {
+        "mean_luma": 177.7,
+        "std_luma": 66.8,
+        "edge_density": 16.1
+      },
+      "top": {
+        "mean_luma": 172.8,
+        "std_luma": 65.3,
+        "edge_density": 20.4
+      },
+      "bottom": {
+        "mean_luma": 181.9,
+        "std_luma": 67.5,
+        "edge_density": 17.3
+      },
+      "left-upper": {
+        "mean_luma": 146.9,
+        "std_luma": 75.5,
+        "edge_density": 22.4
+      },
+      "left-lower": {
+        "mean_luma": 157.7,
+        "std_luma": 81.4,
+        "edge_density": 20.7
+      },
+      "right-upper": {
+        "mean_luma": 169.7,
+        "std_luma": 70.6,
+        "edge_density": 18.5
+      },
+      "right-lower": {
+        "mean_luma": 177.9,
+        "std_luma": 66.4,
+        "edge_density": 15.1
+      },
+      "centre": {
+        "mean_luma": 157.4,
+        "std_luma": 79.5,
+        "edge_density": 20.3
+      }
+    },
+    "recommend": {
+      "text_side": "right",
+      "text_quadrant": "right-lower",
+      "contrast_white": 2.12,
+      "contrast_ink": 8.2,
+      "ink": "dark",
+      "contrast_raw": 8.2,
+      "scrim_alpha_needed": null
+    },
+    "card_matches": [
+      {
+        "no": "100",
+        "name": "SAME OL'",
+        "key": "#663123",
+        "swatches": [
+          "#3E271F",
+          "#663123",
+          "#956154",
+          "#C59985",
+          "#DECFCA"
+        ],
+        "cost": 38.2
+      },
+      {
+        "no": "16",
+        "name": "FALLING SHORT",
+        "key": "#B36E63",
+        "swatches": [
+          "#352044",
+          "#B36E63",
+          "#69355B",
+          "#B379A0",
+          "#EAD4C9"
+        ],
+        "cost": 42.2
+      },
+      {
+        "no": "82",
+        "name": "ARSONIST'S LULLABY",
+        "key": "#1A2946",
+        "swatches": [
+          "#1A2946",
+          "#2F4262",
+          "#7F6F72",
+          "#C49A8A",
+          "#CBCAC8"
+        ],
+        "cost": 45.1
+      }
+    ],
+    "file": "img/travel-map.jpg",
+    "out_size": [
+      1400,
+      933
+    ],
+    "out_bytes": 307344,
+    "role": "跨境出行 / 地图",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "credit": "Pexels",
+    "source_url": "https://images.pexels.com/photos/7662165/pexels-photo-7662165.jpeg?auto=compress&cs=tinysrgb&w=1800"
+  }
+]

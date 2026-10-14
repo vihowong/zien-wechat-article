@@ -2,8 +2,8 @@
 name: zien-wechat-article
 description: 撰写、编辑、排版载恩商务（ZIEN）在微信公众号、知乎、百家号、今日头条的文章，产出与账号风格一致的标题候选、封面与配图，并按六套版式轮换排版，以提升点击率与读完率为目标。用于写稿改稿、起标题、做封面、图文配图、排版、留存优化，以及发布前自检与多平台分发。海报、社媒图与短视频请改用 zien-visual-system。
 metadata:
-  version: "1.5.0"
-  updated: "2026-10-12"
+  version: "1.6.0"
+  updated: "2026-10-14"
   maintainer: "载恩国际商务（ZIEN）"
   brand_color: "#E8D91B"
 ---
@@ -152,8 +152,8 @@ F:\文章\
 4. **大纲**：用 [references/writing.md](references/writing.md) 的结构模板，先定 3–6 个小标题，再填内容；小标题尽量写成读者会问的问题。
 5. **撰文**：段落 50–60 字、单段 ≤4 行（手机）、每 250–350 字一张图或一个结论卡；开篇三句用钩子；术语首次出现给英文缩写。留存写作法与完稿自检见 [references/writing.md](references/writing.md)。
 6. **原创度自检**（有参考原文时）：`python scripts/check_originality.py 发布稿.md 原文.txt`，结论为 PASS 再往下走；WARN 就把列出的段落整段重写。
-7. **配图**：先从 [references/palette-library.md](references/palette-library.md) 定下本篇色卡与起手式，再按 [references/images.md](references/images.md) 选图种、比例、色彩基调与图注。
-8. **封面**：用 `assets/cover-2x1.html` 与 `assets/cover-1x1.html` 各出一张（1276×544 与 543×544），底色用第 7 步选定的色卡；配方与文案核对见 [references/titles-and-covers.md](references/titles-and-covers.md)。
+7. **配图**：先从 [references/palette-library.md](references/palette-library.md) 定下本篇色卡与起手式，再用 `assets/stock/manifest.json` 的实测值（`recommend.text_side` / `ink` / `contrast_raw` / `card_matches`）挑素材，最后按 [references/visual-design.md](references/visual-design.md) 出「图片 + 底色 + 文本」三层配图；图种、比例、图注见 [references/images.md](references/images.md)。
+8. **封面**：大图与小图各出一张，**方图必须单独排版**。图文合成用 `assets/cover-photo-2x1.html`（1276×544）与 `assets/cover-photo-1x1.html`（543×544），纯底色/实拍用 `assets/cover-2x1.html` 与 `assets/cover-1x1.html`；四个版式与文案规范见 [references/visual-design.md](references/visual-design.md) 与 [references/titles-and-covers.md](references/titles-and-covers.md)。
 9. **标题候选包**：正文定稿后按 [references/titles-and-covers.md](references/titles-and-covers.md) 出 6–8 个候选（覆盖 ≥4 种动机，各带字数、适合平台、推荐分），存 `标题候选.md`，跑 `python scripts/check_titles.py 标题候选.md`；选定首选后回填元信息与封面主标题。
 10. **排版**：按选定风格生成：`python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html --layout L3`；规格、结构件与六套版式见 [references/typesetting.md](references/typesetting.md) 与 [references/layout-styles.md](references/layout-styles.md)。
 11. **自检**：`python scripts/audit_article.py 公众号粘贴版.html`，有 FAIL 时修到达标；再过一遍 [references/writing.md](references/writing.md) 的完稿自检 8 条。
@@ -175,6 +175,8 @@ F:\文章\
 | 排版风格 | 六套轮换（L1 经典报告 / L2 编号清单 / L3 杂志编者按 / L4 问答解读 / L5 深底章节 / L6 要点前置）；相邻两篇不重复，字号色值不变 |
 | 封面尺寸 | 大图 1276×544（2.35:1）＋ 方图 543×544（1:1），两张都要 |
 | 封面基调（多选，按篇一套） | 深场荧光 / 深海青 / 暗夜粉紫 / 暖赭 / 冷调灰蓝 / 电光青 / 纸白文档 / 满黄满底；每篇选一个，相邻两篇的底色不重复。配方与可引用色卡见 [palette-library.md](references/palette-library.md) |
+| 图文合成版式（2026-10-14 新增） | 封面四式 `mode-panel`（默认）/ `mode-band` / `mode-scrim` / `mode-duotone`；方图三式；正文配图三式。见 [visual-design.md](references/visual-design.md) |
+| 可商用素材库 | `assets/stock/img/` 28 张（Pexels License ＋ CC0，**都免署名、无传染性**）；授权清单 `assets/stock/CREDITS.md`，客观测量 `assets/stock/manifest.json` |
 | 正文配图基调 | **一篇只用一个基调**，且与封面同一套色卡、分量降一档；有色角色最多 3 个（1 主 + 1 次 + 品牌黄）。不做轮转 |
 | 正文配图 | 统一 1.9:1、居中、圆角 8px、每 250–350 字一张 |
 | 单篇图片体积预算 | 合计 ≤3MB（历史文章 13.14MB，是反例） |
@@ -190,6 +192,7 @@ F:\文章\
 - 有参考原文的稿子，`scripts/check_originality.py` 结论为 PASS（16 字窗口实质重合 ≤3 处）。
 - 信息增量：本篇至少 3 个可核验的新增信息点，各自标了来源与日期；与 30 天内的旧文没有重复选题。
 - 画面色彩：封面与配图同一套色卡，**品牌黄 `#E8D91B` 在每张画面里都在场且只在一处（3–10%）**；有色角色 ≤3 个；整组配图只有一个基调。
+- **图文合成可读性**（2026-10-14 新增）：文字区的实测对比度 **≥4.5:1**（大字 ≥3:1）；**文字不压照片的高频纹理**（文字带与照片主体不重叠）；文字距边缘 ≥4.7%（横图）/ ≥6%（方图）；一张封面只用一张照片。素材从 `assets/stock/` 里选，不要用库外图片。
 - 封面两张图都已渲染成 PNG；**1:1 方图单独排版并保留中文标题**（历史文章 1 的方图是把大图裁一刀得到的，中文标题被裁掉了）。
 - 文案合规：无极限词、无承诺性表述、无联系方式，数据有来源。
 - Markdown 排版稿已交付，且与公众号 HTML 版同源（同一份 md 生成，不手改两份）。
@@ -206,7 +209,11 @@ F:\文章\
 | 选排版风格、轮换规则、结论卡与结构件语法 | [references/layout-styles.md](references/layout-styles.md) |
 | 参考图色彩研究、底色基调解禁、安静区与强调色占比 | [references/visual-composition.md](references/visual-composition.md) |
 | **选配色**：60 套色卡、按角色配色法、八个起手式 | [references/palette-library.md](references/palette-library.md) |
+| **做图文封面/配图**：图片+底色+文本三层、Z 型动线、对比度门槛、字号阶梯、叠色归一 | [references/visual-design.md](references/visual-design.md) |
+| **挑可商用素材**：28 张授权清单、安静区与对比度实测、配色匹配 | `assets/stock/CREDITS.md`、`assets/stock/manifest.json` |
 | 61 篇语料清单、封面与配图谱系、逐年漂移数据 | [references/account-corpus.md](references/account-corpus.md) |
 | 起稿骨架 | `assets/article-template.html`、`assets/cover-2x1.html`、`assets/cover-1x1.html` |
+| 图文合成骨架 | `assets/cover-photo-2x1.html`、`assets/cover-photo-1x1.html`、`assets/content-photo.html`、`assets/diagram-template.html` |
+| 可商用素材 | `assets/stock/img/`（28 张）＋ `CREDITS.md`（授权）＋ `manifest.json`（实测）＋ `contact-sheet.jpg`（总览） |
 | 参考资料图 | `assets/reference-covers.jpg`（63 张封面）、`assets/reference-content-images.jpg`（55 张正文配图） |
 | 工具 | `scripts/audit_article.py`（排版体检）、`scripts/md_to_wechat_html.py`（Markdown→公众号粘贴版，`--layout` 选六套版式）、`scripts/pick_layout.py`（排版风格轮换建议）、`scripts/check_titles.py`（标题候选体检）、`scripts/layout_preview.py`（六套版式预览）、`scripts/check_originality.py`（原创度检测）、`scripts/render_html.py`（HTML→PNG）、`scripts/crawl_account.py`（抓语料）、`scripts/summarize_corpus.py`（全站统计+封面拼图） |

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>载恩商务 · 正文配图 1080×568（1.9:1）</title>
+<style>
+  /* ============================================================================
+     正文配图（图片 + 底色 + 文本），1.9:1，与公众号正文图片规格一致。
+     渲染：python scripts/render_html.py content-photo.html out.png --width 1080 --height 568
+
+     三个版式（换 body 的 class）：
+       mode-strip    底色左栏 + 图片右栏（羽化）——文字全在底色上，最稳
+       mode-top      图片在上 + 底色带在下——信息量最大，适合要点图
+       mode-duotone  单色双色调满幅 + 底色块——品牌感最强
+
+     一篇配图只用同一个版式与同一套色卡（见 references/images.md 的基调规则）。
+     --photo / --base / --ink / --accent 四组开关；品牌黄 #E8D91B 每张只放一处。
+     ========================================================================== */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 1080px; height: 568px; overflow: hidden;
+         font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  .canvas { position: relative; width: 1080px; height: 568px; background: var(--base); }
+  .bg, .bgimg, .scrim, .veil { position: absolute; inset: 0; }
+  .bg { background: var(--base); }
+  .bgimg { background-image: var(--photo); background-size: cover; background-position: center;
+           filter: contrast(1.05) saturate(.93); }
+  .scrim, .veil, .block { display: none; }
+
+  /* 1) 底色左栏 + 图片右栏 */
+  body.mode-strip .scrim { display: block;
+    background: linear-gradient(90deg,
+      var(--base) 0%, var(--base) 40%, color-mix(in srgb, var(--base) 12%, transparent) 62%,
+      transparent 76%); }
+
+  /* 2) 图片在上 + 底色带在下 */
+  body.mode-top .bgimg { inset: 0 0 46% 0; }
+  body.mode-top .scrim { display: block; top: 44%; bottom: 0;
+    background: linear-gradient(180deg, transparent 0%,
+      color-mix(in srgb, var(--base) 90%, transparent) 30%, var(--base) 54%); }
+
+  /* 3) 单色双色调 + 底色块 */
+  body.mode-duotone .bgimg { filter: grayscale(1) contrast(1.12) brightness(.94); }
+  body.mode-duotone .scrim { display: block; background: var(--base);
+    mix-blend-mode: multiply; opacity: .80; }
+  body.mode-duotone .veil { display: block; background: var(--base);
+    mix-blend-mode: color; opacity: .34; }
+  body.mode-duotone .block { display: block; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 46%; background: var(--base); }
+
+  /* 品牌条（与 diagram-template 同族，保证配图整组一致） */
+  .topbar { position: absolute; left: 0; right: 0; top: 0; height: 42px; z-index: 4;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 30px; font-size: 11.5px; letter-spacing: .1em;
+            color: var(--ink); opacity: .82;
+            border-bottom: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); }
+  .topbar .r { display: flex; align-items: center; gap: 12px; }
+  .topbar img { height: 16px; }
+
+  .idx { position: absolute; left: 30px; top: 84px; z-index: 3;
+         width: 34px; height: 34px; background: var(--accent); color: #14181C;
+         font-size: 15px; font-weight: 800; display: flex;
+         align-items: center; justify-content: center; }
+  .kicker { position: absolute; left: 76px; top: 92px; z-index: 3;
+            font-size: 11px; font-weight: 600; letter-spacing: .2em;
+            text-transform: uppercase; color: var(--accent); }
+  .h { position: absolute; left: 30px; top: 132px; z-index: 3;
+       font-size: 31px; font-weight: 800; line-height: 1.25; color: var(--ink); }
+  .h em { font-style: normal; color: var(--accent); }
+  .bar { position: absolute; left: 30px; top: 214px; width: 54px; height: 3px;
+         background: var(--accent); z-index: 3; }
+  .body { position: absolute; left: 30px; top: 244px; width: 40%; z-index: 3;
+          font-size: 14px; line-height: 1.95; color: var(--ink); opacity: .9; }
+  .body i { display: inline-block; width: 1.3em; font-style: normal; color: var(--accent); }
+  .foot { position: absolute; left: 30px; right: 30px; bottom: 18px; z-index: 4;
+          display: flex; justify-content: space-between; font-size: 11px;
+          color: var(--ink); opacity: .6; }
+
+  body.mode-top .idx, body.mode-top .kicker { top: 62%; }
+  body.mode-top .kicker { top: 64%; }
+  body.mode-top .h { top: 68%; font-size: 27px; }
+  body.mode-top .bar { top: 82%; }
+  body.mode-top .body { top: auto; bottom: 54px; width: 62%; font-size: 13px; }
+  body.mode-duotone .idx, body.mode-duotone .kicker { top: 88px; }
+</style>
+</head>
+<body class="mode-strip"
+      style="--photo: url('stock/img/hk-central-street.jpg'); --base: #16283A; --ink: #FFFFFF; --accent: #E8D91B;">
+  <div class="canvas">
+    <div class="bg"></div>
+    <div class="bgimg"></div>
+    <div class="veil"></div>
+    <div class="block"></div>
+    <div class="scrim"></div>
+
+    <div class="topbar">
+      <span>载恩商务 · 香港公司注册全流程</span>
+      <span class="r"><span>04 / 06</span><img src="logo-zaien-reverse.png" alt="ZIEN"></span>
+    </div>
+
+    <div class="idx">01</div>
+    <div class="kicker">注册条件</div>
+    <div class="h">名称查册与<em>股本结构</em></div>
+    <div class="bar"></div>
+    <div class="body">
+      <div><i>·</i>公司名称可用中英文，中文须以「有限公司」结尾</div>
+      <div><i>·</i>至少一名股东与一名董事，可为同一人</div>
+      <div><i>·</i>注册资本默认 1 万港元，无需实缴</div>
+    </div>
+
+    <div class="foot"><span>数据来源：香港公司注册处</span><span>ZIEN</span></div>
+  </div>
+</body>
+</html>

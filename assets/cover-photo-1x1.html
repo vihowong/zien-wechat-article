@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>载恩商务 · 图文合成方图 543×544</title>
+<style>
+  /* ============================================================================
+     图文合成方图（图片 + 底色 + 文本）。必须单独排版，不要把 2.35:1 大图裁一刀。
+     渲染：python scripts/render_html.py cover-photo-1x1.html out-square.png --width 543 --height 544
+
+     三个版式（换 body 的 class）：
+       mode-panel    图片在上 52% + 底色面板在下 48%（方图最稳，中文标题永远不会被裁）
+       mode-band     满幅图片 + 底部底色带（氛围最强）
+       mode-duotone  单色双色调 + 底部底色块（多源素材统一）
+
+     开关：--photo（assets/stock/img/ 里的文件名）、--base 底色、--ink 文字色、
+           --accent 品牌黄 #E8D91B（唯一常量，每张只放一处）。
+     ========================================================================== */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 543px; height: 544px; overflow: hidden;
+         font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  .canvas { position: relative; width: 543px; height: 544px; background: var(--base); }
+  .bg, .bgimg, .scrim, .veil { position: absolute; inset: 0; }
+  .bg { background: var(--base); }
+  .bgimg { background-image: var(--photo); background-size: cover; background-position: center;
+           filter: contrast(1.05) saturate(.93); }
+  .scrim, .veil { display: none; }
+
+  /* 1) 图片在上 + 底色面板在下 */
+  body.mode-panel .bgimg { inset: 0 0 48% 0; }
+  body.mode-panel .scrim { display: block; top: 44%; bottom: 0;
+    background: linear-gradient(180deg, transparent 0%,
+      color-mix(in srgb, var(--base) 90%, transparent) 30%, var(--base) 52%); }
+
+  /* 2) 满幅图片 + 底部底色带 */
+  body.mode-band .scrim { display: block; top: 40%; bottom: 0;
+    background: linear-gradient(180deg,
+      transparent 0%, color-mix(in srgb, var(--base) 82%, transparent) 26%, var(--base) 48%); }
+
+  /* 3) 单色双色调 + 底部底色块 */
+  body.mode-duotone .bgimg { filter: grayscale(1) contrast(1.12) brightness(.94); }
+  body.mode-duotone .scrim { display: block; background: var(--base);
+    mix-blend-mode: multiply; opacity: .80; }
+  body.mode-duotone .veil { display: block; background: var(--base);
+    mix-blend-mode: color; opacity: .34; }
+  body.mode-duotone .block { position: absolute; left: 0; right: 0; bottom: 0; height: 50%;
+    background: var(--base); }
+
+  .logo { position: absolute; left: 6%; top: 6%; height: 4.2%; z-index: 3; }
+  .kicker { position: absolute; left: 6%; top: 56%; z-index: 3;
+            font-size: 10.5px; font-weight: 600; letter-spacing: .2em;
+            text-transform: uppercase; color: var(--accent); }
+  .zh-title { position: absolute; left: 6%; top: 63%; width: 88%; z-index: 3;
+              font-size: 33px; font-weight: 800; line-height: 1.2; color: var(--ink); }
+  .zh-title em { font-style: normal; color: var(--accent); }
+  .zh-sub { display: block; margin-top: 9px; font-size: 16px; font-weight: 400;
+            line-height: 1.45; opacity: .85; }
+  .en-title { position: absolute; left: 6%; top: 12.5%; width: 66%; z-index: 3;
+              font-size: 10.5px; line-height: 1.7; letter-spacing: .14em;
+              text-transform: uppercase; color: var(--ink); opacity: .8; }
+  .rule { position: absolute; left: 6%; bottom: 6.5%; width: 16%; height: 3px;
+          background: var(--accent); z-index: 3; }
+  .foot { position: absolute; right: 6%; bottom: 6%; z-index: 3;
+          font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase;
+          color: var(--ink); opacity: .6; }
+
+  body.mode-band .kicker   { top: 48%; }
+  body.mode-band .zh-title { top: 55%; font-size: 30px; }
+  body.mode-duotone .kicker   { top: 54%; }
+  body.mode-duotone .zh-title { top: 61%; font-size: 30px; }
+</style>
+</head>
+<body class="mode-panel"
+      style="--photo: url('stock/img/skyscrapers-up.jpg'); --base: #1B2E3F; --ink: #FFFFFF; --accent: #E8D91B;">
+  <div class="canvas">
+    <div class="bg"></div>
+    <div class="bgimg"></div>
+    <div class="veil"></div>
+    <div class="block"></div>
+    <div class="scrim"></div>
+
+    <img class="logo" src="logo-zaien-reverse.png" alt="ZIEN">
+    <div class="en-title">Hong Kong Company Registration</div>
+    <div class="kicker">跨境商务</div>
+    <div class="zh-title">香港公司注册<em>全流程</em><span class="zh-sub">从名称查册到银行开户</span></div>
+    <div class="rule"></div>
+    <div class="foot">ZIEN</div>
+  </div>
+</body>
+</html>

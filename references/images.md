@@ -56,6 +56,32 @@
 
 logo 跟着基调走：浅底 / 纸白用 `logo-zaien.png`，深底与主调铺满用 `logo-zaien-reverse.png`。
 
+### 素材与图文合成（2026-10-14 新增）
+
+**不要临时上网找图。** 配图与封面一律从 `assets/stock/` 里选——28 张全部可商用（Pexels License 或 CC0），**免署名、无传染性**，逐图授权与来源见 `assets/stock/CREDITS.md`。库里没有合适的再谈补图。
+
+**选图三步（用实测值，不靠感觉）**，打开 `assets/stock/manifest.json`：
+
+1. 按 `role` 找行业：公司注册 / 银行开户 / 物流贸易 / 国际空运 / 机场出行 / 会议咨询 / 办公文件 / 香港城市与地标；
+2. 看 `recommend` 三项：
+   - `contrast_raw ≥ 4.5` → 可以直接压字，**不用遮罩**；低于 4.5 的用 `scrim_alpha_needed` 的浓度（全库只有 `hk-skyline-night` 与 `port-cranes` 两张需要）；
+   - `text_side` → 文字放 `left` 还是 `right`（脚本比过两侧的纹理密度与明度方差）；
+   - `ink` → 白字还是近黑字；
+3. 看 `card_matches[0]` → **这就是本篇该用的色卡**（脚本把它和 60 套色卡逐色比过，`cost` 越小越配），底色取该卡的最暗一格（深底）或最亮一格（浅底）。
+
+**出图模板**：
+
+| 用途 | 模板 | 版式 |
+| --- | --- | --- |
+| 封面 1276×544 | `assets/cover-photo-2x1.html` | `mode-panel`（默认，最稳）/ `mode-band` / `mode-scrim` / `mode-duotone` |
+| 封面 543×544 | `assets/cover-photo-1x1.html` | `mode-panel` / `mode-band` / `mode-duotone`（方图必须单独排版） |
+| 正文配图 1080×568 | `assets/content-photo.html` | `mode-strip`（默认）/ `mode-top` / `mode-duotone` |
+
+三组开关写在 `body` 的 `style` 里：`--photo: url('stock/img/文件名.jpg')`、`--base`（底色）、`--ink`（文字色）；品牌黄固定 `#E8D91B`，每张只放一处。
+
+**三层结构与阅读规则**见 [visual-design.md](visual-design.md)。一句话记法：
+**文字要么整块坐在底色上，要么坐在照片的安静区上，绝不压在高频纹理上。**
+
 ### 版式：行业报告页的固定骨架
 
 同一组配图共用一套骨架，只换内容模块：

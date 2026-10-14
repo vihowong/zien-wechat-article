@@ -1,0 +1,404 @@
+{
+  "hk-skyline-day": {
+    "role": "公司注册 / 通用",
+    "query": "Hong Kong skyline Victoria Harbour daytime",
+    "candidates": []
+  },
+  "hk-skyline-night": {
+    "role": "强题深底 / 风险与税制",
+    "query": "Hong Kong Victoria Harbour skyline night",
+    "candidates": [
+      {
+        "title": "Busy harbour Hong Kong. (14143972495)",
+        "creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=70138411",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Busy_harbour_Hong_Kong._%2814143972495%29.jpg",
+        "width": 2192,
+        "height": 1359,
+        "ratio": 1.61
+      },
+      {
+        "title": "Hong Kong Skyline at Night - Star Ferry - Flickr - Wilson Hui",
+        "creator": "Wilson Hui from Calgary, Canada",
+        "license": "by",
+        "license_version": "2.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=92838900",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hong_Kong_Skyline_at_Night_-_Star_Ferry_-_Flickr_-_Wilson_Hui.jpg",
+        "width": 5118,
+        "height": 3412,
+        "ratio": 1.5
+      }
+    ]
+  },
+  "hk-central": {
+    "role": "银行开户",
+    "query": "Hong Kong Central district skyscrapers",
+    "candidates": [
+      {
+        "title": "Lascar The Peak Tram - Lower terminus (4564319390)",
+        "creator": "Jorge Láscar from Australia",
+        "license": "by",
+        "license_version": "2.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=31951324",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Lascar_The_Peak_Tram_-_Lower_terminus_%284564319390%29.jpg",
+        "width": 3216,
+        "height": 2136,
+        "ratio": 1.51
+      }
+    ]
+  },
+  "hk-icc": {
+    "role": "跨境商务",
+    "query": "International Commerce Centre Hong Kong",
+    "candidates": [
+      {
+        "title": "International Commerce Centre on Victoria Harbour",
+        "creator": "Wilfredor",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=29895102",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/International_Commerce_Centre_on_Victoria_Harbour.jpg",
+        "width": 3500,
+        "height": 2045,
+        "ratio": 1.71
+      },
+      {
+        "title": "Hong Kong International Commerce Centre",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/4025162/hong-kong-international-commerce-centre",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA2L2ZsMTU4NDg1MDYzMTctaW1hZ2Uta3R3cGpxMGcuanBn.jpg",
+        "width": 2400,
+        "height": 1720,
+        "ratio": 1.4
+      },
+      {
+        "title": "Hong Kong International Commerce Centre",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/4021277/photo-image-ocean-sea-water",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZsMTU1MTI4NjI5ODQtaW1hZ2Uta3R3amlhdWsuanBn.jpg",
+        "width": 2400,
+        "height": 1731,
+        "ratio": 1.39
+      }
+    ]
+  },
+  "hk-ferry": {
+    "role": "品牌气质",
+    "query": "Star Ferry Victoria Harbour Hong Kong",
+    "candidates": [
+      {
+        "title": "On the Star Ferry Hong Kong. (9066236142)",
+        "creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=70138368",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/On_the_Star_Ferry_Hong_Kong._%289066236142%29.jpg",
+        "width": 3582,
+        "height": 2244,
+        "ratio": 1.6
+      },
+      {
+        "title": "'Twinkling Star' Homg Kong. (16061708995)",
+        "creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=70555557",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%22Twinkling_Star%22_Homg_Kong._%2816061708995%29.jpg",
+        "width": 2400,
+        "height": 1427,
+        "ratio": 1.68
+      },
+      {
+        "title": "Star Ferry Hong Kong. (39837102942)",
+        "creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=138723118",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Star_Ferry_Hong_Kong._%2839837102942%29.jpg",
+        "width": 2400,
+        "height": 1566,
+        "ratio": 1.53
+      }
+    ]
+  },
+  "container-port": {
+    "role": "物流与贸易",
+    "query": "container terminal port cranes",
+    "candidates": [
+      {
+        "title": "Two container ships docked at the Wando",
+        "creator": "U.S. Department of Agriculture",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/3306757/free-photo-image-ship-port-shipping-crane",
+        "url": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmw1MDcwMDYyNzMyMS1wdWJsaWMtaW1hZ2Uta293c2cyNWIuanBn.jpg",
+        "width": 5033,
+        "height": 3353,
+        "ratio": 1.5
+      },
+      {
+        "title": "Container ship Colombo Express Altenwerder",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/3337645/free-photo-image-hamburg-port-architecture",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L3drNzA0NzM1MzItaW1hZ2Uta3A2YWxvOWUuanBn.jpg",
+        "width": 4256,
+        "height": 2802,
+        "ratio": 1.52
+      },
+      {
+        "title": "Free cargo container ship image",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/5914676/image-public-domain-business-water",
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMDM4NDMwLWltYWdlLWt3dndnYnhmLmpwZw.jpg",
+        "width": 4000,
+        "height": 2250,
+        "ratio": 1.78
+      }
+    ]
+  },
+  "cargo-ship": {
+    "role": "跨境物流",
+    "query": "container ship cargo sea",
+    "candidates": [
+      {
+        "title": "Eagle Texas Response Vessel. The",
+        "creator": "Bureau of Safety and Environmental Enforcement",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/4040381/photo-image-public-domain-ocean-sea",
+        "url": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmwyMTQ0NDAzOTU2MS1pbWFnZS1rdTN2Y3E2OC5qcGc.jpg",
+        "width": 6016,
+        "height": 4016,
+        "ratio": 1.5
+      },
+      {
+        "title": "overhead shot Saint Peter Port",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/3295745/free-photo-image-cargo-containers-harbour-aerial",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L3Vwd2s2MjM2NDQzOC13aWtpbWVkaWEtaW1hZ2Uta293bXBrankuanBn.jpg",
+        "width": 5464,
+        "height": 3070,
+        "ratio": 1.78
+      },
+      {
+        "title": "CPO SAVANNAH Container Ship",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/4023060/photo-image-ocean-sea-water",
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmwyODQ4Nzk1NTIxNy1pbWFnZS1rdHdwOW83Yi5qcGc.jpg",
+        "width": 5052,
+        "height": 2543,
+        "ratio": 1.99
+      }
+    ]
+  },
+  "air-freight": {
+    "role": "国际往来",
+    "query": "cargo airplane airport freight",
+    "candidates": []
+  },
+  "hk-airport": {
+    "role": "商务出行",
+    "query": "Hong Kong International Airport terminal",
+    "candidates": [
+      {
+        "title": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport Terminal 到港路徑 arrival zone January 2025 R12S 02",
+        "creator": "Naha Mama Pavilionz",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=158275878",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/HK_%E8%B5%A4%E9%B1%B2%E8%A7%92_Chek_Lap_Kok_%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4_Hong_Kong_International_Airport_Terminal_%E5%88%B0%E6%B8%AF%E8%B7%AF%E5%BE%91_arrival_zone_January_2025_R12S_02.jpg",
+        "width": 4000,
+        "height": 3000,
+        "ratio": 1.33
+      },
+      {
+        "title": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport Terminal 到港路徑 arrival zone January 2025 R12S 11",
+        "creator": "Naha Mama Pavilionz",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=158275907",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/HK_%E8%B5%A4%E9%B1%B2%E8%A7%92_Chek_Lap_Kok_%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4_Hong_Kong_International_Airport_Terminal_%E5%88%B0%E6%B8%AF%E8%B7%AF%E5%BE%91_arrival_zone_January_2025_R12S_11.jpg",
+        "width": 4000,
+        "height": 3000,
+        "ratio": 1.33
+      },
+      {
+        "title": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport Terminal 到港路徑 arrival zone January 2025 R12S 10",
+        "creator": "Naha Mama Pavilionz",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=158275894",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/HK_%E8%B5%A4%E9%B1%B2%E8%A7%92_Chek_Lap_Kok_%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4_Hong_Kong_International_Airport_Terminal_%E5%88%B0%E6%B8%AF%E8%B7%AF%E5%BE%91_arrival_zone_January_2025_R12S_10.jpg",
+        "width": 4000,
+        "height": 3000,
+        "ratio": 1.33
+      }
+    ]
+  },
+  "documents-signing": {
+    "role": "公司文件 / 审计",
+    "query": "signing contract documents pen desk",
+    "candidates": [
+      {
+        "title": "Office Work",
+        "creator": "Ch%E2u%20Th%F4ng%20Phan",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "stocksnap",
+        "foreign_landing_url": "https://stocksnap.io/photo/office-work-UP9J4EZYNJ",
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/UP9J4EZYNJ.jpg",
+        "width": 3300,
+        "height": 2200,
+        "ratio": 1.5
+      },
+      {
+        "title": "File:Legal Contract & Signature - Warm Tones.jpg",
+        "creator": "Blogtrepreneur",
+        "license": "by",
+        "license_version": "2.0",
+        "source": "wikimedia",
+        "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=55666535",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
+        "width": 6000,
+        "height": 4500,
+        "ratio": 1.33
+      }
+    ]
+  },
+  "office-desk": {
+    "role": "通用配图",
+    "query": "office desk laptop notebook workspace",
+    "candidates": [
+      {
+        "title": "Top Workspace",
+        "creator": "Top Down Tech",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "stocksnap",
+        "foreign_landing_url": "https://stocksnap.io/photo/top-workspace-ILQA1VXXOJ",
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/ILQA1VXXOJ.jpg",
+        "width": 6016,
+        "height": 4016,
+        "ratio": 1.5
+      },
+      {
+        "title": "Top Workspace",
+        "creator": "Top Down Tech",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "stocksnap",
+        "foreign_landing_url": "https://stocksnap.io/photo/top-workspace-XJN5SPL3IM",
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/XJN5SPL3IM.jpg",
+        "width": 6016,
+        "height": 4016,
+        "ratio": 1.5
+      },
+      {
+        "title": "Laptop Top",
+        "creator": "Kristin Hardwick",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "stocksnap",
+        "foreign_landing_url": "https://stocksnap.io/photo/laptop-top-YR1I6HCCOP",
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/YR1I6HCCOP.jpg",
+        "width": 5760,
+        "height": 3840,
+        "ratio": 1.5
+      }
+    ]
+  },
+  "business-meeting": {
+    "role": "咨询服务",
+    "query": "business meeting handshake office",
+    "candidates": [
+      {
+        "title": "Swearing in of Slemp, 9/4/23",
+        "creator": "libraryofcongress",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/6965365/swearing-slemp-9423",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2xvYzIwMTY4NDc5MDUtaW1hZ2UuanBn.jpg",
+        "width": 6070,
+        "height": 4407,
+        "ratio": 1.38
+      },
+      {
+        "title": "Lillian Russell & Secty. Davis",
+        "creator": "libraryofcongress",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/6955092/lillian-russell-secty-davis-32822",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2xvYzIwMTY4NDYxOTQtaW1hZ2UuanBn.jpg",
+        "width": 5932,
+        "height": 4312,
+        "ratio": 1.38
+      },
+      {
+        "title": "Free hand shaking business meeting",
+        "creator": "",
+        "license": "cc0",
+        "license_version": "1.0",
+        "source": "rawpixel",
+        "foreign_landing_url": "https://www.rawpixel.com/image/5926299/photo-image-public-domain-hand-person",
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbnMxODI3Ni1pbWFnZS1rd3Z5YzFvei5qcGc.jpg",
+        "width": 5760,
+        "height": 3840,
+        "ratio": 1.5
+      }
+    ]
+  },
+  "bank-building": {
+    "role": "银行开户",
+    "query": "bank building facade finance district",
+    "candidates": []
+  },
+  "finance-report": {
+    "role": "税务合规",
+    "query": "financial report chart calculator desk",
+    "candidates": []
+  },
+  "passport-travel": {
+    "role": "跨境出行",
+    "query": "passport boarding pass travel documents",
+    "candidates": []
+  },
+  "skyscrapers-up": {
+    "role": "封面竖构图",
+    "query": "looking up skyscrapers glass facade",
+    "candidates": []
+  }
+}

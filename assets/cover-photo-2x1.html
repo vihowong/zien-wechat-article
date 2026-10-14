@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>载恩商务 · 图文合成封面 1276×544</title>
+<style>
+  /* ============================================================================
+     图文合成封面（图片 + 底色 + 文本）。渲染命令：
+       python scripts/render_html.py cover-photo-2x1.html out.png --width 1276 --height 544
+
+     四个版式，换 body 的 class 即换：
+       mode-panel    底色栏 + 图片（羽化融合）——最稳，文字 100% 落在底色上
+       mode-band     图片在上 + 底色带在下——横向版式，信息量最大
+       mode-scrim    满幅图片 + 同色渐变——纵深最强，适合有安静区的照片
+       mode-duotone  单色双色调 + 底色栏——品牌感最强，多源素材统一
+
+     三组开关（全部可用 assets/stock/manifest.json 的实测值直接填）：
+       --photo   素材相对路径 + 文件名，从 assets/stock/img/ 里选
+       --base    底色（从 references/palette-library.md 的色卡里选，或按 manifest 的
+                 card_matches 推荐值）——深底给白字、浅底给近黑字
+       --accent  唯一锁定的品牌常量，默认品牌黄 #E8D91B；每张封面只放一处
+
+     人体视觉阅读的三条硬约束（本模板已内置）：
+       1. 文字安全区：任何文字距画布边缘 ≥ 4.7%，绝不压到照片的高频纹理上；
+       2. 对比度：大字 ≥ 3:1、正文 ≥ 4.5:1（scrim 的浓度可用 analyze_stock.py 算出的
+          scrim_alpha_needed 直接取用，26/28 张素材不需要遮罩）；
+       3. 动线：Z 型——左上 logo → 右上英文 → 中部中文主标题 → 底部品牌黄短横，
+          视线落点只有一个（品牌黄那一处）。
+     ========================================================================== */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 1276px; height: 544px; overflow: hidden;
+         font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+
+  .canvas { position: relative; width: 1276px; height: 544px; background: var(--base, #192B36); }
+  .bg, .bgimg, .scrim { position: absolute; inset: 0; }
+  .bg  { background: var(--base, #192B36); }
+  .bgimg { background-image: var(--photo); background-size: cover; background-position: center;
+           filter: contrast(1.05) saturate(.93); }
+  .scrim { display: none; }
+
+  /* ---- 1) 底色栏 + 图片（羽化融合） -------------------------------------- */
+  body.mode-panel .scrim { display: block;
+    background: linear-gradient(90deg,
+      var(--base) 0%, var(--base) 36%, color-mix(in srgb, var(--base) 15%, transparent) 62%,
+      transparent 78%); }
+
+  /* ---- 2) 图片在上 + 底色带在下 ------------------------------------------ */
+  body.mode-band .bgimg { inset: 0 0 42% 0; }
+  body.mode-band .scrim { display: block; top: auto; height: 46%;
+    background: linear-gradient(180deg,
+      transparent 0%, color-mix(in srgb, var(--base) 88%, transparent) 22%, var(--base) 46%); }
+
+  /* ---- 3) 满幅图片 + 同色渐变 -------------------------------------------- */
+  body.mode-scrim .scrim { display: block;
+    background: linear-gradient(90deg,
+      color-mix(in srgb, var(--base) 92%, transparent) 0%,
+      color-mix(in srgb, var(--base) 78%, transparent) 30%,
+      color-mix(in srgb, var(--base) 26%, transparent) 58%,
+      transparent 80%); }
+
+  /* ---- 4) 单色双色调 + 底色栏 -------------------------------------------- */
+  body.mode-duotone .bgimg { filter: grayscale(1) contrast(1.12) brightness(.94); }
+  body.mode-duotone .scrim { display: block; background: var(--base);
+    mix-blend-mode: multiply; opacity: .80; }
+  body.mode-duotone .veil { position: absolute; inset: 0; display: block;
+    background: var(--base); mix-blend-mode: color; opacity: .34; }
+  body:not(.mode-duotone) .veil { display: none; }
+  body.mode-duotone .panel { position: absolute; inset: 0 auto 0 0; width: 42%;
+    background: var(--base); }
+
+  /* ---- 排版骨架（四个版式共用同一套字阶与栅格） -------------------------- */
+  .logo { position: absolute; left: 4.7%; top: 7.5%; height: 5.8%; z-index: 3; }
+  .kicker { position: absolute; left: 4.7%; top: 22%; z-index: 3;
+            font-size: 13px; font-weight: 600; letter-spacing: .22em;
+            text-transform: uppercase; color: var(--accent); }
+  .zh-title { position: absolute; left: 4.7%; top: 30%; width: 40%; z-index: 3;
+              font-size: 50px; font-weight: 800; line-height: 1.16; letter-spacing: .005em;
+              color: var(--ink); }
+  .zh-title em { font-style: normal; color: var(--accent); }
+  .zh-sub { display: block; margin-top: 12px; font-size: 25px; font-weight: 400;
+            line-height: 1.42; color: var(--ink); opacity: .86; }
+  .en-title { position: absolute; right: 4.7%; top: 9%; width: 30%; z-index: 3;
+              text-align: right; font-size: 12.5px; line-height: 1.7;
+              letter-spacing: .14em; text-transform: uppercase; color: var(--ink); opacity: .78; }
+  .points { position: absolute; left: 4.7%; top: 68%; z-index: 3;
+            font-size: 15px; line-height: 2.0; color: var(--ink); opacity: .92; }
+  .points i { display: inline-block; width: 1.4em; font-style: normal; color: var(--accent); }
+  .rule { position: absolute; left: 4.7%; bottom: 7%; width: 12%; height: 3px;
+          background: var(--accent); z-index: 3; }
+  .foot { position: absolute; right: 4.7%; bottom: 6.4%; z-index: 3;
+          font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
+          color: var(--ink); opacity: .62; }
+
+  /* 版式差异：文字栏宽度与位置 */
+  body.mode-band   .zh-title { top: 58%; width: 46%; font-size: 42px; }
+  body.mode-band   .kicker   { top: 55.5%; }
+  body.mode-band   .points   { top: 78%; }
+  body.mode-band   .en-title { top: 8%; }
+  body.mode-scrim  .zh-title { width: 46%; }
+  body.mode-duotone .zh-title { width: 34%; font-size: 44px; }
+  body.mode-duotone .points   { display: none; }
+</style>
+</head>
+<body class="mode-panel"
+      style="--photo: url('stock/img/hk-skyline-dusk.jpg'); --base: #1B2E3F; --ink: #FFFFFF; --accent: #E8D91B;">
+  <div class="canvas">
+    <div class="bg"></div>
+    <div class="bgimg"></div>
+    <div class="veil"></div>
+    <div class="panel"></div>
+    <div class="scrim"></div>
+
+    <!-- logo：深底用 logo-zaien-reverse.png，浅底换成 logo-zaien.png -->
+    <img class="logo" src="logo-zaien-reverse.png" alt="ZIEN">
+
+    <div class="en-title">Hong Kong Company Registration</div>
+    <div class="kicker">跨境商务 · 2026</div>
+
+    <!-- 中文主标题 ≤14 字、最多两行；需要品牌黄时只包裹一个词 -->
+    <div class="zh-title">香港公司注册<em>全流程</em><span class="zh-sub">从名称查册到银行开户</span></div>
+
+    <div class="points">
+      <div><i>01</i>注册条件与所需材料</div>
+      <div><i>02</i>银行开户的三种路径</div>
+      <div><i>03</i>年审与税务合规时点</div>
+    </div>
+
+    <div class="rule"></div>
+    <div class="foot">ZIEN · 载恩商务</div>
+  </div>
+</body>
+</html>
