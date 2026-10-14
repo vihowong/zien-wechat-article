@@ -6,7 +6,13 @@
 <style>
   /* 公众号分享大图。渲染命令：
      python scripts/render_html.py cover-2x1.html out.png --width 1276 --height 544
-     三种背景模式：body.mode-photo（实拍+金色罩，默认）/ mode-clean（实拍本色）/ mode-yellow（满黄+建筑叠印）
+     背景模式（换 body 的 class 即换家族，色值全部出自载恩品牌资产）：
+       mode-photo  实拍+金色罩（默认）      mode-clean  实拍本色
+       mode-yellow 满黄+建筑叠印            mode-dark   深底+荧光黄（墨蓝）
+       mode-cold   冷调实拍                 mode-light  浅底+深色标题
+       mode-card   色卡底色（2026-10-12 新增）——改 --base / --ink 即可换成
+                   references/palette-library.md 里任意一套色卡的底色。
+     唯一锁定的品牌常量是品牌黄 #E8D91B：任何模式下画面里都要有它在场（3–10%，一处）。
      替换文字时保持字号与安全区：左侧文字区从 5% 起、宽度不超过 55%，上下留白各 8%。 */
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -44,6 +50,18 @@
   body.mode-light .bgimg { display: none; }
   body.mode-light .scrim { display: none; }
 
+  /* ⑦ 色卡底色（G 家族，2026-10-12 新增）：底色基调多选之后的主力开关。
+        从 references/palette-library.md 的 60 套色卡里挑一套，把 --base 改成
+        该卡的最暗一格（深底）或主色（主调铺满），--ink 改成文字色。
+        默认值 = 卡 #20 HOMELAND 的深端锚点 + 卡 #24 WAY BEYOND 的青。 */
+  body.mode-card { --base: #192B36; --ink: #FFFFFF; }
+  body.mode-card .bg { position: absolute; inset: 0; background-color: var(--base); }
+  body.mode-card .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;
+                          mix-blend-mode: luminosity; opacity: .18; }
+  body.mode-card .scrim { display: none; }
+  /* 品牌黄只放一处：标题里的 em 或底部短横 */
+  body.mode-card .zh-title em { font-style: normal; color: #E8D91B; }
+
   .logo { position: absolute; left: 5%; top: 8%; height: 6%; }
   .zh-title { position: absolute; left: 5%; top: 21%; width: 58%; font-size: 48px; font-weight: 800; line-height: 1.22; letter-spacing: .01em; color: #FFFFFF; }
   .zh-sub { display: block; margin-top: 6px; font-size: 30px; font-weight: 400; }
@@ -52,8 +70,8 @@
   .points i { display: inline-block; width: 1.5em; font-style: normal; }
   .points em { font-style: normal; margin-left: 14px; font-size: 11px; letter-spacing: .06em; opacity: .8; }
   .foot-en { position: absolute; left: 3%; bottom: 6%; font-size: 11px; line-height: 1.45; letter-spacing: .04em; color: rgba(255,255,255,.85); }
-  .rule { position: absolute; left: 3%; right: 3%; bottom: 4.5%; height: 2px; background: #F5D400; }
-  .tri { position: absolute; width: 0; height: 0; border-top: 16px solid transparent; border-bottom: 16px solid transparent; border-left: 26px solid #F5D400; }
+  .rule { position: absolute; left: 3%; right: 3%; bottom: 4.5%; height: 2px; background: #E8D91B; }
+  .tri { position: absolute; width: 0; height: 0; border-top: 16px solid transparent; border-bottom: 16px solid transparent; border-left: 26px solid #E8D91B; }
 
   /* 深色文字模式（满黄底 / 浅色实拍底） */
   body.mode-yellow .zh-title, body.mode-yellow .zh-sub, body.mode-yellow .en-title,
@@ -74,6 +92,11 @@
   body.mode-light .rule { background: #021EAA; }
   body.mode-clean .zh-title, body.mode-clean .zh-sub { color: #0B1C36; }
   body.mode-clean .en-title, body.mode-clean .points { color: #0B1C36; }
+  /* G 家族（色卡底色）：文字随 --ink 走，品牌黄固定 #E8D91B */
+  body.mode-card .zh-title, body.mode-card .zh-sub,
+  body.mode-card .en-title, body.mode-card .points { color: var(--ink); }
+  body.mode-card .foot-en { color: rgba(255,255,255,.6); }
+  body.mode-card .rule { background: #E8D91B; }
   /* 满黄底的英文重影（历史文章 3 的纹理做法） */
   body.mode-yellow .en-title { top: 46%; right: auto; left: 5%; text-align: left; font-size: 44px; font-weight: 800; line-height: 1.15; color: rgba(26,26,26,.28); max-width: 62%; }
 </style>

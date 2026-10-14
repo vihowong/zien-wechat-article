@@ -1,0 +1,4262 @@
+[
+  {
+    "no": "16",
+    "name": "16 FALLING SHORT",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#352044",
+        "rgb": [
+          53,
+          32,
+          68
+        ],
+        "family": "indigo/violet",
+        "hue": 275,
+        "sat": 0.53,
+        "val": 0.27
+      },
+      {
+        "hex": "#B36E63",
+        "rgb": [
+          179,
+          110,
+          99
+        ],
+        "family": "red",
+        "hue": 8,
+        "sat": 0.45,
+        "val": 0.7
+      },
+      {
+        "hex": "#69355B",
+        "rgb": [
+          105,
+          53,
+          91
+        ],
+        "family": "magenta/pink",
+        "hue": 316,
+        "sat": 0.5,
+        "val": 0.41
+      },
+      {
+        "hex": "#B379A0",
+        "rgb": [
+          179,
+          121,
+          160
+        ],
+        "family": "magenta/pink",
+        "hue": 320,
+        "sat": 0.32,
+        "val": 0.7
+      },
+      {
+        "hex": "#EAD4C9",
+        "rgb": [
+          234,
+          212,
+          201
+        ],
+        "family": "orange/brown",
+        "hue": 20,
+        "sat": 0.14,
+        "val": 0.92
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#B36E63"
+  },
+  {
+    "no": "17",
+    "name": "17 LE CASTLE VANIA",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#6E4A5D",
+        "rgb": [
+          110,
+          74,
+          93
+        ],
+        "family": "magenta/pink",
+        "hue": 328,
+        "sat": 0.33,
+        "val": 0.43
+      },
+      {
+        "hex": "#9FD2F7",
+        "rgb": [
+          159,
+          210,
+          247
+        ],
+        "family": "blue",
+        "hue": 205,
+        "sat": 0.36,
+        "val": 0.97
+      },
+      {
+        "hex": "#1B1628",
+        "rgb": [
+          27,
+          22,
+          40
+        ],
+        "family": "indigo/violet",
+        "hue": 257,
+        "sat": 0.45,
+        "val": 0.16
+      },
+      {
+        "hex": "#251119",
+        "rgb": [
+          37,
+          17,
+          25
+        ],
+        "family": "magenta/pink",
+        "hue": 336,
+        "sat": 0.54,
+        "val": 0.15
+      },
+      {
+        "hex": "#EE3A3D",
+        "rgb": [
+          238,
+          58,
+          61
+        ],
+        "family": "red",
+        "hue": 359,
+        "sat": 0.76,
+        "val": 0.93
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#EE3A3D"
+  },
+  {
+    "no": "18",
+    "name": "18 OLD TOWN ROAD",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#EB7C33",
+        "rgb": [
+          235,
+          124,
+          51
+        ],
+        "family": "orange/brown",
+        "hue": 24,
+        "sat": 0.78,
+        "val": 0.92
+      },
+      {
+        "hex": "#D3552D",
+        "rgb": [
+          211,
+          85,
+          45
+        ],
+        "family": "red",
+        "hue": 14,
+        "sat": 0.79,
+        "val": 0.83
+      },
+      {
+        "hex": "#B9502E",
+        "rgb": [
+          185,
+          80,
+          46
+        ],
+        "family": "red",
+        "hue": 15,
+        "sat": 0.75,
+        "val": 0.73
+      },
+      {
+        "hex": "#AD5138",
+        "rgb": [
+          173,
+          81,
+          56
+        ],
+        "family": "red",
+        "hue": 13,
+        "sat": 0.68,
+        "val": 0.68
+      },
+      {
+        "hex": "#814737",
+        "rgb": [
+          129,
+          71,
+          55
+        ],
+        "family": "red",
+        "hue": 13,
+        "sat": 0.57,
+        "val": 0.51
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#EB7C33"
+  },
+  {
+    "no": "19",
+    "name": "19 DNA",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#AB4439",
+        "rgb": [
+          171,
+          68,
+          57
+        ],
+        "family": "red",
+        "hue": 6,
+        "sat": 0.67,
+        "val": 0.67
+      },
+      {
+        "hex": "#742731",
+        "rgb": [
+          116,
+          39,
+          49
+        ],
+        "family": "red",
+        "hue": 352,
+        "sat": 0.66,
+        "val": 0.45
+      },
+      {
+        "hex": "#76523C",
+        "rgb": [
+          118,
+          82,
+          60
+        ],
+        "family": "orange/brown",
+        "hue": 23,
+        "sat": 0.49,
+        "val": 0.46
+      },
+      {
+        "hex": "#B3A131",
+        "rgb": [
+          179,
+          161,
+          49
+        ],
+        "family": "yellow/gold",
+        "hue": 52,
+        "sat": 0.73,
+        "val": 0.7
+      },
+      {
+        "hex": "#516D19",
+        "rgb": [
+          81,
+          109,
+          25
+        ],
+        "family": "yellow-green",
+        "hue": 80,
+        "sat": 0.77,
+        "val": 0.43
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#B3A131"
+  },
+  {
+    "no": "20",
+    "name": "20 HOMELAND",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#192B36",
+        "rgb": [
+          25,
+          43,
+          54
+        ],
+        "family": "blue",
+        "hue": 203,
+        "sat": 0.54,
+        "val": 0.21
+      },
+      {
+        "hex": "#295664",
+        "rgb": [
+          41,
+          86,
+          100
+        ],
+        "family": "teal/cyan",
+        "hue": 194,
+        "sat": 0.59,
+        "val": 0.39
+      },
+      {
+        "hex": "#56838B",
+        "rgb": [
+          86,
+          131,
+          139
+        ],
+        "family": "teal/cyan",
+        "hue": 189,
+        "sat": 0.38,
+        "val": 0.55
+      },
+      {
+        "hex": "#D58A46",
+        "rgb": [
+          213,
+          138,
+          70
+        ],
+        "family": "orange/brown",
+        "hue": 29,
+        "sat": 0.67,
+        "val": 0.84
+      },
+      {
+        "hex": "#9D5D31",
+        "rgb": [
+          157,
+          93,
+          49
+        ],
+        "family": "orange/brown",
+        "hue": 24,
+        "sat": 0.69,
+        "val": 0.62
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#D58A46"
+  },
+  {
+    "no": "21",
+    "name": "21 LETHARGY",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#417975",
+        "rgb": [
+          65,
+          121,
+          117
+        ],
+        "family": "teal/cyan",
+        "hue": 176,
+        "sat": 0.46,
+        "val": 0.47
+      },
+      {
+        "hex": "#5FABA7",
+        "rgb": [
+          95,
+          171,
+          167
+        ],
+        "family": "teal/cyan",
+        "hue": 177,
+        "sat": 0.44,
+        "val": 0.67
+      },
+      {
+        "hex": "#6BB1AD",
+        "rgb": [
+          107,
+          177,
+          173
+        ],
+        "family": "teal/cyan",
+        "hue": 177,
+        "sat": 0.4,
+        "val": 0.69
+      },
+      {
+        "hex": "#96CEC9",
+        "rgb": [
+          150,
+          206,
+          201
+        ],
+        "family": "teal/cyan",
+        "hue": 175,
+        "sat": 0.27,
+        "val": 0.81
+      },
+      {
+        "hex": "#E1F0F1",
+        "rgb": [
+          225,
+          240,
+          241
+        ],
+        "family": "off-white",
+        "hue": 184,
+        "sat": 0.07,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#5FABA7"
+  },
+  {
+    "no": "22",
+    "name": "22 WELLERMAN",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#1C3240",
+        "rgb": [
+          28,
+          50,
+          64
+        ],
+        "family": "blue",
+        "hue": 203,
+        "sat": 0.56,
+        "val": 0.25
+      },
+      {
+        "hex": "#2F4D53",
+        "rgb": [
+          47,
+          77,
+          83
+        ],
+        "family": "teal/cyan",
+        "hue": 190,
+        "sat": 0.43,
+        "val": 0.33
+      },
+      {
+        "hex": "#FDEED1",
+        "rgb": [
+          253,
+          238,
+          209
+        ],
+        "family": "orange/brown",
+        "hue": 40,
+        "sat": 0.17,
+        "val": 0.99
+      },
+      {
+        "hex": "#E16E53",
+        "rgb": [
+          225,
+          110,
+          83
+        ],
+        "family": "red",
+        "hue": 11,
+        "sat": 0.63,
+        "val": 0.88
+      },
+      {
+        "hex": "#CA5647",
+        "rgb": [
+          202,
+          86,
+          71
+        ],
+        "family": "red",
+        "hue": 7,
+        "sat": 0.65,
+        "val": 0.79
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#E16E53"
+  },
+  {
+    "no": "23",
+    "name": "23 IMPOSSIBLE YEAR",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#CFF09D",
+        "rgb": [
+          207,
+          240,
+          157
+        ],
+        "family": "yellow-green",
+        "hue": 84,
+        "sat": 0.35,
+        "val": 0.94
+      },
+      {
+        "hex": "#34D2C3",
+        "rgb": [
+          52,
+          210,
+          195
+        ],
+        "family": "teal/cyan",
+        "hue": 174,
+        "sat": 0.75,
+        "val": 0.82
+      },
+      {
+        "hex": "#189AAC",
+        "rgb": [
+          24,
+          154,
+          172
+        ],
+        "family": "teal/cyan",
+        "hue": 187,
+        "sat": 0.86,
+        "val": 0.67
+      },
+      {
+        "hex": "#331A63",
+        "rgb": [
+          51,
+          26,
+          99
+        ],
+        "family": "indigo/violet",
+        "hue": 261,
+        "sat": 0.74,
+        "val": 0.39
+      },
+      {
+        "hex": "#040142",
+        "rgb": [
+          4,
+          1,
+          66
+        ],
+        "family": "blue",
+        "hue": 243,
+        "sat": 0.98,
+        "val": 0.26
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#34D2C3"
+  },
+  {
+    "no": "24",
+    "name": "24 WAY BEYOND",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#00454B",
+        "rgb": [
+          0,
+          69,
+          75
+        ],
+        "family": "teal/cyan",
+        "hue": 185,
+        "sat": 1.0,
+        "val": 0.29
+      },
+      {
+        "hex": "#00B29B",
+        "rgb": [
+          0,
+          178,
+          155
+        ],
+        "family": "teal/cyan",
+        "hue": 172,
+        "sat": 1.0,
+        "val": 0.7
+      },
+      {
+        "hex": "#2E9F85",
+        "rgb": [
+          46,
+          159,
+          133
+        ],
+        "family": "teal/cyan",
+        "hue": 166,
+        "sat": 0.71,
+        "val": 0.62
+      },
+      {
+        "hex": "#D26A58",
+        "rgb": [
+          210,
+          106,
+          88
+        ],
+        "family": "red",
+        "hue": 9,
+        "sat": 0.58,
+        "val": 0.82
+      },
+      {
+        "hex": "#E1B882",
+        "rgb": [
+          225,
+          184,
+          130
+        ],
+        "family": "orange/brown",
+        "hue": 34,
+        "sat": 0.42,
+        "val": 0.88
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#00B29B"
+  },
+  {
+    "no": "25",
+    "name": "25 BONFIRE",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#8D5F46",
+        "rgb": [
+          141,
+          95,
+          70
+        ],
+        "family": "orange/brown",
+        "hue": 21,
+        "sat": 0.5,
+        "val": 0.55
+      },
+      {
+        "hex": "#281002",
+        "rgb": [
+          40,
+          16,
+          2
+        ],
+        "family": "orange/brown",
+        "hue": 22,
+        "sat": 0.95,
+        "val": 0.16
+      },
+      {
+        "hex": "#D95305",
+        "rgb": [
+          217,
+          83,
+          5
+        ],
+        "family": "orange/brown",
+        "hue": 22,
+        "sat": 0.98,
+        "val": 0.85
+      },
+      {
+        "hex": "#F0901B",
+        "rgb": [
+          240,
+          144,
+          27
+        ],
+        "family": "orange/brown",
+        "hue": 33,
+        "sat": 0.89,
+        "val": 0.94
+      },
+      {
+        "hex": "#F3F0CF",
+        "rgb": [
+          243,
+          240,
+          207
+        ],
+        "family": "yellow/gold",
+        "hue": 55,
+        "sat": 0.15,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#D95305"
+  },
+  {
+    "no": "26",
+    "name": "26 CARMEN",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#530D1F",
+        "rgb": [
+          83,
+          13,
+          31
+        ],
+        "family": "red",
+        "hue": 345,
+        "sat": 0.84,
+        "val": 0.33
+      },
+      {
+        "hex": "#E5DFDD",
+        "rgb": [
+          229,
+          223,
+          221
+        ],
+        "family": "off-white",
+        "hue": 15,
+        "sat": 0.03,
+        "val": 0.9
+      },
+      {
+        "hex": "#DAB2BB",
+        "rgb": [
+          218,
+          178,
+          187
+        ],
+        "family": "red",
+        "hue": 346,
+        "sat": 0.18,
+        "val": 0.85
+      },
+      {
+        "hex": "#8C264E",
+        "rgb": [
+          140,
+          38,
+          78
+        ],
+        "family": "magenta/pink",
+        "hue": 336,
+        "sat": 0.73,
+        "val": 0.55
+      },
+      {
+        "hex": "#DE577F",
+        "rgb": [
+          222,
+          87,
+          127
+        ],
+        "family": "red",
+        "hue": 342,
+        "sat": 0.61,
+        "val": 0.87
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#DE577F"
+  },
+  {
+    "no": "27",
+    "name": "27 WAY IT GOES",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#661E1F",
+        "rgb": [
+          102,
+          30,
+          31
+        ],
+        "family": "red",
+        "hue": 359,
+        "sat": 0.71,
+        "val": 0.4
+      },
+      {
+        "hex": "#B54724",
+        "rgb": [
+          181,
+          71,
+          36
+        ],
+        "family": "red",
+        "hue": 14,
+        "sat": 0.8,
+        "val": 0.71
+      },
+      {
+        "hex": "#C3603F",
+        "rgb": [
+          195,
+          96,
+          63
+        ],
+        "family": "orange/brown",
+        "hue": 15,
+        "sat": 0.68,
+        "val": 0.76
+      },
+      {
+        "hex": "#CC8167",
+        "rgb": [
+          204,
+          129,
+          103
+        ],
+        "family": "orange/brown",
+        "hue": 15,
+        "sat": 0.5,
+        "val": 0.8
+      },
+      {
+        "hex": "#E5B19C",
+        "rgb": [
+          229,
+          177,
+          156
+        ],
+        "family": "orange/brown",
+        "hue": 17,
+        "sat": 0.32,
+        "val": 0.9
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#B54724"
+  },
+  {
+    "no": "28",
+    "name": "28 AU REVOIR",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#750F24",
+        "rgb": [
+          117,
+          15,
+          36
+        ],
+        "family": "red",
+        "hue": 348,
+        "sat": 0.87,
+        "val": 0.46
+      },
+      {
+        "hex": "#CA112A",
+        "rgb": [
+          202,
+          17,
+          42
+        ],
+        "family": "red",
+        "hue": 352,
+        "sat": 0.92,
+        "val": 0.79
+      },
+      {
+        "hex": "#69822E",
+        "rgb": [
+          105,
+          130,
+          46
+        ],
+        "family": "yellow-green",
+        "hue": 78,
+        "sat": 0.65,
+        "val": 0.51
+      },
+      {
+        "hex": "#9FBC2E",
+        "rgb": [
+          159,
+          188,
+          46
+        ],
+        "family": "yellow-green",
+        "hue": 72,
+        "sat": 0.76,
+        "val": 0.74
+      },
+      {
+        "hex": "#C5D82F",
+        "rgb": [
+          197,
+          216,
+          47
+        ],
+        "family": "yellow/gold",
+        "hue": 67,
+        "sat": 0.78,
+        "val": 0.85
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#CA112A"
+  },
+  {
+    "no": "29",
+    "name": "29 FEEL THE LOVE",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#E53005",
+        "rgb": [
+          229,
+          48,
+          5
+        ],
+        "family": "red",
+        "hue": 12,
+        "sat": 0.98,
+        "val": 0.9
+      },
+      {
+        "hex": "#F38B63",
+        "rgb": [
+          243,
+          139,
+          99
+        ],
+        "family": "orange/brown",
+        "hue": 17,
+        "sat": 0.59,
+        "val": 0.95
+      },
+      {
+        "hex": "#F0BED5",
+        "rgb": [
+          240,
+          190,
+          213
+        ],
+        "family": "magenta/pink",
+        "hue": 332,
+        "sat": 0.21,
+        "val": 0.94
+      },
+      {
+        "hex": "#E827A9",
+        "rgb": [
+          232,
+          39,
+          169
+        ],
+        "family": "magenta/pink",
+        "hue": 320,
+        "sat": 0.83,
+        "val": 0.91
+      },
+      {
+        "hex": "#D91640",
+        "rgb": [
+          217,
+          22,
+          64
+        ],
+        "family": "red",
+        "hue": 347,
+        "sat": 0.9,
+        "val": 0.85
+      }
+    ],
+    "dominant_family": "red",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#E53005"
+  },
+  {
+    "no": "30",
+    "name": "30 SOFIA",
+    "source": "ref-1.jpg",
+    "swatches": [
+      {
+        "hex": "#F1CD5C",
+        "rgb": [
+          241,
+          205,
+          92
+        ],
+        "family": "yellow/gold",
+        "hue": 46,
+        "sat": 0.62,
+        "val": 0.95
+      },
+      {
+        "hex": "#F1B25F",
+        "rgb": [
+          241,
+          178,
+          95
+        ],
+        "family": "orange/brown",
+        "hue": 34,
+        "sat": 0.61,
+        "val": 0.95
+      },
+      {
+        "hex": "#ED9F6D",
+        "rgb": [
+          237,
+          159,
+          109
+        ],
+        "family": "orange/brown",
+        "hue": 23,
+        "sat": 0.54,
+        "val": 0.93
+      },
+      {
+        "hex": "#F18F6D",
+        "rgb": [
+          241,
+          143,
+          109
+        ],
+        "family": "orange/brown",
+        "hue": 15,
+        "sat": 0.55,
+        "val": 0.95
+      },
+      {
+        "hex": "#F35A38",
+        "rgb": [
+          243,
+          90,
+          56
+        ],
+        "family": "red",
+        "hue": 11,
+        "sat": 0.77,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "red",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#F35A38"
+  },
+  {
+    "no": "31",
+    "name": "31 LIKE THE MOON",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#0D0D0D",
+        "rgb": [
+          13,
+          13,
+          13
+        ],
+        "family": "near-black",
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.05
+      },
+      {
+        "hex": "#4D5958",
+        "rgb": [
+          77,
+          89,
+          88
+        ],
+        "family": "neutral-gray",
+        "hue": 175,
+        "sat": 0.13,
+        "val": 0.35
+      },
+      {
+        "hex": "#748688",
+        "rgb": [
+          116,
+          134,
+          136
+        ],
+        "family": "teal/cyan",
+        "hue": 186,
+        "sat": 0.15,
+        "val": 0.53
+      },
+      {
+        "hex": "#8FA2A8",
+        "rgb": [
+          143,
+          162,
+          168
+        ],
+        "family": "teal/cyan",
+        "hue": 194,
+        "sat": 0.15,
+        "val": 0.66
+      },
+      {
+        "hex": "#A4B5BC",
+        "rgb": [
+          164,
+          181,
+          188
+        ],
+        "family": "neutral-gray",
+        "hue": 198,
+        "sat": 0.13,
+        "val": 0.74
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "低饱和/灰调",
+    "key": "#8FA2A8"
+  },
+  {
+    "no": "32",
+    "name": "32 UP THE WOLVES",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#3F6E8E",
+        "rgb": [
+          63,
+          110,
+          142
+        ],
+        "family": "blue",
+        "hue": 204,
+        "sat": 0.56,
+        "val": 0.56
+      },
+      {
+        "hex": "#293D42",
+        "rgb": [
+          41,
+          61,
+          66
+        ],
+        "family": "teal/cyan",
+        "hue": 192,
+        "sat": 0.38,
+        "val": 0.26
+      },
+      {
+        "hex": "#152518",
+        "rgb": [
+          21,
+          37,
+          24
+        ],
+        "family": "green",
+        "hue": 131,
+        "sat": 0.43,
+        "val": 0.15
+      },
+      {
+        "hex": "#0F3059",
+        "rgb": [
+          15,
+          48,
+          89
+        ],
+        "family": "blue",
+        "hue": 213,
+        "sat": 0.83,
+        "val": 0.35
+      },
+      {
+        "hex": "#59301A",
+        "rgb": [
+          89,
+          48,
+          26
+        ],
+        "family": "orange/brown",
+        "hue": 21,
+        "sat": 0.71,
+        "val": 0.35
+      }
+    ],
+    "dominant_family": "blue",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#0F3059"
+  },
+  {
+    "no": "33",
+    "name": "33 CULT",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#600030",
+        "rgb": [
+          96,
+          0,
+          48
+        ],
+        "family": "magenta/pink",
+        "hue": 330,
+        "sat": 1.0,
+        "val": 0.38
+      },
+      {
+        "hex": "#A5316E",
+        "rgb": [
+          165,
+          49,
+          110
+        ],
+        "family": "magenta/pink",
+        "hue": 328,
+        "sat": 0.7,
+        "val": 0.65
+      },
+      {
+        "hex": "#D63F8D",
+        "rgb": [
+          214,
+          63,
+          141
+        ],
+        "family": "magenta/pink",
+        "hue": 329,
+        "sat": 0.71,
+        "val": 0.84
+      },
+      {
+        "hex": "#D9438E",
+        "rgb": [
+          217,
+          67,
+          142
+        ],
+        "family": "magenta/pink",
+        "hue": 330,
+        "sat": 0.69,
+        "val": 0.85
+      },
+      {
+        "hex": "#DF86B4",
+        "rgb": [
+          223,
+          134,
+          180
+        ],
+        "family": "magenta/pink",
+        "hue": 329,
+        "sat": 0.4,
+        "val": 0.87
+      }
+    ],
+    "dominant_family": "magenta/pink",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#D63F8D"
+  },
+  {
+    "no": "34",
+    "name": "34 THE PARTING GLASS",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#439B85",
+        "rgb": [
+          67,
+          155,
+          133
+        ],
+        "family": "teal/cyan",
+        "hue": 165,
+        "sat": 0.57,
+        "val": 0.61
+      },
+      {
+        "hex": "#027991",
+        "rgb": [
+          2,
+          121,
+          145
+        ],
+        "family": "teal/cyan",
+        "hue": 190,
+        "sat": 0.99,
+        "val": 0.57
+      },
+      {
+        "hex": "#212E50",
+        "rgb": [
+          33,
+          46,
+          80
+        ],
+        "family": "blue",
+        "hue": 223,
+        "sat": 0.59,
+        "val": 0.31
+      },
+      {
+        "hex": "#BCD8C1",
+        "rgb": [
+          188,
+          216,
+          193
+        ],
+        "family": "neutral-gray",
+        "hue": 131,
+        "sat": 0.13,
+        "val": 0.85
+      },
+      {
+        "hex": "#E9D984",
+        "rgb": [
+          233,
+          217,
+          132
+        ],
+        "family": "yellow/gold",
+        "hue": 50,
+        "sat": 0.43,
+        "val": 0.91
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#027991"
+  },
+  {
+    "no": "35",
+    "name": "35 TAKE ON ME",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#A60330",
+        "rgb": [
+          166,
+          3,
+          48
+        ],
+        "family": "red",
+        "hue": 343,
+        "sat": 0.98,
+        "val": 0.65
+      },
+      {
+        "hex": "#F5014D",
+        "rgb": [
+          245,
+          1,
+          77
+        ],
+        "family": "red",
+        "hue": 341,
+        "sat": 1.0,
+        "val": 0.96
+      },
+      {
+        "hex": "#EBEAF2",
+        "rgb": [
+          235,
+          234,
+          242
+        ],
+        "family": "off-white",
+        "hue": 247,
+        "sat": 0.03,
+        "val": 0.95
+      },
+      {
+        "hex": "#F2CB04",
+        "rgb": [
+          242,
+          203,
+          4
+        ],
+        "family": "yellow/gold",
+        "hue": 50,
+        "sat": 0.98,
+        "val": 0.95
+      },
+      {
+        "hex": "#F3B707",
+        "rgb": [
+          243,
+          183,
+          7
+        ],
+        "family": "yellow/gold",
+        "hue": 45,
+        "sat": 0.97,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "red",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#F5014D"
+  },
+  {
+    "no": "36",
+    "name": "36 RUNAWAY",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#177269",
+        "rgb": [
+          23,
+          114,
+          105
+        ],
+        "family": "teal/cyan",
+        "hue": 174,
+        "sat": 0.8,
+        "val": 0.45
+      },
+      {
+        "hex": "#0E2626",
+        "rgb": [
+          14,
+          38,
+          38
+        ],
+        "family": "teal/cyan",
+        "hue": 180,
+        "sat": 0.63,
+        "val": 0.15
+      },
+      {
+        "hex": "#1F5827",
+        "rgb": [
+          31,
+          88,
+          39
+        ],
+        "family": "green",
+        "hue": 128,
+        "sat": 0.65,
+        "val": 0.35
+      },
+      {
+        "hex": "#285A27",
+        "rgb": [
+          40,
+          90,
+          39
+        ],
+        "family": "green",
+        "hue": 119,
+        "sat": 0.57,
+        "val": 0.35
+      },
+      {
+        "hex": "#6A7225",
+        "rgb": [
+          106,
+          114,
+          37
+        ],
+        "family": "yellow/gold",
+        "hue": 66,
+        "sat": 0.68,
+        "val": 0.45
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#177269"
+  },
+  {
+    "no": "37",
+    "name": "37 LA VIE EN ROSE",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#C0708D",
+        "rgb": [
+          192,
+          112,
+          141
+        ],
+        "family": "magenta/pink",
+        "hue": 338,
+        "sat": 0.42,
+        "val": 0.75
+      },
+      {
+        "hex": "#2D4D58",
+        "rgb": [
+          45,
+          77,
+          88
+        ],
+        "family": "teal/cyan",
+        "hue": 195,
+        "sat": 0.49,
+        "val": 0.35
+      },
+      {
+        "hex": "#3B6A72",
+        "rgb": [
+          59,
+          106,
+          114
+        ],
+        "family": "teal/cyan",
+        "hue": 189,
+        "sat": 0.48,
+        "val": 0.45
+      },
+      {
+        "hex": "#F2CCB7",
+        "rgb": [
+          242,
+          204,
+          183
+        ],
+        "family": "orange/brown",
+        "hue": 21,
+        "sat": 0.24,
+        "val": 0.95
+      },
+      {
+        "hex": "#D9A59A",
+        "rgb": [
+          217,
+          165,
+          154
+        ],
+        "family": "red",
+        "hue": 10,
+        "sat": 0.29,
+        "val": 0.85
+      }
+    ],
+    "dominant_family": "magenta/pink",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#C0708D"
+  },
+  {
+    "no": "38",
+    "name": "38 UP UP & AWAY",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#46D2F3",
+        "rgb": [
+          70,
+          210,
+          243
+        ],
+        "family": "teal/cyan",
+        "hue": 191,
+        "sat": 0.71,
+        "val": 0.95
+      },
+      {
+        "hex": "#55D9B4",
+        "rgb": [
+          85,
+          217,
+          180
+        ],
+        "family": "teal/cyan",
+        "hue": 163,
+        "sat": 0.61,
+        "val": 0.85
+      },
+      {
+        "hex": "#F26C6B",
+        "rgb": [
+          242,
+          108,
+          107
+        ],
+        "family": "red",
+        "hue": 0,
+        "sat": 0.56,
+        "val": 0.95
+      },
+      {
+        "hex": "#F28705",
+        "rgb": [
+          242,
+          135,
+          5
+        ],
+        "family": "orange/brown",
+        "hue": 33,
+        "sat": 0.98,
+        "val": 0.95
+      },
+      {
+        "hex": "#F3B806",
+        "rgb": [
+          243,
+          184,
+          6
+        ],
+        "family": "yellow/gold",
+        "hue": 45,
+        "sat": 0.98,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#F28705"
+  },
+  {
+    "no": "39",
+    "name": "39 GHOST TOWN",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#568C68",
+        "rgb": [
+          86,
+          140,
+          104
+        ],
+        "family": "green",
+        "hue": 140,
+        "sat": 0.39,
+        "val": 0.55
+      },
+      {
+        "hex": "#A6A6A6",
+        "rgb": [
+          166,
+          166,
+          166
+        ],
+        "family": "neutral-gray",
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.65
+      },
+      {
+        "hex": "#595959",
+        "rgb": [
+          89,
+          89,
+          89
+        ],
+        "family": "neutral-gray",
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.35
+      },
+      {
+        "hex": "#585858",
+        "rgb": [
+          88,
+          88,
+          88
+        ],
+        "family": "neutral-gray",
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.35
+      },
+      {
+        "hex": "#0D0D0D",
+        "rgb": [
+          13,
+          13,
+          13
+        ],
+        "family": "near-black",
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.05
+      }
+    ],
+    "dominant_family": "green",
+    "light": "中",
+    "tone": "低饱和/灰调",
+    "key": "#568C68"
+  },
+  {
+    "no": "40",
+    "name": "40 3005",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#1A5273",
+        "rgb": [
+          26,
+          82,
+          115
+        ],
+        "family": "blue",
+        "hue": 202,
+        "sat": 0.77,
+        "val": 0.45
+      },
+      {
+        "hex": "#3DA661",
+        "rgb": [
+          61,
+          166,
+          97
+        ],
+        "family": "green",
+        "hue": 141,
+        "sat": 0.63,
+        "val": 0.65
+      },
+      {
+        "hex": "#F48E6E",
+        "rgb": [
+          244,
+          142,
+          110
+        ],
+        "family": "red",
+        "hue": 14,
+        "sat": 0.55,
+        "val": 0.96
+      },
+      {
+        "hex": "#F28A7F",
+        "rgb": [
+          242,
+          138,
+          127
+        ],
+        "family": "red",
+        "hue": 6,
+        "sat": 0.48,
+        "val": 0.95
+      },
+      {
+        "hex": "#C03030",
+        "rgb": [
+          192,
+          48,
+          48
+        ],
+        "family": "red",
+        "hue": 0,
+        "sat": 0.75,
+        "val": 0.75
+      }
+    ],
+    "dominant_family": "red",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#C03030"
+  },
+  {
+    "no": "41",
+    "name": "41 NETFLIX TRIP",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#9D0373",
+        "rgb": [
+          157,
+          3,
+          115
+        ],
+        "family": "magenta/pink",
+        "hue": 316,
+        "sat": 0.98,
+        "val": 0.62
+      },
+      {
+        "hex": "#EBCE34",
+        "rgb": [
+          235,
+          206,
+          52
+        ],
+        "family": "yellow/gold",
+        "hue": 50,
+        "sat": 0.78,
+        "val": 0.92
+      },
+      {
+        "hex": "#EC1EB1",
+        "rgb": [
+          236,
+          30,
+          177
+        ],
+        "family": "magenta/pink",
+        "hue": 317,
+        "sat": 0.87,
+        "val": 0.93
+      },
+      {
+        "hex": "#05E9EA",
+        "rgb": [
+          5,
+          233,
+          234
+        ],
+        "family": "teal/cyan",
+        "hue": 180,
+        "sat": 0.98,
+        "val": 0.92
+      },
+      {
+        "hex": "#0C9E9E",
+        "rgb": [
+          12,
+          158,
+          158
+        ],
+        "family": "teal/cyan",
+        "hue": 180,
+        "sat": 0.92,
+        "val": 0.62
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#05E9EA"
+  },
+  {
+    "no": "42",
+    "name": "42 SKY MIGHT FALL",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#9468F5",
+        "rgb": [
+          148,
+          104,
+          245
+        ],
+        "family": "indigo/violet",
+        "hue": 259,
+        "sat": 0.58,
+        "val": 0.96
+      },
+      {
+        "hex": "#A852DB",
+        "rgb": [
+          168,
+          82,
+          219
+        ],
+        "family": "indigo/violet",
+        "hue": 278,
+        "sat": 0.63,
+        "val": 0.86
+      },
+      {
+        "hex": "#D651EB",
+        "rgb": [
+          214,
+          81,
+          235
+        ],
+        "family": "magenta/pink",
+        "hue": 292,
+        "sat": 0.66,
+        "val": 0.92
+      },
+      {
+        "hex": "#EE52F3",
+        "rgb": [
+          238,
+          82,
+          243
+        ],
+        "family": "magenta/pink",
+        "hue": 298,
+        "sat": 0.66,
+        "val": 0.95
+      },
+      {
+        "hex": "#F5B2D1",
+        "rgb": [
+          245,
+          178,
+          209
+        ],
+        "family": "magenta/pink",
+        "hue": 332,
+        "sat": 0.27,
+        "val": 0.96
+      }
+    ],
+    "dominant_family": "magenta/pink",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#EE52F3"
+  },
+  {
+    "no": "43",
+    "name": "43 LEAD ME HOME",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#012713",
+        "rgb": [
+          1,
+          39,
+          19
+        ],
+        "family": "green",
+        "hue": 148,
+        "sat": 0.97,
+        "val": 0.15
+      },
+      {
+        "hex": "#60A03F",
+        "rgb": [
+          96,
+          160,
+          63
+        ],
+        "family": "yellow-green",
+        "hue": 100,
+        "sat": 0.61,
+        "val": 0.63
+      },
+      {
+        "hex": "#658C3B",
+        "rgb": [
+          101,
+          140,
+          59
+        ],
+        "family": "yellow-green",
+        "hue": 89,
+        "sat": 0.58,
+        "val": 0.55
+      },
+      {
+        "hex": "#F2D8B7",
+        "rgb": [
+          242,
+          216,
+          183
+        ],
+        "family": "orange/brown",
+        "hue": 34,
+        "sat": 0.24,
+        "val": 0.95
+      },
+      {
+        "hex": "#C0843C",
+        "rgb": [
+          192,
+          132,
+          60
+        ],
+        "family": "orange/brown",
+        "hue": 33,
+        "sat": 0.69,
+        "val": 0.75
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#C0843C"
+  },
+  {
+    "no": "44",
+    "name": "44 R U MINE?",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#EBC783",
+        "rgb": [
+          235,
+          199,
+          131
+        ],
+        "family": "orange/brown",
+        "hue": 39,
+        "sat": 0.44,
+        "val": 0.92
+      },
+      {
+        "hex": "#E46657",
+        "rgb": [
+          228,
+          102,
+          87
+        ],
+        "family": "red",
+        "hue": 6,
+        "sat": 0.62,
+        "val": 0.89
+      },
+      {
+        "hex": "#A74862",
+        "rgb": [
+          167,
+          72,
+          98
+        ],
+        "family": "red",
+        "hue": 344,
+        "sat": 0.57,
+        "val": 0.65
+      },
+      {
+        "hex": "#722575",
+        "rgb": [
+          114,
+          37,
+          117
+        ],
+        "family": "magenta/pink",
+        "hue": 298,
+        "sat": 0.68,
+        "val": 0.46
+      },
+      {
+        "hex": "#0C0A3C",
+        "rgb": [
+          12,
+          10,
+          60
+        ],
+        "family": "blue",
+        "hue": 242,
+        "sat": 0.83,
+        "val": 0.24
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#E46657"
+  },
+  {
+    "no": "45",
+    "name": "45 NIGHTCALL",
+    "source": "ref-4.jpg",
+    "swatches": [
+      {
+        "hex": "#025951",
+        "rgb": [
+          2,
+          89,
+          81
+        ],
+        "family": "teal/cyan",
+        "hue": 174,
+        "sat": 0.98,
+        "val": 0.35
+      },
+      {
+        "hex": "#1E734C",
+        "rgb": [
+          30,
+          115,
+          76
+        ],
+        "family": "green",
+        "hue": 152,
+        "sat": 0.74,
+        "val": 0.45
+      },
+      {
+        "hex": "#178B42",
+        "rgb": [
+          23,
+          139,
+          66
+        ],
+        "family": "green",
+        "hue": 142,
+        "sat": 0.83,
+        "val": 0.55
+      },
+      {
+        "hex": "#5EC43C",
+        "rgb": [
+          94,
+          196,
+          60
+        ],
+        "family": "green",
+        "hue": 105,
+        "sat": 0.69,
+        "val": 0.77
+      },
+      {
+        "hex": "#82DB2B",
+        "rgb": [
+          130,
+          219,
+          43
+        ],
+        "family": "yellow-green",
+        "hue": 90,
+        "sat": 0.8,
+        "val": 0.86
+      }
+    ],
+    "dominant_family": "yellow-green",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#82DB2B"
+  },
+  {
+    "no": "76",
+    "name": "76 WAIT FOR IT",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#172E3E",
+        "rgb": [
+          23,
+          46,
+          62
+        ],
+        "family": "blue",
+        "hue": 205,
+        "sat": 0.63,
+        "val": 0.24
+      },
+      {
+        "hex": "#8B8C84",
+        "rgb": [
+          139,
+          140,
+          132
+        ],
+        "family": "neutral-gray",
+        "hue": 68,
+        "sat": 0.06,
+        "val": 0.55
+      },
+      {
+        "hex": "#584A19",
+        "rgb": [
+          88,
+          74,
+          25
+        ],
+        "family": "yellow/gold",
+        "hue": 47,
+        "sat": 0.72,
+        "val": 0.35
+      },
+      {
+        "hex": "#C2790E",
+        "rgb": [
+          194,
+          121,
+          14
+        ],
+        "family": "orange/brown",
+        "hue": 36,
+        "sat": 0.93,
+        "val": 0.76
+      },
+      {
+        "hex": "#FDE102",
+        "rgb": [
+          253,
+          225,
+          2
+        ],
+        "family": "yellow/gold",
+        "hue": 53,
+        "sat": 0.99,
+        "val": 0.99
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#FDE102"
+  },
+  {
+    "no": "77",
+    "name": "77 WASTELAND",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#EACCF2",
+        "rgb": [
+          234,
+          204,
+          242
+        ],
+        "family": "indigo/violet",
+        "hue": 287,
+        "sat": 0.16,
+        "val": 0.95
+      },
+      {
+        "hex": "#958ACE",
+        "rgb": [
+          149,
+          138,
+          206
+        ],
+        "family": "blue",
+        "hue": 250,
+        "sat": 0.33,
+        "val": 0.81
+      },
+      {
+        "hex": "#1A1D0C",
+        "rgb": [
+          26,
+          29,
+          12
+        ],
+        "family": "yellow-green",
+        "hue": 71,
+        "sat": 0.59,
+        "val": 0.11
+      },
+      {
+        "hex": "#4D7960",
+        "rgb": [
+          77,
+          121,
+          96
+        ],
+        "family": "green",
+        "hue": 146,
+        "sat": 0.36,
+        "val": 0.47
+      },
+      {
+        "hex": "#A56700",
+        "rgb": [
+          165,
+          103,
+          0
+        ],
+        "family": "orange/brown",
+        "hue": 37,
+        "sat": 1.0,
+        "val": 0.65
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#A56700"
+  },
+  {
+    "no": "78",
+    "name": "78 BIT BY BIT",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#E3E0D7",
+        "rgb": [
+          227,
+          224,
+          215
+        ],
+        "family": "off-white",
+        "hue": 45,
+        "sat": 0.05,
+        "val": 0.89
+      },
+      {
+        "hex": "#4D1E32",
+        "rgb": [
+          77,
+          30,
+          50
+        ],
+        "family": "magenta/pink",
+        "hue": 334,
+        "sat": 0.61,
+        "val": 0.3
+      },
+      {
+        "hex": "#AE2129",
+        "rgb": [
+          174,
+          33,
+          41
+        ],
+        "family": "red",
+        "hue": 357,
+        "sat": 0.81,
+        "val": 0.68
+      },
+      {
+        "hex": "#B7442C",
+        "rgb": [
+          183,
+          68,
+          44
+        ],
+        "family": "red",
+        "hue": 10,
+        "sat": 0.76,
+        "val": 0.72
+      },
+      {
+        "hex": "#E2B03D",
+        "rgb": [
+          226,
+          176,
+          61
+        ],
+        "family": "yellow/gold",
+        "hue": 42,
+        "sat": 0.73,
+        "val": 0.89
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#E2B03D"
+  },
+  {
+    "no": "79",
+    "name": "79 FEEL GOOD INC.",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#EA9A49",
+        "rgb": [
+          234,
+          154,
+          73
+        ],
+        "family": "orange/brown",
+        "hue": 30,
+        "sat": 0.69,
+        "val": 0.92
+      },
+      {
+        "hex": "#D4504C",
+        "rgb": [
+          212,
+          80,
+          76
+        ],
+        "family": "red",
+        "hue": 2,
+        "sat": 0.64,
+        "val": 0.83
+      },
+      {
+        "hex": "#994082",
+        "rgb": [
+          153,
+          64,
+          130
+        ],
+        "family": "magenta/pink",
+        "hue": 316,
+        "sat": 0.58,
+        "val": 0.6
+      },
+      {
+        "hex": "#342951",
+        "rgb": [
+          52,
+          41,
+          81
+        ],
+        "family": "indigo/violet",
+        "hue": 256,
+        "sat": 0.49,
+        "val": 0.32
+      },
+      {
+        "hex": "#305589",
+        "rgb": [
+          48,
+          85,
+          137
+        ],
+        "family": "blue",
+        "hue": 215,
+        "sat": 0.65,
+        "val": 0.54
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#EA9A49"
+  },
+  {
+    "no": "80",
+    "name": "80 DEREZZED",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#01877E",
+        "rgb": [
+          1,
+          135,
+          126
+        ],
+        "family": "teal/cyan",
+        "hue": 176,
+        "sat": 0.99,
+        "val": 0.53
+      },
+      {
+        "hex": "#48C6A1",
+        "rgb": [
+          72,
+          198,
+          161
+        ],
+        "family": "teal/cyan",
+        "hue": 162,
+        "sat": 0.64,
+        "val": 0.78
+      },
+      {
+        "hex": "#E7EED6",
+        "rgb": [
+          231,
+          238,
+          214
+        ],
+        "family": "off-white",
+        "hue": 78,
+        "sat": 0.1,
+        "val": 0.93
+      },
+      {
+        "hex": "#F0EED9",
+        "rgb": [
+          240,
+          238,
+          217
+        ],
+        "family": "off-white",
+        "hue": 55,
+        "sat": 0.1,
+        "val": 0.94
+      },
+      {
+        "hex": "#0A1C2A",
+        "rgb": [
+          10,
+          28,
+          42
+        ],
+        "family": "blue",
+        "hue": 206,
+        "sat": 0.76,
+        "val": 0.16
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#01877E"
+  },
+  {
+    "no": "81",
+    "name": "81 THAT'S LIFE",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#3A7A5F",
+        "rgb": [
+          58,
+          122,
+          95
+        ],
+        "family": "green",
+        "hue": 155,
+        "sat": 0.52,
+        "val": 0.48
+      },
+      {
+        "hex": "#747354",
+        "rgb": [
+          116,
+          115,
+          84
+        ],
+        "family": "yellow/gold",
+        "hue": 58,
+        "sat": 0.28,
+        "val": 0.45
+      },
+      {
+        "hex": "#C8B664",
+        "rgb": [
+          200,
+          182,
+          100
+        ],
+        "family": "yellow/gold",
+        "hue": 49,
+        "sat": 0.5,
+        "val": 0.78
+      },
+      {
+        "hex": "#C7B667",
+        "rgb": [
+          199,
+          182,
+          103
+        ],
+        "family": "yellow/gold",
+        "hue": 49,
+        "sat": 0.48,
+        "val": 0.78
+      },
+      {
+        "hex": "#F3E7AD",
+        "rgb": [
+          243,
+          231,
+          173
+        ],
+        "family": "yellow/gold",
+        "hue": 50,
+        "sat": 0.29,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#C8B664"
+  },
+  {
+    "no": "82",
+    "name": "82 ARSONIST'S LULLABY",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#1A2946",
+        "rgb": [
+          26,
+          41,
+          70
+        ],
+        "family": "blue",
+        "hue": 220,
+        "sat": 0.63,
+        "val": 0.27
+      },
+      {
+        "hex": "#2F4262",
+        "rgb": [
+          47,
+          66,
+          98
+        ],
+        "family": "blue",
+        "hue": 218,
+        "sat": 0.52,
+        "val": 0.38
+      },
+      {
+        "hex": "#7F6F72",
+        "rgb": [
+          127,
+          111,
+          114
+        ],
+        "family": "neutral-gray",
+        "hue": 349,
+        "sat": 0.13,
+        "val": 0.5
+      },
+      {
+        "hex": "#C49A8A",
+        "rgb": [
+          196,
+          154,
+          138
+        ],
+        "family": "orange/brown",
+        "hue": 17,
+        "sat": 0.3,
+        "val": 0.77
+      },
+      {
+        "hex": "#CBCAC8",
+        "rgb": [
+          203,
+          202,
+          200
+        ],
+        "family": "neutral-gray",
+        "hue": 40,
+        "sat": 0.01,
+        "val": 0.8
+      }
+    ],
+    "dominant_family": "blue",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#1A2946"
+  },
+  {
+    "no": "83",
+    "name": "83 URANIUM FEVER",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#461215",
+        "rgb": [
+          70,
+          18,
+          21
+        ],
+        "family": "red",
+        "hue": 357,
+        "sat": 0.74,
+        "val": 0.27
+      },
+      {
+        "hex": "#C03220",
+        "rgb": [
+          192,
+          50,
+          32
+        ],
+        "family": "red",
+        "hue": 7,
+        "sat": 0.83,
+        "val": 0.75
+      },
+      {
+        "hex": "#A9A60B",
+        "rgb": [
+          169,
+          166,
+          11
+        ],
+        "family": "yellow/gold",
+        "hue": 59,
+        "sat": 0.93,
+        "val": 0.66
+      },
+      {
+        "hex": "#6B4305",
+        "rgb": [
+          107,
+          67,
+          5
+        ],
+        "family": "orange/brown",
+        "hue": 36,
+        "sat": 0.95,
+        "val": 0.42
+      },
+      {
+        "hex": "#AE8028",
+        "rgb": [
+          174,
+          128,
+          40
+        ],
+        "family": "orange/brown",
+        "hue": 39,
+        "sat": 0.77,
+        "val": 0.68
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#A9A60B"
+  },
+  {
+    "no": "84",
+    "name": "84 TRINITY",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#2C6366",
+        "rgb": [
+          44,
+          99,
+          102
+        ],
+        "family": "teal/cyan",
+        "hue": 183,
+        "sat": 0.57,
+        "val": 0.4
+      },
+      {
+        "hex": "#D17218",
+        "rgb": [
+          209,
+          114,
+          24
+        ],
+        "family": "orange/brown",
+        "hue": 29,
+        "sat": 0.89,
+        "val": 0.82
+      },
+      {
+        "hex": "#789688",
+        "rgb": [
+          120,
+          150,
+          136
+        ],
+        "family": "green",
+        "hue": 152,
+        "sat": 0.2,
+        "val": 0.59
+      },
+      {
+        "hex": "#77978A",
+        "rgb": [
+          119,
+          151,
+          138
+        ],
+        "family": "green",
+        "hue": 156,
+        "sat": 0.21,
+        "val": 0.59
+      },
+      {
+        "hex": "#DCCDA2",
+        "rgb": [
+          220,
+          205,
+          162
+        ],
+        "family": "yellow/gold",
+        "hue": 44,
+        "sat": 0.26,
+        "val": 0.86
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#D17218"
+  },
+  {
+    "no": "85",
+    "name": "85 RACEDAY",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#3A2E20",
+        "rgb": [
+          58,
+          46,
+          32
+        ],
+        "family": "orange/brown",
+        "hue": 32,
+        "sat": 0.45,
+        "val": 0.23
+      },
+      {
+        "hex": "#A62B30",
+        "rgb": [
+          166,
+          43,
+          48
+        ],
+        "family": "red",
+        "hue": 358,
+        "sat": 0.74,
+        "val": 0.65
+      },
+      {
+        "hex": "#B94B3C",
+        "rgb": [
+          185,
+          75,
+          60
+        ],
+        "family": "red",
+        "hue": 7,
+        "sat": 0.68,
+        "val": 0.73
+      },
+      {
+        "hex": "#D86584",
+        "rgb": [
+          216,
+          101,
+          132
+        ],
+        "family": "red",
+        "hue": 344,
+        "sat": 0.53,
+        "val": 0.85
+      },
+      {
+        "hex": "#254A5A",
+        "rgb": [
+          37,
+          74,
+          90
+        ],
+        "family": "teal/cyan",
+        "hue": 198,
+        "sat": 0.59,
+        "val": 0.35
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#A62B30"
+  },
+  {
+    "no": "86",
+    "name": "86 PROVIDENCE",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#25515C",
+        "rgb": [
+          37,
+          81,
+          92
+        ],
+        "family": "teal/cyan",
+        "hue": 192,
+        "sat": 0.6,
+        "val": 0.36
+      },
+      {
+        "hex": "#417E38",
+        "rgb": [
+          65,
+          126,
+          56
+        ],
+        "family": "green",
+        "hue": 112,
+        "sat": 0.56,
+        "val": 0.49
+      },
+      {
+        "hex": "#79C49B",
+        "rgb": [
+          121,
+          196,
+          155
+        ],
+        "family": "green",
+        "hue": 147,
+        "sat": 0.38,
+        "val": 0.77
+      },
+      {
+        "hex": "#98401A",
+        "rgb": [
+          152,
+          64,
+          26
+        ],
+        "family": "orange/brown",
+        "hue": 18,
+        "sat": 0.83,
+        "val": 0.6
+      },
+      {
+        "hex": "#D57425",
+        "rgb": [
+          213,
+          116,
+          37
+        ],
+        "family": "orange/brown",
+        "hue": 27,
+        "sat": 0.83,
+        "val": 0.84
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#D57425"
+  },
+  {
+    "no": "87",
+    "name": "87 CARRY THAT WEIGHT",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#DEB908",
+        "rgb": [
+          222,
+          185,
+          8
+        ],
+        "family": "yellow/gold",
+        "hue": 50,
+        "sat": 0.96,
+        "val": 0.87
+      },
+      {
+        "hex": "#49250F",
+        "rgb": [
+          73,
+          37,
+          15
+        ],
+        "family": "orange/brown",
+        "hue": 23,
+        "sat": 0.79,
+        "val": 0.29
+      },
+      {
+        "hex": "#914A0B",
+        "rgb": [
+          145,
+          74,
+          11
+        ],
+        "family": "orange/brown",
+        "hue": 28,
+        "sat": 0.92,
+        "val": 0.57
+      },
+      {
+        "hex": "#915722",
+        "rgb": [
+          145,
+          87,
+          34
+        ],
+        "family": "orange/brown",
+        "hue": 29,
+        "sat": 0.77,
+        "val": 0.57
+      },
+      {
+        "hex": "#73CCBA",
+        "rgb": [
+          115,
+          204,
+          186
+        ],
+        "family": "teal/cyan",
+        "hue": 168,
+        "sat": 0.44,
+        "val": 0.8
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#DEB908"
+  },
+  {
+    "no": "88",
+    "name": "88 TWIST & SHOUT",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#040811",
+        "rgb": [
+          4,
+          8,
+          17
+        ],
+        "family": "blue",
+        "hue": 222,
+        "sat": 0.76,
+        "val": 0.07
+      },
+      {
+        "hex": "#3E224A",
+        "rgb": [
+          62,
+          34,
+          74
+        ],
+        "family": "indigo/violet",
+        "hue": 282,
+        "sat": 0.54,
+        "val": 0.29
+      },
+      {
+        "hex": "#B99D18",
+        "rgb": [
+          185,
+          157,
+          24
+        ],
+        "family": "yellow/gold",
+        "hue": 50,
+        "sat": 0.87,
+        "val": 0.73
+      },
+      {
+        "hex": "#017E61",
+        "rgb": [
+          1,
+          126,
+          97
+        ],
+        "family": "teal/cyan",
+        "hue": 166,
+        "sat": 0.99,
+        "val": 0.49
+      },
+      {
+        "hex": "#F0D095",
+        "rgb": [
+          240,
+          208,
+          149
+        ],
+        "family": "orange/brown",
+        "hue": 39,
+        "sat": 0.38,
+        "val": 0.94
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#B99D18"
+  },
+  {
+    "no": "89",
+    "name": "89 COMPASS",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#D2B17E",
+        "rgb": [
+          210,
+          177,
+          126
+        ],
+        "family": "orange/brown",
+        "hue": 36,
+        "sat": 0.4,
+        "val": 0.82
+      },
+      {
+        "hex": "#716B5B",
+        "rgb": [
+          113,
+          107,
+          91
+        ],
+        "family": "yellow/gold",
+        "hue": 44,
+        "sat": 0.19,
+        "val": 0.44
+      },
+      {
+        "hex": "#443F3B",
+        "rgb": [
+          68,
+          63,
+          59
+        ],
+        "family": "neutral-gray",
+        "hue": 27,
+        "sat": 0.13,
+        "val": 0.27
+      },
+      {
+        "hex": "#A3C2DF",
+        "rgb": [
+          163,
+          194,
+          223
+        ],
+        "family": "blue",
+        "hue": 209,
+        "sat": 0.27,
+        "val": 0.87
+      },
+      {
+        "hex": "#3F5C7E",
+        "rgb": [
+          63,
+          92,
+          126
+        ],
+        "family": "blue",
+        "hue": 212,
+        "sat": 0.5,
+        "val": 0.49
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "低饱和/灰调",
+    "key": "#D2B17E"
+  },
+  {
+    "no": "90",
+    "name": "90 ANXIETY",
+    "source": "ref-2.jpg",
+    "swatches": [
+      {
+        "hex": "#D3B401",
+        "rgb": [
+          211,
+          180,
+          1
+        ],
+        "family": "yellow/gold",
+        "hue": 51,
+        "sat": 1.0,
+        "val": 0.83
+      },
+      {
+        "hex": "#9F7D02",
+        "rgb": [
+          159,
+          125,
+          2
+        ],
+        "family": "yellow/gold",
+        "hue": 47,
+        "sat": 0.99,
+        "val": 0.62
+      },
+      {
+        "hex": "#9A7A0D",
+        "rgb": [
+          154,
+          122,
+          13
+        ],
+        "family": "yellow/gold",
+        "hue": 46,
+        "sat": 0.92,
+        "val": 0.6
+      },
+      {
+        "hex": "#352B22",
+        "rgb": [
+          53,
+          43,
+          34
+        ],
+        "family": "orange/brown",
+        "hue": 28,
+        "sat": 0.36,
+        "val": 0.21
+      },
+      {
+        "hex": "#130B08",
+        "rgb": [
+          19,
+          11,
+          8
+        ],
+        "family": "orange/brown",
+        "hue": 16,
+        "sat": 0.58,
+        "val": 0.07
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#D3B401"
+  },
+  {
+    "no": "91",
+    "name": "91 NEVER COME DOWN",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#254B73",
+        "rgb": [
+          37,
+          75,
+          115
+        ],
+        "family": "blue",
+        "hue": 211,
+        "sat": 0.68,
+        "val": 0.45
+      },
+      {
+        "hex": "#489980",
+        "rgb": [
+          72,
+          153,
+          128
+        ],
+        "family": "teal/cyan",
+        "hue": 161,
+        "sat": 0.53,
+        "val": 0.6
+      },
+      {
+        "hex": "#9FE83F",
+        "rgb": [
+          159,
+          232,
+          63
+        ],
+        "family": "yellow-green",
+        "hue": 86,
+        "sat": 0.73,
+        "val": 0.91
+      },
+      {
+        "hex": "#F0F444",
+        "rgb": [
+          240,
+          244,
+          68
+        ],
+        "family": "yellow/gold",
+        "hue": 61,
+        "sat": 0.72,
+        "val": 0.96
+      },
+      {
+        "hex": "#F7B81B",
+        "rgb": [
+          247,
+          184,
+          27
+        ],
+        "family": "yellow/gold",
+        "hue": 43,
+        "sat": 0.89,
+        "val": 0.97
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#F7B81B"
+  },
+  {
+    "no": "92",
+    "name": "92 FAR AWAY",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#B59A7D",
+        "rgb": [
+          181,
+          154,
+          125
+        ],
+        "family": "orange/brown",
+        "hue": 31,
+        "sat": 0.31,
+        "val": 0.71
+      },
+      {
+        "hex": "#7F6378",
+        "rgb": [
+          127,
+          99,
+          120
+        ],
+        "family": "magenta/pink",
+        "hue": 315,
+        "sat": 0.22,
+        "val": 0.5
+      },
+      {
+        "hex": "#544E72",
+        "rgb": [
+          84,
+          78,
+          114
+        ],
+        "family": "indigo/violet",
+        "hue": 250,
+        "sat": 0.32,
+        "val": 0.45
+      },
+      {
+        "hex": "#503768",
+        "rgb": [
+          80,
+          55,
+          104
+        ],
+        "family": "indigo/violet",
+        "hue": 271,
+        "sat": 0.47,
+        "val": 0.41
+      },
+      {
+        "hex": "#0C0C56",
+        "rgb": [
+          12,
+          12,
+          86
+        ],
+        "family": "blue",
+        "hue": 240,
+        "sat": 0.86,
+        "val": 0.34
+      }
+    ],
+    "dominant_family": "blue",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#0C0C56"
+  },
+  {
+    "no": "93",
+    "name": "93 CAROLINE",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#818C81",
+        "rgb": [
+          129,
+          140,
+          129
+        ],
+        "family": "neutral-gray",
+        "hue": 120,
+        "sat": 0.08,
+        "val": 0.55
+      },
+      {
+        "hex": "#745B85",
+        "rgb": [
+          116,
+          91,
+          133
+        ],
+        "family": "indigo/violet",
+        "hue": 276,
+        "sat": 0.32,
+        "val": 0.52
+      },
+      {
+        "hex": "#745983",
+        "rgb": [
+          116,
+          89,
+          131
+        ],
+        "family": "indigo/violet",
+        "hue": 279,
+        "sat": 0.32,
+        "val": 0.51
+      },
+      {
+        "hex": "#4E2A55",
+        "rgb": [
+          78,
+          42,
+          85
+        ],
+        "family": "magenta/pink",
+        "hue": 290,
+        "sat": 0.51,
+        "val": 0.33
+      },
+      {
+        "hex": "#63264F",
+        "rgb": [
+          99,
+          38,
+          79
+        ],
+        "family": "magenta/pink",
+        "hue": 320,
+        "sat": 0.62,
+        "val": 0.39
+      }
+    ],
+    "dominant_family": "magenta/pink",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#63264F"
+  },
+  {
+    "no": "94",
+    "name": "94 FEELS LIKE SUMMER",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#FF8A70",
+        "rgb": [
+          255,
+          138,
+          112
+        ],
+        "family": "red",
+        "hue": 11,
+        "sat": 0.56,
+        "val": 1.0
+      },
+      {
+        "hex": "#FE5C35",
+        "rgb": [
+          254,
+          92,
+          53
+        ],
+        "family": "red",
+        "hue": 12,
+        "sat": 0.79,
+        "val": 1.0
+      },
+      {
+        "hex": "#EB2D2D",
+        "rgb": [
+          235,
+          45,
+          45
+        ],
+        "family": "red",
+        "hue": 0,
+        "sat": 0.81,
+        "val": 0.92
+      },
+      {
+        "hex": "#452DB4",
+        "rgb": [
+          69,
+          45,
+          180
+        ],
+        "family": "indigo/violet",
+        "hue": 251,
+        "sat": 0.75,
+        "val": 0.71
+      },
+      {
+        "hex": "#23195E",
+        "rgb": [
+          35,
+          25,
+          94
+        ],
+        "family": "blue",
+        "hue": 249,
+        "sat": 0.73,
+        "val": 0.37
+      }
+    ],
+    "dominant_family": "red",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#FE5C35"
+  },
+  {
+    "no": "95",
+    "name": "95 BELL BOTTOMS",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#F7B387",
+        "rgb": [
+          247,
+          179,
+          135
+        ],
+        "family": "orange/brown",
+        "hue": 24,
+        "sat": 0.45,
+        "val": 0.97
+      },
+      {
+        "hex": "#840D35",
+        "rgb": [
+          132,
+          13,
+          53
+        ],
+        "family": "magenta/pink",
+        "hue": 340,
+        "sat": 0.9,
+        "val": 0.52
+      },
+      {
+        "hex": "#F01C48",
+        "rgb": [
+          240,
+          28,
+          72
+        ],
+        "family": "red",
+        "hue": 348,
+        "sat": 0.88,
+        "val": 0.94
+      },
+      {
+        "hex": "#1FD2EE",
+        "rgb": [
+          31,
+          210,
+          238
+        ],
+        "family": "teal/cyan",
+        "hue": 188,
+        "sat": 0.87,
+        "val": 0.93
+      },
+      {
+        "hex": "#257F87",
+        "rgb": [
+          37,
+          127,
+          135
+        ],
+        "family": "teal/cyan",
+        "hue": 185,
+        "sat": 0.73,
+        "val": 0.53
+      }
+    ],
+    "dominant_family": "red",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#F01C48"
+  },
+  {
+    "no": "96",
+    "name": "96 MOVING IN STEREO",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#3224FF",
+        "rgb": [
+          50,
+          36,
+          255
+        ],
+        "family": "blue",
+        "hue": 244,
+        "sat": 0.86,
+        "val": 1.0
+      },
+      {
+        "hex": "#2261E4",
+        "rgb": [
+          34,
+          97,
+          228
+        ],
+        "family": "blue",
+        "hue": 221,
+        "sat": 0.85,
+        "val": 0.89
+      },
+      {
+        "hex": "#1DBCFE",
+        "rgb": [
+          29,
+          188,
+          254
+        ],
+        "family": "teal/cyan",
+        "hue": 198,
+        "sat": 0.89,
+        "val": 1.0
+      },
+      {
+        "hex": "#25D1F2",
+        "rgb": [
+          37,
+          209,
+          242
+        ],
+        "family": "teal/cyan",
+        "hue": 190,
+        "sat": 0.85,
+        "val": 0.95
+      },
+      {
+        "hex": "#2FF5E4",
+        "rgb": [
+          47,
+          245,
+          228
+        ],
+        "family": "teal/cyan",
+        "hue": 175,
+        "sat": 0.81,
+        "val": 0.96
+      }
+    ],
+    "dominant_family": "teal/cyan",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#1DBCFE"
+  },
+  {
+    "no": "97",
+    "name": "97 ELEANOR RIGBY",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#4F87B1",
+        "rgb": [
+          79,
+          135,
+          177
+        ],
+        "family": "blue",
+        "hue": 206,
+        "sat": 0.55,
+        "val": 0.69
+      },
+      {
+        "hex": "#9BA097",
+        "rgb": [
+          155,
+          160,
+          151
+        ],
+        "family": "neutral-gray",
+        "hue": 93,
+        "sat": 0.06,
+        "val": 0.63
+      },
+      {
+        "hex": "#CB7D82",
+        "rgb": [
+          203,
+          125,
+          130
+        ],
+        "family": "red",
+        "hue": 356,
+        "sat": 0.38,
+        "val": 0.8
+      },
+      {
+        "hex": "#CF6C71",
+        "rgb": [
+          207,
+          108,
+          113
+        ],
+        "family": "red",
+        "hue": 357,
+        "sat": 0.48,
+        "val": 0.81
+      },
+      {
+        "hex": "#7B467E",
+        "rgb": [
+          123,
+          70,
+          126
+        ],
+        "family": "magenta/pink",
+        "hue": 297,
+        "sat": 0.44,
+        "val": 0.49
+      }
+    ],
+    "dominant_family": "blue",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#4F87B1"
+  },
+  {
+    "no": "98",
+    "name": "98 REVOLUTION",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#574000",
+        "rgb": [
+          87,
+          64,
+          0
+        ],
+        "family": "yellow/gold",
+        "hue": 44,
+        "sat": 1.0,
+        "val": 0.34
+      },
+      {
+        "hex": "#955B01",
+        "rgb": [
+          149,
+          91,
+          1
+        ],
+        "family": "orange/brown",
+        "hue": 36,
+        "sat": 0.99,
+        "val": 0.58
+      },
+      {
+        "hex": "#D16500",
+        "rgb": [
+          209,
+          101,
+          0
+        ],
+        "family": "orange/brown",
+        "hue": 29,
+        "sat": 1.0,
+        "val": 0.82
+      },
+      {
+        "hex": "#AB3702",
+        "rgb": [
+          171,
+          55,
+          2
+        ],
+        "family": "orange/brown",
+        "hue": 19,
+        "sat": 0.99,
+        "val": 0.67
+      },
+      {
+        "hex": "#7A0800",
+        "rgb": [
+          122,
+          8,
+          0
+        ],
+        "family": "red",
+        "hue": 4,
+        "sat": 1.0,
+        "val": 0.48
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#D16500"
+  },
+  {
+    "no": "99",
+    "name": "99 LUCKY ONES",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#EFD4A3",
+        "rgb": [
+          239,
+          212,
+          163
+        ],
+        "family": "orange/brown",
+        "hue": 39,
+        "sat": 0.32,
+        "val": 0.94
+      },
+      {
+        "hex": "#FB6DC1",
+        "rgb": [
+          251,
+          109,
+          193
+        ],
+        "family": "magenta/pink",
+        "hue": 325,
+        "sat": 0.57,
+        "val": 0.98
+      },
+      {
+        "hex": "#FE67C2",
+        "rgb": [
+          254,
+          103,
+          194
+        ],
+        "family": "magenta/pink",
+        "hue": 324,
+        "sat": 0.59,
+        "val": 1.0
+      },
+      {
+        "hex": "#CC417E",
+        "rgb": [
+          204,
+          65,
+          126
+        ],
+        "family": "magenta/pink",
+        "hue": 334,
+        "sat": 0.68,
+        "val": 0.8
+      },
+      {
+        "hex": "#861B47",
+        "rgb": [
+          134,
+          27,
+          71
+        ],
+        "family": "magenta/pink",
+        "hue": 335,
+        "sat": 0.8,
+        "val": 0.53
+      }
+    ],
+    "dominant_family": "magenta/pink",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#FE67C2"
+  },
+  {
+    "no": "100",
+    "name": "100 SAME OL'",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#3E271F",
+        "rgb": [
+          62,
+          39,
+          31
+        ],
+        "family": "orange/brown",
+        "hue": 15,
+        "sat": 0.5,
+        "val": 0.24
+      },
+      {
+        "hex": "#663123",
+        "rgb": [
+          102,
+          49,
+          35
+        ],
+        "family": "red",
+        "hue": 13,
+        "sat": 0.66,
+        "val": 0.4
+      },
+      {
+        "hex": "#956154",
+        "rgb": [
+          149,
+          97,
+          84
+        ],
+        "family": "red",
+        "hue": 12,
+        "sat": 0.44,
+        "val": 0.58
+      },
+      {
+        "hex": "#C59985",
+        "rgb": [
+          197,
+          153,
+          133
+        ],
+        "family": "orange/brown",
+        "hue": 19,
+        "sat": 0.32,
+        "val": 0.77
+      },
+      {
+        "hex": "#DECFCA",
+        "rgb": [
+          222,
+          207,
+          202
+        ],
+        "family": "off-white",
+        "hue": 15,
+        "sat": 0.09,
+        "val": 0.87
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#663123"
+  },
+  {
+    "no": "101",
+    "name": "101 FORTUNE DAYS",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#44428C",
+        "rgb": [
+          68,
+          66,
+          140
+        ],
+        "family": "blue",
+        "hue": 242,
+        "sat": 0.53,
+        "val": 0.55
+      },
+      {
+        "hex": "#3E5F8E",
+        "rgb": [
+          62,
+          95,
+          142
+        ],
+        "family": "blue",
+        "hue": 215,
+        "sat": 0.56,
+        "val": 0.56
+      },
+      {
+        "hex": "#F1D476",
+        "rgb": [
+          241,
+          212,
+          118
+        ],
+        "family": "yellow/gold",
+        "hue": 46,
+        "sat": 0.51,
+        "val": 0.95
+      },
+      {
+        "hex": "#F1B379",
+        "rgb": [
+          241,
+          179,
+          121
+        ],
+        "family": "orange/brown",
+        "hue": 29,
+        "sat": 0.5,
+        "val": 0.95
+      },
+      {
+        "hex": "#F2937F",
+        "rgb": [
+          242,
+          147,
+          127
+        ],
+        "family": "red",
+        "hue": 10,
+        "sat": 0.48,
+        "val": 0.95
+      }
+    ],
+    "dominant_family": "yellow/gold",
+    "light": "浅",
+    "tone": "中饱和",
+    "key": "#F1D476"
+  },
+  {
+    "no": "102",
+    "name": "102 DRUNKEN SAILER",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#CCB366",
+        "rgb": [
+          204,
+          179,
+          102
+        ],
+        "family": "yellow/gold",
+        "hue": 45,
+        "sat": 0.5,
+        "val": 0.8
+      },
+      {
+        "hex": "#BA8A2E",
+        "rgb": [
+          186,
+          138,
+          46
+        ],
+        "family": "orange/brown",
+        "hue": 39,
+        "sat": 0.75,
+        "val": 0.73
+      },
+      {
+        "hex": "#9D8854",
+        "rgb": [
+          157,
+          136,
+          84
+        ],
+        "family": "yellow/gold",
+        "hue": 43,
+        "sat": 0.46,
+        "val": 0.62
+      },
+      {
+        "hex": "#6D7F87",
+        "rgb": [
+          109,
+          127,
+          135
+        ],
+        "family": "teal/cyan",
+        "hue": 198,
+        "sat": 0.19,
+        "val": 0.53
+      },
+      {
+        "hex": "#364A51",
+        "rgb": [
+          54,
+          74,
+          81
+        ],
+        "family": "teal/cyan",
+        "hue": 196,
+        "sat": 0.33,
+        "val": 0.32
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "中",
+    "tone": "中饱和",
+    "key": "#BA8A2E"
+  },
+  {
+    "no": "103",
+    "name": "103 DANCE MONKEY",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#DC3433",
+        "rgb": [
+          220,
+          52,
+          51
+        ],
+        "family": "red",
+        "hue": 0,
+        "sat": 0.77,
+        "val": 0.86
+      },
+      {
+        "hex": "#E27000",
+        "rgb": [
+          226,
+          112,
+          0
+        ],
+        "family": "orange/brown",
+        "hue": 30,
+        "sat": 1.0,
+        "val": 0.89
+      },
+      {
+        "hex": "#ED928D",
+        "rgb": [
+          237,
+          146,
+          141
+        ],
+        "family": "red",
+        "hue": 3,
+        "sat": 0.41,
+        "val": 0.93
+      },
+      {
+        "hex": "#6E96BC",
+        "rgb": [
+          110,
+          150,
+          188
+        ],
+        "family": "blue",
+        "hue": 209,
+        "sat": 0.41,
+        "val": 0.74
+      },
+      {
+        "hex": "#6DC4D8",
+        "rgb": [
+          109,
+          196,
+          216
+        ],
+        "family": "teal/cyan",
+        "hue": 191,
+        "sat": 0.5,
+        "val": 0.85
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#E27000"
+  },
+  {
+    "no": "104",
+    "name": "104 START A RIOT",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#181E26",
+        "rgb": [
+          24,
+          30,
+          38
+        ],
+        "family": "blue",
+        "hue": 214,
+        "sat": 0.37,
+        "val": 0.15
+      },
+      {
+        "hex": "#373C40",
+        "rgb": [
+          55,
+          60,
+          64
+        ],
+        "family": "blue",
+        "hue": 207,
+        "sat": 0.14,
+        "val": 0.25
+      },
+      {
+        "hex": "#FF4102",
+        "rgb": [
+          255,
+          65,
+          2
+        ],
+        "family": "red",
+        "hue": 15,
+        "sat": 0.99,
+        "val": 1.0
+      },
+      {
+        "hex": "#FC8F13",
+        "rgb": [
+          252,
+          143,
+          19
+        ],
+        "family": "orange/brown",
+        "hue": 32,
+        "sat": 0.92,
+        "val": 0.99
+      },
+      {
+        "hex": "#FEE91C",
+        "rgb": [
+          254,
+          233,
+          28
+        ],
+        "family": "yellow/gold",
+        "hue": 54,
+        "sat": 0.89,
+        "val": 1.0
+      }
+    ],
+    "dominant_family": "red",
+    "light": "中",
+    "tone": "高饱和",
+    "key": "#FF4102"
+  },
+  {
+    "no": "105",
+    "name": "105 RASPUTIN",
+    "source": "ref-3.jpg",
+    "swatches": [
+      {
+        "hex": "#7A9C2A",
+        "rgb": [
+          122,
+          156,
+          42
+        ],
+        "family": "yellow-green",
+        "hue": 78,
+        "sat": 0.73,
+        "val": 0.61
+      },
+      {
+        "hex": "#D3B226",
+        "rgb": [
+          211,
+          178,
+          38
+        ],
+        "family": "yellow/gold",
+        "hue": 49,
+        "sat": 0.82,
+        "val": 0.83
+      },
+      {
+        "hex": "#DDA729",
+        "rgb": [
+          221,
+          167,
+          41
+        ],
+        "family": "yellow/gold",
+        "hue": 42,
+        "sat": 0.81,
+        "val": 0.87
+      },
+      {
+        "hex": "#F37826",
+        "rgb": [
+          243,
+          120,
+          38
+        ],
+        "family": "orange/brown",
+        "hue": 24,
+        "sat": 0.84,
+        "val": 0.95
+      },
+      {
+        "hex": "#F82E2C",
+        "rgb": [
+          248,
+          46,
+          44
+        ],
+        "family": "red",
+        "hue": 1,
+        "sat": 0.82,
+        "val": 0.97
+      }
+    ],
+    "dominant_family": "orange/brown",
+    "light": "浅",
+    "tone": "高饱和",
+    "key": "#F37826"
+  }
+]

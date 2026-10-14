@@ -9,9 +9,14 @@
        python scripts/render_html.py diagram-template.html out.png --width 1080 --height 568
 
      基调：一篇只用一个，换 body 的 class 即可整组统一。
-       <body class="tone-paper">  纸白报告（默认）——白底、墨蓝标题、品牌蓝主笔、品牌黄点缀
-       <body class="tone-ink">    墨蓝权威——深底、白字、品牌黄强调
+       <body class="tone-paper">  纸白报告（默认）——白底、深色标题、品牌蓝主笔、品牌黄点缀
+       <body class="tone-ink">    深场（墨蓝只是选项之一）——深底、白字、品牌黄强调
        <body class="tone-brand">  品牌蓝主调——品牌蓝底、白字、品牌黄强调
+       <body class="tone-card">   色卡基调（2026-10-12 新增）——改 --bg / --brand 即可换成
+                                  references/palette-library.md 里任一套色卡的底色与主色
+
+     唯一锁定的品牌常量是品牌黄 #E8D91B：任何基调下都要有它在场，且只放一处（短横／序号块／结论带）。
+     有色角色最多 3 个（1 主 + 1 次 + 品牌黄）。
 
      骨架：品牌条 → 序号方块 ＋ kicker ＋ 标题 ＋ 品牌黄短横线 → 内容区 → 页脚
      内容模块：table（多维对比）/.cols（左右对照）/.step（流程）/.rules（三栏卡片）
@@ -39,11 +44,20 @@
                     --line:rgba(255,255,255,.18);
                     --brand:#E8D91B; --gold:#E8D91B; --red:#FF2941;
                     --idx-bg:#E8D91B; --idx-fg:#0B1C36; --head-fill:rgba(255,255,255,.14); --head-fg:#E8D91B; }
+  /* 色卡基调（2026-10-12 新增）：底色基调多选之后的通用开关。
+     把 --bg / --band 改成 references/palette-library.md 里任一套色卡的最暗一格（深底）
+     或主色（主调铺满），--brand 改成同卡的主色。品牌黄固定 #E8D91B，只放一处。
+     默认值 = 卡 #20 HOMELAND 的深端锚点 + 卡 #24 WAY BEYOND 的青。 */
+  body.tone-card  { --bg:#192B36; --band:#20363F; --card:rgba(255,255,255,.08); --card2:rgba(255,255,255,.04);
+                    --title:#FFFFFF; --text:rgba(255,255,255,.88); --sub:rgba(255,255,255,.64);
+                    --line:rgba(255,255,255,.16);
+                    --brand:#00B29B; --gold:#E8D91B; --red:#FF2941;
+                    --idx-bg:#E8D91B; --idx-fg:#192B36; --head-fill:rgba(255,255,255,.10); --head-fg:#E8D91B; }
 
   body { background: var(--bg); }
   .tex { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;
          mix-blend-mode: luminosity; opacity: .16; display: none; }
-  body.tone-ink .tex, body.tone-brand .tex { display: block; }
+  body.tone-ink .tex, body.tone-brand .tex, body.tone-card .tex { display: block; }
 
   .topbar { position: absolute; left: 0; right: 0; top: 0; height: 48px; background: var(--band);
             border-bottom: 1px solid var(--line);

@@ -5,7 +5,10 @@
 <title>载恩商务 · 方图 543×544</title>
 <style>
   /* 公众号分享方图。必须单独排版并保留中文标题，不要把 2.35:1 大图裁一刀当成方图。
-     渲染命令：python scripts/render_html.py cover-1x1.html out-square.png --width 543 --height 544 */
+     渲染命令：python scripts/render_html.py cover-1x1.html out-square.png --width 543 --height 544
+     背景模式（与 cover-2x1.html 对齐）：mode-photo / mode-clean / mode-yellow /
+     mode-dark / mode-cold / mode-light / mode-card（色卡底色，改 --base 与 --ink）。
+     唯一锁定的品牌常量是品牌黄 #E8D91B：任何模式下都要有它在场（3–10%，一处）。 */
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
   body { width: 543px; height: 544px; overflow: hidden; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
@@ -37,12 +40,22 @@
   body.mode-light .bgimg { display: none; }
   body.mode-light .scrim { display: none; }
 
+  /* 色卡底色（G 家族，2026-10-12 新增）：底色基调多选之后的主力开关。
+     从 references/palette-library.md 的 60 套色卡里挑一套，把 --base 改成
+     该卡的最暗一格（深底）或主色（主调铺满），--ink 改成文字色。
+     默认值 = 卡 #20 HOMELAND 的深端锚点。品牌黄只放一处。 */
+  body.mode-card { --base: #192B36; --ink: #FFFFFF; }
+  body.mode-card .bg { position: absolute; inset: 0; background-color: var(--base); }
+  body.mode-card .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;
+                          mix-blend-mode: luminosity; opacity: .18; }
+  body.mode-card .scrim { display: none; }
+
   .logo { position: absolute; left: 6%; top: 6.5%; height: 4%; }
   .zh-title { position: absolute; left: 6%; top: 30%; width: 84%; font-size: 38px; font-weight: 800; line-height: 1.25; color: #FFFFFF; }
   .zh-sub { display: block; margin-top: 6px; font-size: 22px; font-weight: 400; }
   .en-title { position: absolute; left: 6%; top: 21%; width: 84%; font-size: 15px; line-height: 1.4; color: rgba(255,255,255,.95); }
   .foot-en { position: absolute; left: 6%; bottom: 7%; font-size: 10px; line-height: 1.5; color: rgba(255,255,255,.85); }
-  .rule { position: absolute; left: 6%; right: 6%; bottom: 4.5%; height: 2px; background: #F5D400; }
+  .rule { position: absolute; left: 6%; right: 6%; bottom: 4.5%; height: 2px; background: #E8D91B; }
 
   body.mode-yellow .zh-title, body.mode-yellow .zh-sub, body.mode-yellow .en-title, body.mode-yellow .foot-en { color: #1A1A1A; }
   body.mode-dark .zh-title, body.mode-dark .zh-sub { color: #E8D91B; }
@@ -54,6 +67,12 @@
   body.mode-light .en-title, body.mode-light .foot-en { color: rgba(11,28,54,.72); }
   body.mode-light .rule { background: #021EAA; }
   body.mode-clean .zh-title, body.mode-clean .zh-sub, body.mode-clean .en-title, body.mode-clean .foot-en { color: #0B1C36; }
+  /* G 家族（色卡底色）：文字随 --ink 走；品牌黄固定 #E8D91B，只放一处 */
+  body.mode-card .zh-title, body.mode-card .zh-sub,
+  body.mode-card .en-title { color: var(--ink); }
+  body.mode-card .foot-en { color: rgba(255,255,255,.6); }
+  body.mode-card .zh-title em { font-style: normal; color: #E8D91B; }
+  body.mode-card .rule { background: #E8D91B; }
 </style>
 </head>
 <body class="mode-photo">
