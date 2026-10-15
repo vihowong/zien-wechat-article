@@ -173,7 +173,7 @@ def main():
             print("\nno fresh images match -- expand the library first")
             return
         print("\n用法：整篇只选一组配对（取第一张的建议即可），底色 = 该配对的底色、"
-              "主色 = 该配对的主色；\n      品牌黄 #E8D91B 另外单独放一处，面积 3–10%。"
+              "主色 = 该配对的主色；\n      品牌黄 #FFD400 另外单独放一处，面积 3–10%。"
               "规则见 references/pairing-library.md。")
         if args.commit:
             if not args.issue:

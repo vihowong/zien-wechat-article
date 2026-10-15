@@ -128,7 +128,7 @@ def build():
         for x0 in ((cx + 4, cx + 4 + half - 1) if r["recommend"]["text_side"] == "left"
                    else (cx + 4 + half, cx + 4 + tw - 9)):
             dr.rectangle([x0, cy + 4, x0 + half - 1, cy + th - 4],
-                         outline=(232, 217, 27), width=2)
+                         outline=(255, 212, 0), width=2)
         dr.text((cx + 6, cy + th + 1), r["slug"][:30], fill=(240, 240, 240))
         rec = r["recommend"]
         dr.text((cx + 6, cy + th + 14),

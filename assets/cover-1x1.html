@@ -8,12 +8,12 @@
      渲染命令：python scripts/render_html.py cover-1x1.html out-square.png --width 543 --height 544
      背景模式（与 cover-2x1.html 对齐）：mode-photo / mode-clean / mode-yellow /
      mode-dark / mode-cold / mode-light / mode-card（配对底色，改 --base 与 --ink）。
-     唯一锁定的品牌常量是品牌黄 #E8D91B：任何模式下都要有它在场（3–10%，一处）。 */
+     唯一锁定的品牌常量是品牌黄 #FFD400：任何模式下都要有它在场（3–10%，一处）。 */
   * { box-sizing: border-box; }
   /* 品牌黄令牌（2026-10-14）：唯一锁定的品牌常量。
      全模板只在这里声明一次；换品牌黄只改这一个值。
      references/ 与脚本里的字面量是文档与校验白名单，另算。 */
-  :root { --yellow: #E8D91B; }
+  :root { --yellow: #FFD400; }
   html, body { margin: 0; padding: 0; }
   body { width: 543px; height: 544px; overflow: hidden; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
   .canvas { position: relative; width: 543px; height: 544px; background-color: var(--yellow); }
@@ -71,7 +71,7 @@
   body.mode-light .en-title, body.mode-light .foot-en { color: rgba(11,28,54,.72); }
   body.mode-light .rule { background: #021EAA; }
   body.mode-clean .zh-title, body.mode-clean .zh-sub, body.mode-clean .en-title, body.mode-clean .foot-en { color: #0B1C36; }
-  /* G 家族（配对底色）：文字随 --ink 走；品牌黄固定 #E8D91B，只放一处 */
+  /* G 家族（配对底色）：文字随 --ink 走；品牌黄固定 #FFD400，只放一处 */
   body.mode-card .zh-title, body.mode-card .zh-sub,
   body.mode-card .en-title { color: var(--ink); }
   body.mode-card .foot-en { color: rgba(255,255,255,.6); }

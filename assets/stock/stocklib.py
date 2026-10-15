@@ -418,7 +418,7 @@ def load_pairings():
     return out
 
 
-BRAND_YELLOW = (232, 217, 27)      # #E8D91B -- the one locked brand constant
+BRAND_YELLOW = (255, 212, 0)      # #FFD400 -- the one locked brand constant
 
 
 def is_brand_yellow_family(rgb, tol=110):

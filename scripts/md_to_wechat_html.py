@@ -22,7 +22,7 @@ from pathlib import Path
 
 # —— 锁定的基础规格（2026-09 定稿：正文 14.5px，强调色只有 #021EAA）——
 BLUE = "#021EAA"
-YELLOW = "#E8D91B"
+YELLOW = "#FFD400"
 INK = "#0B1C36"
 PAPER = "#F5F6F8"
 PAPER_SOFT = "#F7F8FA"

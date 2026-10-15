@@ -15,7 +15,7 @@
        <body class="tone-card">   配对基调（2026-10-12 新增）——改 --bg / --brand 即可换成
                                   references/pairing-library.md 里任一组配对的底色与主色
 
-     唯一锁定的品牌常量是品牌黄 #E8D91B：任何基调下都要有它在场，且只放一处（短横／序号块／结论带）。
+     唯一锁定的品牌常量是品牌黄 #FFD400：任何基调下都要有它在场，且只放一处（短横／序号块／结论带）。
      有色角色最多 3 个（1 主 + 1 次 + 品牌黄）。
 
      骨架：品牌条 → 序号方块 ＋ kicker ＋ 标题 ＋ 品牌黄短横线 → 内容区 → 页脚
@@ -32,27 +32,27 @@
 
   body.tone-paper { --bg:#FFFFFF; --band:#F8F9FB; --card:#F7F8FA; --card2:#FFFFFF;
                     --title:#0B1C36; --text:#1A1A1A; --sub:#6B7280; --line:#E5E7EB;
-                    --brand:#021EAA; --gold:#E8D91B; --red:#FF2941;
+                    --brand:#021EAA; --gold:#FFD400; --red:#FF2941;
                     --idx-bg:#021EAA; --idx-fg:#FFFFFF; --head-fill:#021EAA; --head-fg:#FFFFFF; }
   body.tone-ink   { --bg:#0B1C36; --band:#0E2240; --card:rgba(255,255,255,.07); --card2:rgba(255,255,255,.04);
                     --title:#FFFFFF; --text:rgba(255,255,255,.86); --sub:rgba(255,255,255,.62);
                     --line:rgba(255,255,255,.16);
-                    --brand:#E8D91B; --gold:#E8D91B; --red:#FF2941;
-                    --idx-bg:#E8D91B; --idx-fg:#0B1C36; --head-fill:rgba(255,255,255,.10); --head-fg:#E8D91B; }
+                    --brand:#FFD400; --gold:#FFD400; --red:#FF2941;
+                    --idx-bg:#FFD400; --idx-fg:#0B1C36; --head-fill:rgba(255,255,255,.10); --head-fg:#FFD400; }
   body.tone-brand { --bg:#021EAA; --band:#0A28B8; --card:rgba(255,255,255,.10); --card2:rgba(255,255,255,.05);
                     --title:#FFFFFF; --text:rgba(255,255,255,.90); --sub:rgba(255,255,255,.64);
                     --line:rgba(255,255,255,.18);
-                    --brand:#E8D91B; --gold:#E8D91B; --red:#FF2941;
-                    --idx-bg:#E8D91B; --idx-fg:#0B1C36; --head-fill:rgba(255,255,255,.14); --head-fg:#E8D91B; }
+                    --brand:#FFD400; --gold:#FFD400; --red:#FF2941;
+                    --idx-bg:#FFD400; --idx-fg:#0B1C36; --head-fill:rgba(255,255,255,.14); --head-fg:#FFD400; }
   /* 配对基调（2026-10-12 新增）：底色基调多选之后的通用开关。
      把 --bg / --band 改成 references/pairing-library.md 里任一组配对的最暗一格（深底）
-     或主色（主调铺满），--brand 改成同卡的主色。品牌黄固定 #E8D91B，只放一处。
+     或主色（主调铺满），--brand 改成同卡的主色。品牌黄固定 #FFD400，只放一处。
      默认值对应「深青 / 墨绿」底色族；换成任一配对时把 --bg / --brand 改成该配对的底色与主色。 */
   body.tone-card  { --bg:#192B36; --band:#20363F; --card:rgba(255,255,255,.08); --card2:rgba(255,255,255,.04);
                     --title:#FFFFFF; --text:rgba(255,255,255,.88); --sub:rgba(255,255,255,.64);
                     --line:rgba(255,255,255,.16);
-                    --brand:#00B29B; --gold:#E8D91B; --red:#FF2941;
-                    --idx-bg:#E8D91B; --idx-fg:#192B36; --head-fill:rgba(255,255,255,.10); --head-fg:#E8D91B; }
+                    --brand:#00B29B; --gold:#FFD400; --red:#FF2941;
+                    --idx-bg:#FFD400; --idx-fg:#192B36; --head-fill:rgba(255,255,255,.10); --head-fg:#FFD400; }
 
   body { background: var(--bg); }
   .tex { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;

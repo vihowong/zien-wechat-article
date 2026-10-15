@@ -12,13 +12,13 @@
        mode-cold   冷调实拍                 mode-light  浅底+深色标题
        mode-card   配对底色（2026-10-12 新增）——改 --base / --ink 即可换成
                    references/pairing-library.md 里任意一组配对的底色。
-     唯一锁定的品牌常量是品牌黄 #E8D91B：任何模式下画面里都要有它在场（3–10%，一处）。
+     唯一锁定的品牌常量是品牌黄 #FFD400：任何模式下画面里都要有它在场（3–10%，一处）。
      替换文字时保持字号与安全区：左侧文字区从 5% 起、宽度不超过 55%，上下留白各 8%。 */
   * { box-sizing: border-box; }
   /* 品牌黄令牌（2026-10-14）：唯一锁定的品牌常量。
      全模板只在这里声明一次；换品牌黄只改这一个值。
      references/ 与脚本里的字面量是文档与校验白名单，另算。 */
-  :root { --yellow: #E8D91B; }
+  :root { --yellow: #FFD400; }
   html, body { margin: 0; padding: 0; }
   body { width: 1276px; height: 544px; overflow: hidden; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
   .canvas { position: relative; width: 1276px; height: 544px; background-color: var(--yellow); }
@@ -96,7 +96,7 @@
   body.mode-light .rule { background: #021EAA; }
   body.mode-clean .zh-title, body.mode-clean .zh-sub { color: #0B1C36; }
   body.mode-clean .en-title, body.mode-clean .points { color: #0B1C36; }
-  /* G 家族（配对底色）：文字随 --ink 走，品牌黄固定 #E8D91B */
+  /* G 家族（配对底色）：文字随 --ink 走，品牌黄固定 #FFD400 */
   body.mode-card .zh-title, body.mode-card .zh-sub,
   body.mode-card .en-title, body.mode-card .points { color: var(--ink); }
   body.mode-card .foot-en { color: rgba(255,255,255,.6); }
