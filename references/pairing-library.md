@@ -135,6 +135,28 @@
 新体系更贴合 [visual-design.md](visual-design.md) 的「按角色配色法」——
 因为每组配对天生就是"底色 + 主色"两个角色。
 
+
+### 怎么把旧方案取回来
+
+旧文件已从工作区删除（保持技能干净），但**完整的文件都在 git 历史里**。
+需要对照或回退时，先找到删除它的那次提交，再从父提交取出：
+
+```bash
+# 找删除提交（会列出 retire 那一次）
+git log --oneline --diff-filter=D -- references/palette-library.md
+
+# 从删除提交的父提交里恢复单个文件（把 <sha> 换成上面查到的短号）
+git show <sha>^:references/palette-library.md > palette-library.retired.md
+git show <sha>^:assets/inspiration/palettes_cards.json > palettes_cards.retired.json
+
+# 想把整批旧资产一次性取回到一个归档目录
+git checkout <sha>^ -- references/palette-library.md references/visual-composition.md \
+                       assets/inspiration/palettes_cards.json assets/inspiration/ref-*.jpg
+```
+
+**不要把它们放回 `references/` 或 `assets/inspiration/` 的活跃路径**——那会让
+本技能同时存在两套配色依据。要留档就放到技能外的目录（例如 `F:\deepseek 测试\_archive\`）。
+
 ## 七、复核与再提取
 
 ```bash
