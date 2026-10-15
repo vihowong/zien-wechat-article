@@ -1,0 +1,2224 @@
+[
+  {
+    "file": "2026 一眼万年的经典撞色！_2_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "2",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#E71923",
+        "rgb": [
+          231,
+          25,
+          35
+        ],
+        "share": 0.502,
+        "hue": 357,
+        "sat": 0.89,
+        "val": 0.91,
+        "family": "red"
+      },
+      {
+        "hex": "#0A0A0C",
+        "rgb": [
+          10,
+          10,
+          12
+        ],
+        "share": 0.466,
+        "hue": 240,
+        "sat": 0.17,
+        "val": 0.05,
+        "family": "near-black"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 117,
+      "d_val": 0.86,
+      "d_sat": 0.72,
+      "kind": "对比色",
+      "contrast21": 9.6
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_3_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "3",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#FFF001",
+        "rgb": [
+          255,
+          240,
+          1
+        ],
+        "share": 0.468,
+        "hue": 56,
+        "sat": 1.0,
+        "val": 1.0,
+        "family": "yellow"
+      },
+      {
+        "hex": "#7B2BBE",
+        "rgb": [
+          123,
+          43,
+          190
+        ],
+        "share": 0.466,
+        "hue": 273,
+        "sat": 0.77,
+        "val": 0.75,
+        "family": "violet"
+      }
+    ],
+    "frame": "#BE8F5E",
+    "harmony": {
+      "d_hue": 143,
+      "d_val": 0.25,
+      "d_sat": 0.23,
+      "kind": "对比色",
+      "contrast21": 1.31
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_4_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "4",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#1A191E",
+        "rgb": [
+          26,
+          25,
+          30
+        ],
+        "share": 0.473,
+        "hue": 252,
+        "sat": 0.17,
+        "val": 0.12,
+        "family": "near-black"
+      },
+      {
+        "hex": "#E73A7A",
+        "rgb": [
+          231,
+          58,
+          122
+        ],
+        "share": 0.465,
+        "hue": 338,
+        "sat": 0.75,
+        "val": 0.91,
+        "family": "magenta"
+      }
+    ],
+    "frame": "#7E294B",
+    "harmony": {
+      "d_hue": 86,
+      "d_val": 0.79,
+      "d_sat": 0.58,
+      "kind": "中差色",
+      "contrast21": 5.65
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_5_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "5",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#73AE50",
+        "rgb": [
+          115,
+          174,
+          80
+        ],
+        "share": 0.473,
+        "hue": 98,
+        "sat": 0.54,
+        "val": 0.68,
+        "family": "yellow-green"
+      },
+      {
+        "hex": "#FBF1D6",
+        "rgb": [
+          251,
+          241,
+          214
+        ],
+        "share": 0.472,
+        "hue": 44,
+        "sat": 0.15,
+        "val": 0.98,
+        "family": "yellow"
+      }
+    ],
+    "frame": "#B6CF92",
+    "harmony": {
+      "d_hue": 54,
+      "d_val": 0.3,
+      "d_sat": 0.39,
+      "kind": "中差色",
+      "contrast21": 1.41
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_6_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "6",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#A656F7",
+        "rgb": [
+          166,
+          86,
+          247
+        ],
+        "share": 0.476,
+        "hue": 270,
+        "sat": 0.65,
+        "val": 0.97,
+        "family": "violet"
+      },
+      {
+        "hex": "#0B0C10",
+        "rgb": [
+          11,
+          12,
+          16
+        ],
+        "share": 0.473,
+        "hue": 228,
+        "sat": 0.31,
+        "val": 0.06,
+        "family": "near-black"
+      }
+    ],
+    "frame": "#593185",
+    "harmony": {
+      "d_hue": 42,
+      "d_val": 0.91,
+      "d_sat": 0.34,
+      "kind": "邻近色",
+      "contrast21": 9.27
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_7_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "7",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#A0E6DC",
+        "rgb": [
+          160,
+          230,
+          220
+        ],
+        "share": 0.472,
+        "hue": 171,
+        "sat": 0.3,
+        "val": 0.9,
+        "family": "teal"
+      },
+      {
+        "hex": "#FE6D2A",
+        "rgb": [
+          254,
+          109,
+          42
+        ],
+        "share": 0.465,
+        "hue": 19,
+        "sat": 0.83,
+        "val": 1.0,
+        "family": "orange"
+      }
+    ],
+    "frame": "#CEAA84",
+    "harmony": {
+      "d_hue": 152,
+      "d_val": 0.1,
+      "d_sat": 0.53,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.11
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_8_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "8",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#F0DDDF",
+        "rgb": [
+          240,
+          221,
+          223
+        ],
+        "share": 0.475,
+        "hue": 354,
+        "sat": 0.08,
+        "val": 0.94,
+        "family": "off-white"
+      },
+      {
+        "hex": "#E82D48",
+        "rgb": [
+          232,
+          45,
+          72
+        ],
+        "share": 0.472,
+        "hue": 351,
+        "sat": 0.81,
+        "val": 0.91,
+        "family": "red"
+      }
+    ],
+    "frame": "#EB8392",
+    "harmony": {
+      "d_hue": 3,
+      "d_val": 0.03,
+      "d_sat": 0.73,
+      "kind": "近似色（低对比）",
+      "contrast21": 1.03
+    }
+  },
+  {
+    "file": "2026 一眼万年的经典撞色！_9_See 柚设计_来自小红书网页版.jpg",
+    "series": "2026 一眼万年的经典撞色！",
+    "slide": "9",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#FEDA02",
+        "rgb": [
+          254,
+          218,
+          2
+        ],
+        "share": 0.476,
+        "hue": 51,
+        "sat": 0.99,
+        "val": 1.0,
+        "family": "yellow"
+      },
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "share": 0.468,
+        "hue": 0,
+        "sat": 0,
+        "val": 0.0,
+        "family": "near-black"
+      }
+    ],
+    "frame": "#816F01",
+    "harmony": {
+      "d_hue": 51,
+      "d_val": 1.0,
+      "d_sat": 0.99,
+      "kind": "中差色",
+      "contrast21": 21.0
+    }
+  },
+  {
+    "file": "一学就会的高级配色 _ 世界公认高级感配色_1_不二创艺_来自小红书网页版.jpg",
+    "series": "一学就会的高级配色 ",
+    "slide": " 世界公认高级感配色",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#FF8A00",
+        "rgb": [
+          255,
+          138,
+          0
+        ],
+        "share": 0.319,
+        "hue": 32,
+        "sat": 1.0,
+        "val": 1.0,
+        "family": "orange"
+      },
+      {
+        "hex": "#5D3717",
+        "rgb": [
+          93,
+          55,
+          23
+        ],
+        "share": 0.161,
+        "hue": 27,
+        "sat": 0.75,
+        "val": 0.36,
+        "family": "orange"
+      },
+      {
+        "hex": "#F8D49F",
+        "rgb": [
+          248,
+          212,
+          159
+        ],
+        "share": 0.141,
+        "hue": 36,
+        "sat": 0.36,
+        "val": 0.97,
+        "family": "orange"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 5,
+      "d_val": 0.64,
+      "d_sat": 0.25,
+      "kind": "同类色（靠明度/饱和度拉开）",
+      "contrast21": 2.56
+    }
+  },
+  {
+    "file": "一学就会的高级配色 _ 世界公认高级感配色_2_不二创艺_来自小红书网页版.jpg",
+    "series": "一学就会的高级配色 ",
+    "slide": " 世界公认高级感配色",
+    "n_colors": 4,
+    "colors": [
+      {
+        "hex": "#0175CC",
+        "rgb": [
+          1,
+          117,
+          204
+        ],
+        "share": 0.286,
+        "hue": 206,
+        "sat": 1.0,
+        "val": 0.8,
+        "family": "blue"
+      },
+      {
+        "hex": "#FCF5E2",
+        "rgb": [
+          252,
+          245,
+          226
+        ],
+        "share": 0.144,
+        "hue": 44,
+        "sat": 0.1,
+        "val": 0.99,
+        "family": "off-white"
+      },
+      {
+        "hex": "#B78D77",
+        "rgb": [
+          183,
+          141,
+          119
+        ],
+        "share": 0.143,
+        "hue": 21,
+        "sat": 0.35,
+        "val": 0.72,
+        "family": "orange"
+      },
+      {
+        "hex": "#082C4D",
+        "rgb": [
+          8,
+          44,
+          77
+        ],
+        "share": 0.046,
+        "hue": 209,
+        "sat": 0.9,
+        "val": 0.3,
+        "family": "blue"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 162,
+      "d_val": 0.19,
+      "d_sat": 0.9,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.22
+    }
+  },
+  {
+    "file": "一学就会的高级配色 _ 世界公认高级感配色_3_不二创艺_来自小红书网页版.jpg",
+    "series": "一学就会的高级配色 ",
+    "slide": " 世界公认高级感配色",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#5357A1",
+        "rgb": [
+          83,
+          87,
+          161
+        ],
+        "share": 0.324,
+        "hue": 237,
+        "sat": 0.48,
+        "val": 0.63,
+        "family": "blue"
+      },
+      {
+        "hex": "#FEFFEF",
+        "rgb": [
+          254,
+          255,
+          239
+        ],
+        "share": 0.146,
+        "hue": 64,
+        "sat": 0.06,
+        "val": 1.0,
+        "family": "off-white"
+      },
+      {
+        "hex": "#F8D72B",
+        "rgb": [
+          248,
+          215,
+          43
+        ],
+        "share": 0.137,
+        "hue": 50,
+        "sat": 0.83,
+        "val": 0.97,
+        "family": "yellow"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 173,
+      "d_val": 0.37,
+      "d_sat": 0.42,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.54
+    }
+  },
+  {
+    "file": "一学就会的高级配色 _ 世界公认高级感配色_4_不二创艺_来自小红书网页版.jpg",
+    "series": "一学就会的高级配色 ",
+    "slide": " 世界公认高级感配色",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#0B7E9D",
+        "rgb": [
+          11,
+          126,
+          157
+        ],
+        "share": 0.321,
+        "hue": 193,
+        "sat": 0.93,
+        "val": 0.62,
+        "family": "teal"
+      },
+      {
+        "hex": "#D7B9A1",
+        "rgb": [
+          215,
+          185,
+          161
+        ],
+        "share": 0.148,
+        "hue": 27,
+        "sat": 0.25,
+        "val": 0.84,
+        "family": "orange"
+      },
+      {
+        "hex": "#F9F6E5",
+        "rgb": [
+          249,
+          246,
+          229
+        ],
+        "share": 0.135,
+        "hue": 51,
+        "sat": 0.08,
+        "val": 0.98,
+        "family": "off-white"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 166,
+      "d_val": 0.22,
+      "d_sat": 0.68,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.33
+    }
+  },
+  {
+    "file": "一学就会的高级配色 _ 世界公认高级感配色_5_不二创艺_来自小红书网页版.jpg",
+    "series": "一学就会的高级配色 ",
+    "slide": " 世界公认高级感配色",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#1F4433",
+        "rgb": [
+          31,
+          68,
+          51
+        ],
+        "share": 0.324,
+        "hue": 152,
+        "sat": 0.54,
+        "val": 0.27,
+        "family": "green"
+      },
+      {
+        "hex": "#FFFBEF",
+        "rgb": [
+          255,
+          251,
+          239
+        ],
+        "share": 0.144,
+        "hue": 45,
+        "sat": 0.06,
+        "val": 1.0,
+        "family": "off-white"
+      },
+      {
+        "hex": "#FE8B30",
+        "rgb": [
+          254,
+          139,
+          48
+        ],
+        "share": 0.141,
+        "hue": 27,
+        "sat": 0.81,
+        "val": 1.0,
+        "family": "orange"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 107,
+      "d_val": 0.73,
+      "d_sat": 0.48,
+      "kind": "对比色",
+      "contrast21": 3.28
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_2_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "2",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#F89FBB",
+        "rgb": [
+          248,
+          159,
+          187
+        ],
+        "share": 0.518,
+        "hue": 341,
+        "sat": 0.36,
+        "val": 0.97,
+        "family": "red"
+      },
+      {
+        "hex": "#182979",
+        "rgb": [
+          24,
+          41,
+          121
+        ],
+        "share": 0.388,
+        "hue": 229,
+        "sat": 0.8,
+        "val": 0.47,
+        "family": "blue"
+      },
+      {
+        "hex": "#152674",
+        "rgb": [
+          21,
+          38,
+          116
+        ],
+        "share": 0.073,
+        "hue": 229,
+        "sat": 0.82,
+        "val": 0.45,
+        "family": "blue"
+      }
+    ],
+    "frame": "#89629B",
+    "harmony": {
+      "d_hue": 112,
+      "d_val": 0.5,
+      "d_sat": 0.44,
+      "kind": "对比色",
+      "contrast21": 1.96
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_3_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "3",
+    "n_colors": 5,
+    "colors": [
+      {
+        "hex": "#FECF45",
+        "rgb": [
+          254,
+          207,
+          69
+        ],
+        "share": 0.37,
+        "hue": 45,
+        "sat": 0.73,
+        "val": 1.0,
+        "family": "yellow"
+      },
+      {
+        "hex": "#017486",
+        "rgb": [
+          1,
+          116,
+          134
+        ],
+        "share": 0.251,
+        "hue": 188,
+        "sat": 0.99,
+        "val": 0.53,
+        "family": "teal"
+      },
+      {
+        "hex": "#017084",
+        "rgb": [
+          1,
+          112,
+          132
+        ],
+        "share": 0.155,
+        "hue": 189,
+        "sat": 0.99,
+        "val": 0.52,
+        "family": "teal"
+      },
+      {
+        "hex": "#018D9C",
+        "rgb": [
+          1,
+          141,
+          156
+        ],
+        "share": 0.123,
+        "hue": 186,
+        "sat": 0.99,
+        "val": 0.61,
+        "family": "teal"
+      },
+      {
+        "hex": "#015267",
+        "rgb": [
+          1,
+          82,
+          103
+        ],
+        "share": 0.085,
+        "hue": 192,
+        "sat": 0.99,
+        "val": 0.4,
+        "family": "teal"
+      }
+    ],
+    "frame": "#3F8C7B",
+    "harmony": {
+      "d_hue": 143,
+      "d_val": 0.47,
+      "d_sat": 0.26,
+      "kind": "对比色",
+      "contrast21": 1.81
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_4_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "4",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#F77953",
+        "rgb": [
+          247,
+          121,
+          83
+        ],
+        "share": 0.522,
+        "hue": 14,
+        "sat": 0.66,
+        "val": 0.97,
+        "family": "red"
+      },
+      {
+        "hex": "#233F64",
+        "rgb": [
+          35,
+          63,
+          100
+        ],
+        "share": 0.457,
+        "hue": 214,
+        "sat": 0.65,
+        "val": 0.39,
+        "family": "blue"
+      }
+    ],
+    "frame": "#8C5C5B",
+    "harmony": {
+      "d_hue": 160,
+      "d_val": 0.58,
+      "d_sat": 0.01,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 2.32
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_5_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "5",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#F2A5D1",
+        "rgb": [
+          242,
+          165,
+          209
+        ],
+        "share": 0.515,
+        "hue": 326,
+        "sat": 0.32,
+        "val": 0.95,
+        "family": "magenta"
+      },
+      {
+        "hex": "#4C6C5D",
+        "rgb": [
+          76,
+          108,
+          93
+        ],
+        "share": 0.485,
+        "hue": 152,
+        "sat": 0.3,
+        "val": 0.42,
+        "family": "green"
+      }
+    ],
+    "frame": "#9E8896",
+    "harmony": {
+      "d_hue": 174,
+      "d_val": 0.53,
+      "d_sat": 0.02,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 2.13
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_6_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "6",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#60E1CB",
+        "rgb": [
+          96,
+          225,
+          203
+        ],
+        "share": 0.512,
+        "hue": 170,
+        "sat": 0.57,
+        "val": 0.88,
+        "family": "teal"
+      },
+      {
+        "hex": "#60327D",
+        "rgb": [
+          96,
+          50,
+          125
+        ],
+        "share": 0.465,
+        "hue": 277,
+        "sat": 0.6,
+        "val": 0.49,
+        "family": "violet"
+      }
+    ],
+    "frame": "#5F89A3",
+    "harmony": {
+      "d_hue": 107,
+      "d_val": 0.39,
+      "d_sat": 0.03,
+      "kind": "对比色",
+      "contrast21": 1.72
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_7_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "7",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#F9D19E",
+        "rgb": [
+          249,
+          209,
+          158
+        ],
+        "share": 0.518,
+        "hue": 34,
+        "sat": 0.37,
+        "val": 0.98,
+        "family": "orange"
+      },
+      {
+        "hex": "#2553CB",
+        "rgb": [
+          37,
+          83,
+          203
+        ],
+        "share": 0.413,
+        "hue": 223,
+        "sat": 0.82,
+        "val": 0.8,
+        "family": "blue"
+      },
+      {
+        "hex": "#1A44B4",
+        "rgb": [
+          26,
+          68,
+          180
+        ],
+        "share": 0.052,
+        "hue": 224,
+        "sat": 0.86,
+        "val": 0.71,
+        "family": "blue"
+      }
+    ],
+    "frame": "#8F92B6",
+    "harmony": {
+      "d_hue": 171,
+      "d_val": 0.18,
+      "d_sat": 0.45,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.21
+    }
+  },
+  {
+    "file": "吸睛配色，不等于大喊大叫_8_像素与玫瑰_来自小红书网页版.jpg",
+    "series": "吸睛配色，不等于大喊大叫",
+    "slide": "8",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#EC5D6F",
+        "rgb": [
+          236,
+          93,
+          111
+        ],
+        "share": 0.499,
+        "hue": 352,
+        "sat": 0.61,
+        "val": 0.93,
+        "family": "red"
+      },
+      {
+        "hex": "#6DB1B4",
+        "rgb": [
+          109,
+          177,
+          180
+        ],
+        "share": 0.453,
+        "hue": 183,
+        "sat": 0.39,
+        "val": 0.71,
+        "family": "teal"
+      }
+    ],
+    "frame": "#AD8793",
+    "harmony": {
+      "d_hue": 169,
+      "d_val": 0.22,
+      "d_sat": 0.22,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.29
+    }
+  },
+  {
+    "file": "色彩审美提升｜绝美高级感配色_1_不二创艺_来自小红书网页版.jpg",
+    "series": "色彩审美提升｜绝美高级感配色",
+    "slide": "1",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#0A3289",
+        "rgb": [
+          10,
+          50,
+          137
+        ],
+        "share": 0.303,
+        "hue": 221,
+        "sat": 0.93,
+        "val": 0.54,
+        "family": "blue"
+      },
+      {
+        "hex": "#C0A125",
+        "rgb": [
+          192,
+          161,
+          37
+        ],
+        "share": 0.148,
+        "hue": 48,
+        "sat": 0.81,
+        "val": 0.75,
+        "family": "yellow"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 173,
+      "d_val": 0.21,
+      "d_sat": 0.12,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.36
+    }
+  },
+  {
+    "file": "色彩审美提升｜绝美高级感配色_2_不二创艺_来自小红书网页版.jpg",
+    "series": "色彩审美提升｜绝美高级感配色",
+    "slide": "2",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#15F5B9",
+        "rgb": [
+          21,
+          245,
+          185
+        ],
+        "share": 0.307,
+        "hue": 164,
+        "sat": 0.91,
+        "val": 0.96,
+        "family": "green"
+      },
+      {
+        "hex": "#1A1A1A",
+        "rgb": [
+          26,
+          26,
+          26
+        ],
+        "share": 0.169,
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.1,
+        "family": "near-black"
+      },
+      {
+        "hex": "#F2F9F2",
+        "rgb": [
+          242,
+          249,
+          242
+        ],
+        "share": 0.138,
+        "hue": 120,
+        "sat": 0.03,
+        "val": 0.98,
+        "family": "off-white"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 164,
+      "d_val": 0.86,
+      "d_sat": 0.91,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 6.73
+    }
+  },
+  {
+    "file": "色彩审美提升｜绝美高级感配色_3_不二创艺_来自小红书网页版.jpg",
+    "series": "色彩审美提升｜绝美高级感配色",
+    "slide": "3",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#FF7701",
+        "rgb": [
+          255,
+          119,
+          1
+        ],
+        "share": 0.309,
+        "hue": 28,
+        "sat": 1.0,
+        "val": 1.0,
+        "family": "orange"
+      },
+      {
+        "hex": "#302523",
+        "rgb": [
+          48,
+          37,
+          35
+        ],
+        "share": 0.163,
+        "hue": 9,
+        "sat": 0.27,
+        "val": 0.19,
+        "family": "red"
+      },
+      {
+        "hex": "#FBDEB9",
+        "rgb": [
+          251,
+          222,
+          185
+        ],
+        "share": 0.139,
+        "hue": 34,
+        "sat": 0.26,
+        "val": 0.98,
+        "family": "orange"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 19,
+      "d_val": 0.81,
+      "d_sat": 0.73,
+      "kind": "同类色（靠明度/饱和度拉开）",
+      "contrast21": 4.38
+    }
+  },
+  {
+    "file": "色彩审美提升｜绝美高级感配色_4_不二创艺_来自小红书网页版.jpg",
+    "series": "色彩审美提升｜绝美高级感配色",
+    "slide": "4",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#70F2FF",
+        "rgb": [
+          112,
+          242,
+          255
+        ],
+        "share": 0.324,
+        "hue": 185,
+        "sat": 0.56,
+        "val": 1.0,
+        "family": "teal"
+      },
+      {
+        "hex": "#3D6D70",
+        "rgb": [
+          61,
+          109,
+          112
+        ],
+        "share": 0.171,
+        "hue": 184,
+        "sat": 0.46,
+        "val": 0.44,
+        "family": "teal"
+      },
+      {
+        "hex": "#151723",
+        "rgb": [
+          21,
+          23,
+          35
+        ],
+        "share": 0.163,
+        "hue": 231,
+        "sat": 0.4,
+        "val": 0.14,
+        "family": "near-black"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 1,
+      "d_val": 0.56,
+      "d_sat": 0.1,
+      "kind": "同类色（靠明度/饱和度拉开）",
+      "contrast21": 2.14
+    }
+  },
+  {
+    "file": "色彩审美提升｜绝美高级感配色_5_不二创艺_来自小红书网页版.jpg",
+    "series": "色彩审美提升｜绝美高级感配色",
+    "slide": "5",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#F30C02",
+        "rgb": [
+          243,
+          12,
+          2
+        ],
+        "share": 0.305,
+        "hue": 2,
+        "sat": 0.99,
+        "val": 0.95,
+        "family": "red"
+      },
+      {
+        "hex": "#FCF5E2",
+        "rgb": [
+          252,
+          245,
+          226
+        ],
+        "share": 0.149,
+        "hue": 44,
+        "sat": 0.1,
+        "val": 0.99,
+        "family": "off-white"
+      },
+      {
+        "hex": "#11325B",
+        "rgb": [
+          17,
+          50,
+          91
+        ],
+        "share": 0.147,
+        "hue": 213,
+        "sat": 0.81,
+        "val": 0.36,
+        "family": "blue"
+      }
+    ],
+    "frame": "#070304",
+    "harmony": {
+      "d_hue": 42,
+      "d_val": 0.04,
+      "d_sat": 0.89,
+      "kind": "邻近色",
+      "contrast21": 1.04
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_10_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "10",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#F2E6D8",
+        "rgb": [
+          242,
+          230,
+          216
+        ],
+        "share": 0.254,
+        "hue": 32,
+        "sat": 0.11,
+        "val": 0.95,
+        "family": "off-white"
+      },
+      {
+        "hex": "#29334F",
+        "rgb": [
+          41,
+          51,
+          79
+        ],
+        "share": 0.145,
+        "hue": 224,
+        "sat": 0.48,
+        "val": 0.31,
+        "family": "blue"
+      },
+      {
+        "hex": "#AA2D3B",
+        "rgb": [
+          170,
+          45,
+          59
+        ],
+        "share": 0.134,
+        "hue": 353,
+        "sat": 0.74,
+        "val": 0.67,
+        "family": "red"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 168,
+      "d_val": 0.64,
+      "d_sat": 0.37,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 2.78
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_2_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "2",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#EEDAB5",
+        "rgb": [
+          238,
+          218,
+          181
+        ],
+        "share": 0.276,
+        "hue": 39,
+        "sat": 0.24,
+        "val": 0.93,
+        "family": "orange"
+      },
+      {
+        "hex": "#F7C12D",
+        "rgb": [
+          247,
+          193,
+          45
+        ],
+        "share": 0.132,
+        "hue": 44,
+        "sat": 0.82,
+        "val": 0.97,
+        "family": "yellow"
+      },
+      {
+        "hex": "#B22A2A",
+        "rgb": [
+          178,
+          42,
+          42
+        ],
+        "share": 0.123,
+        "hue": 0,
+        "sat": 0.76,
+        "val": 0.7,
+        "family": "red"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 5,
+      "d_val": 0.04,
+      "d_sat": 0.58,
+      "kind": "近似色（低对比）",
+      "contrast21": 1.04
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_3_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "3",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#F0EADA",
+        "rgb": [
+          240,
+          234,
+          218
+        ],
+        "share": 0.261,
+        "hue": 44,
+        "sat": 0.09,
+        "val": 0.94,
+        "family": "off-white"
+      },
+      {
+        "hex": "#117B0D",
+        "rgb": [
+          17,
+          123,
+          13
+        ],
+        "share": 0.138,
+        "hue": 118,
+        "sat": 0.89,
+        "val": 0.48,
+        "family": "green"
+      },
+      {
+        "hex": "#FAC75E",
+        "rgb": [
+          250,
+          199,
+          94
+        ],
+        "share": 0.109,
+        "hue": 40,
+        "sat": 0.62,
+        "val": 0.98,
+        "family": "orange"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 74,
+      "d_val": 0.46,
+      "d_sat": 0.8,
+      "kind": "中差色",
+      "contrast21": 1.87
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_4_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "4",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#FEFDF8",
+        "rgb": [
+          254,
+          253,
+          248
+        ],
+        "share": 0.243,
+        "hue": 50,
+        "sat": 0.02,
+        "val": 1.0,
+        "family": "off-white"
+      },
+      {
+        "hex": "#5C614D",
+        "rgb": [
+          92,
+          97,
+          77
+        ],
+        "share": 0.135,
+        "hue": 75,
+        "sat": 0.21,
+        "val": 0.38,
+        "family": "yellow-green"
+      },
+      {
+        "hex": "#A8703F",
+        "rgb": [
+          168,
+          112,
+          63
+        ],
+        "share": 0.132,
+        "hue": 28,
+        "sat": 0.62,
+        "val": 0.66,
+        "family": "orange"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 25,
+      "d_val": 0.62,
+      "d_sat": 0.19,
+      "kind": "邻近色",
+      "contrast21": 2.44
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_6_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "6",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#1387C0",
+        "rgb": [
+          19,
+          135,
+          192
+        ],
+        "share": 0.257,
+        "hue": 200,
+        "sat": 0.9,
+        "val": 0.75,
+        "family": "teal"
+      },
+      {
+        "hex": "#FCEED3",
+        "rgb": [
+          252,
+          238,
+          211
+        ],
+        "share": 0.152,
+        "hue": 40,
+        "sat": 0.16,
+        "val": 0.99,
+        "family": "orange"
+      },
+      {
+        "hex": "#B45228",
+        "rgb": [
+          180,
+          82,
+          40
+        ],
+        "share": 0.114,
+        "hue": 18,
+        "sat": 0.78,
+        "val": 0.71,
+        "family": "orange"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 160,
+      "d_val": 0.24,
+      "d_sat": 0.74,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.3
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_7_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "7",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#063C86",
+        "rgb": [
+          6,
+          60,
+          134
+        ],
+        "share": 0.25,
+        "hue": 215,
+        "sat": 0.96,
+        "val": 0.53,
+        "family": "blue"
+      },
+      {
+        "hex": "#F7C3D9",
+        "rgb": [
+          247,
+          195,
+          217
+        ],
+        "share": 0.161,
+        "hue": 335,
+        "sat": 0.21,
+        "val": 0.97,
+        "family": "magenta"
+      },
+      {
+        "hex": "#BA5597",
+        "rgb": [
+          186,
+          85,
+          151
+        ],
+        "share": 0.138,
+        "hue": 321,
+        "sat": 0.54,
+        "val": 0.73,
+        "family": "magenta"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 120,
+      "d_val": 0.44,
+      "d_sat": 0.75,
+      "kind": "对比色",
+      "contrast21": 1.76
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_8_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "8",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#7653B1",
+        "rgb": [
+          118,
+          83,
+          177
+        ],
+        "share": 0.256,
+        "hue": 262,
+        "sat": 0.53,
+        "val": 0.69,
+        "family": "violet"
+      },
+      {
+        "hex": "#DEDEDE",
+        "rgb": [
+          222,
+          222,
+          222
+        ],
+        "share": 0.142,
+        "hue": 0,
+        "sat": 0.0,
+        "val": 0.87,
+        "family": "off-white"
+      },
+      {
+        "hex": "#FFC207",
+        "rgb": [
+          255,
+          194,
+          7
+        ],
+        "share": 0.135,
+        "hue": 45,
+        "sat": 0.97,
+        "val": 1.0,
+        "family": "yellow"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 98,
+      "d_val": 0.18,
+      "d_sat": 0.53,
+      "kind": "中差色",
+      "contrast21": 1.24
+    }
+  },
+  {
+    "file": "配色分享丨9组品牌设计配色_9_徐挺好（土布版）_来自小红书网页版.jpg",
+    "series": "配色分享丨9组品牌设计配色",
+    "slide": "9",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#A2FEEF",
+        "rgb": [
+          162,
+          254,
+          239
+        ],
+        "share": 0.252,
+        "hue": 170,
+        "sat": 0.36,
+        "val": 1.0,
+        "family": "teal"
+      },
+      {
+        "hex": "#28314E",
+        "rgb": [
+          40,
+          49,
+          78
+        ],
+        "share": 0.15,
+        "hue": 226,
+        "sat": 0.49,
+        "val": 0.31,
+        "family": "blue"
+      },
+      {
+        "hex": "#658AE3",
+        "rgb": [
+          101,
+          138,
+          227
+        ],
+        "share": 0.147,
+        "hue": 222,
+        "sat": 0.56,
+        "val": 0.89,
+        "family": "blue"
+      }
+    ],
+    "frame": "#000000",
+    "harmony": {
+      "d_hue": 56,
+      "d_val": 0.69,
+      "d_sat": 0.13,
+      "kind": "中差色",
+      "contrast21": 2.92
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_10_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "10",
+    "n_colors": 4,
+    "colors": [
+      {
+        "hex": "#FF7701",
+        "rgb": [
+          255,
+          119,
+          1
+        ],
+        "share": 0.446,
+        "hue": 28,
+        "sat": 1.0,
+        "val": 1.0,
+        "family": "orange"
+      },
+      {
+        "hex": "#020031",
+        "rgb": [
+          2,
+          0,
+          49
+        ],
+        "share": 0.421,
+        "hue": 242,
+        "sat": 1.0,
+        "val": 0.19,
+        "family": "blue"
+      },
+      {
+        "hex": "#0E0A2F",
+        "rgb": [
+          14,
+          10,
+          47
+        ],
+        "share": 0.072,
+        "hue": 246,
+        "sat": 0.79,
+        "val": 0.18,
+        "family": "blue"
+      },
+      {
+        "hex": "#E36401",
+        "rgb": [
+          227,
+          100,
+          1
+        ],
+        "share": 0.061,
+        "hue": 26,
+        "sat": 1.0,
+        "val": 0.89,
+        "family": "orange"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 146,
+      "d_val": 0.81,
+      "d_sat": 0.0,
+      "kind": "对比色",
+      "contrast21": 4.38
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_11_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "11",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#A78FA5",
+        "rgb": [
+          167,
+          143,
+          165
+        ],
+        "share": 0.491,
+        "hue": 305,
+        "sat": 0.14,
+        "val": 0.65,
+        "family": "magenta"
+      },
+      {
+        "hex": "#F3EFEC",
+        "rgb": [
+          243,
+          239,
+          236
+        ],
+        "share": 0.449,
+        "hue": 26,
+        "sat": 0.03,
+        "val": 0.95,
+        "family": "off-white"
+      },
+      {
+        "hex": "#D7CAD1",
+        "rgb": [
+          215,
+          202,
+          209
+        ],
+        "share": 0.059,
+        "hue": 328,
+        "sat": 0.06,
+        "val": 0.84,
+        "family": "off-white"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 81,
+      "d_val": 0.3,
+      "d_sat": 0.11,
+      "kind": "中差色",
+      "contrast21": 1.43
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_2_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "2",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#0130A6",
+        "rgb": [
+          1,
+          48,
+          166
+        ],
+        "share": 0.491,
+        "hue": 223,
+        "sat": 0.99,
+        "val": 0.65,
+        "family": "blue"
+      },
+      {
+        "hex": "#9AE6C8",
+        "rgb": [
+          154,
+          230,
+          200
+        ],
+        "share": 0.452,
+        "hue": 156,
+        "sat": 0.33,
+        "val": 0.9,
+        "family": "green"
+      },
+      {
+        "hex": "#6FB7BF",
+        "rgb": [
+          111,
+          183,
+          191
+        ],
+        "share": 0.057,
+        "hue": 186,
+        "sat": 0.42,
+        "val": 0.75,
+        "family": "teal"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 67,
+      "d_val": 0.25,
+      "d_sat": 0.66,
+      "kind": "中差色",
+      "contrast21": 1.36
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_3_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "3",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#EBEEB7",
+        "rgb": [
+          235,
+          238,
+          183
+        ],
+        "share": 0.509,
+        "hue": 63,
+        "sat": 0.23,
+        "val": 0.93,
+        "family": "yellow"
+      },
+      {
+        "hex": "#FE9A76",
+        "rgb": [
+          254,
+          154,
+          118
+        ],
+        "share": 0.486,
+        "hue": 16,
+        "sat": 0.54,
+        "val": 1.0,
+        "family": "orange"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 47,
+      "d_val": 0.07,
+      "d_sat": 0.31,
+      "kind": "中差色",
+      "contrast21": 1.07
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_4_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "4",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#005F8B",
+        "rgb": [
+          0,
+          95,
+          139
+        ],
+        "share": 0.492,
+        "hue": 199,
+        "sat": 1.0,
+        "val": 0.55,
+        "family": "teal"
+      },
+      {
+        "hex": "#F9B99E",
+        "rgb": [
+          249,
+          185,
+          158
+        ],
+        "share": 0.45,
+        "hue": 18,
+        "sat": 0.37,
+        "val": 0.98,
+        "family": "orange"
+      },
+      {
+        "hex": "#C9A99D",
+        "rgb": [
+          201,
+          169,
+          157
+        ],
+        "share": 0.058,
+        "hue": 16,
+        "sat": 0.22,
+        "val": 0.79,
+        "family": "orange"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 179,
+      "d_val": 0.43,
+      "d_sat": 0.63,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.72
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_5_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "5",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#1B5B8B",
+        "rgb": [
+          27,
+          91,
+          139
+        ],
+        "share": 0.499,
+        "hue": 206,
+        "sat": 0.81,
+        "val": 0.55,
+        "family": "blue"
+      },
+      {
+        "hex": "#C5E5FE",
+        "rgb": [
+          197,
+          229,
+          254
+        ],
+        "share": 0.439,
+        "hue": 206,
+        "sat": 0.22,
+        "val": 1.0,
+        "family": "blue"
+      },
+      {
+        "hex": "#ADCFEA",
+        "rgb": [
+          173,
+          207,
+          234
+        ],
+        "share": 0.062,
+        "hue": 207,
+        "sat": 0.26,
+        "val": 0.92,
+        "family": "blue"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 0,
+      "d_val": 0.45,
+      "d_sat": 0.59,
+      "kind": "同类色（靠明度/饱和度拉开）",
+      "contrast21": 1.75
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_6_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "6",
+    "n_colors": 2,
+    "colors": [
+      {
+        "hex": "#455971",
+        "rgb": [
+          69,
+          89,
+          113
+        ],
+        "share": 0.502,
+        "hue": 213,
+        "sat": 0.39,
+        "val": 0.44,
+        "family": "blue"
+      },
+      {
+        "hex": "#EDC9D3",
+        "rgb": [
+          237,
+          201,
+          211
+        ],
+        "share": 0.498,
+        "hue": 343,
+        "sat": 0.15,
+        "val": 0.93,
+        "family": "red"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 130,
+      "d_val": 0.49,
+      "d_sat": 0.24,
+      "kind": "对比色",
+      "contrast21": 2.0
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_7_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "7",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#F8ECC6",
+        "rgb": [
+          248,
+          236,
+          198
+        ],
+        "share": 0.493,
+        "hue": 46,
+        "sat": 0.2,
+        "val": 0.97,
+        "family": "yellow"
+      },
+      {
+        "hex": "#449F90",
+        "rgb": [
+          68,
+          159,
+          144
+        ],
+        "share": 0.439,
+        "hue": 170,
+        "sat": 0.57,
+        "val": 0.62,
+        "family": "teal"
+      },
+      {
+        "hex": "#64AC98",
+        "rgb": [
+          100,
+          172,
+          152
+        ],
+        "share": 0.068,
+        "hue": 163,
+        "sat": 0.42,
+        "val": 0.67,
+        "family": "green"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 124,
+      "d_val": 0.35,
+      "d_sat": 0.37,
+      "kind": "对比色",
+      "contrast21": 1.52
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_8_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "8",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#577F64",
+        "rgb": [
+          87,
+          127,
+          100
+        ],
+        "share": 0.492,
+        "hue": 140,
+        "sat": 0.31,
+        "val": 0.5,
+        "family": "green"
+      },
+      {
+        "hex": "#CEDF9B",
+        "rgb": [
+          206,
+          223,
+          155
+        ],
+        "share": 0.447,
+        "hue": 75,
+        "sat": 0.3,
+        "val": 0.87,
+        "family": "yellow-green"
+      },
+      {
+        "hex": "#C7DA99",
+        "rgb": [
+          199,
+          218,
+          153
+        ],
+        "share": 0.061,
+        "hue": 78,
+        "sat": 0.3,
+        "val": 0.85,
+        "family": "yellow-green"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 65,
+      "d_val": 0.37,
+      "d_sat": 0.01,
+      "kind": "中差色",
+      "contrast21": 1.67
+    }
+  },
+  {
+    "file": "配色分享｜世界公认十大国家级高级感撞色！_9_YANG_来自小红书网页版.jpg",
+    "series": "配色分享｜世界公认十大国家级高级感撞色！",
+    "slide": "9",
+    "n_colors": 3,
+    "colors": [
+      {
+        "hex": "#028E85",
+        "rgb": [
+          2,
+          142,
+          133
+        ],
+        "share": 0.46,
+        "hue": 176,
+        "sat": 0.99,
+        "val": 0.56,
+        "family": "teal"
+      },
+      {
+        "hex": "#FDD4E6",
+        "rgb": [
+          253,
+          212,
+          230
+        ],
+        "share": 0.441,
+        "hue": 334,
+        "sat": 0.16,
+        "val": 0.99,
+        "family": "magenta"
+      },
+      {
+        "hex": "#D0C7D4",
+        "rgb": [
+          208,
+          199,
+          212
+        ],
+        "share": 0.055,
+        "hue": 282,
+        "sat": 0.06,
+        "val": 0.83,
+        "family": "off-white"
+      }
+    ],
+    "frame": null,
+    "harmony": {
+      "d_hue": 158,
+      "d_val": 0.43,
+      "d_sat": 0.83,
+      "kind": "互补色（最强撞色）",
+      "contrast21": 1.7
+    }
+  }
+]

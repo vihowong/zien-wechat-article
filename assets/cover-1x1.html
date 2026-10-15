@@ -7,7 +7,7 @@
   /* 公众号分享方图。必须单独排版并保留中文标题，不要把 2.35:1 大图裁一刀当成方图。
      渲染命令：python scripts/render_html.py cover-1x1.html out-square.png --width 543 --height 544
      背景模式（与 cover-2x1.html 对齐）：mode-photo / mode-clean / mode-yellow /
-     mode-dark / mode-cold / mode-light / mode-card（色卡底色，改 --base 与 --ink）。
+     mode-dark / mode-cold / mode-light / mode-card（配对底色，改 --base 与 --ink）。
      唯一锁定的品牌常量是品牌黄 #E8D91B：任何模式下都要有它在场（3–10%，一处）。 */
   * { box-sizing: border-box; }
   /* 品牌黄令牌（2026-10-14）：唯一锁定的品牌常量。
@@ -44,10 +44,10 @@
   body.mode-light .bgimg { display: none; }
   body.mode-light .scrim { display: none; }
 
-  /* 色卡底色（G 家族，2026-10-12 新增）：底色基调多选之后的主力开关。
-     从 references/palette-library.md 的 60 套色卡里挑一套，把 --base 改成
+  /* 配对底色（G 家族，2026-10-12 新增）：底色基调多选之后的主力开关。
+     从 references/pairing-library.md 的 43 组配对里挑一套，把 --base 改成
      该卡的最暗一格（深底）或主色（主调铺满），--ink 改成文字色。
-     默认值 = 卡 #20 HOMELAND 的深端锚点。品牌黄只放一处。 */
+     默认值 `#192B36` 是一个通用深青底；换成任一配对时把它改成该配对的底色。品牌黄只放一处。 */
   body.mode-card { --base: #192B36; --ink: #FFFFFF; }
   body.mode-card .bg { position: absolute; inset: 0; background-color: var(--base); }
   body.mode-card .bgimg { position: absolute; inset: 0; background: url("bg-buildings.jpg") center/cover no-repeat;
@@ -71,7 +71,7 @@
   body.mode-light .en-title, body.mode-light .foot-en { color: rgba(11,28,54,.72); }
   body.mode-light .rule { background: #021EAA; }
   body.mode-clean .zh-title, body.mode-clean .zh-sub, body.mode-clean .en-title, body.mode-clean .foot-en { color: #0B1C36; }
-  /* G 家族（色卡底色）：文字随 --ink 走；品牌黄固定 #E8D91B，只放一处 */
+  /* G 家族（配对底色）：文字随 --ink 走；品牌黄固定 #E8D91B，只放一处 */
   body.mode-card .zh-title, body.mode-card .zh-sub,
   body.mode-card .en-title { color: var(--ink); }
   body.mode-card .foot-en { color: rgba(255,255,255,.6); }

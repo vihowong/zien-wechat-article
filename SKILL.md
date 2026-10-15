@@ -2,8 +2,8 @@
 name: zien-wechat-article
 description: 撰写、编辑、排版载恩商务（ZIEN）在微信公众号、知乎、百家号、今日头条的文章，产出与账号风格一致的标题候选、封面与配图，并按六套版式轮换排版，以提升点击率与读完率为目标。用于写稿改稿、起标题、做封面、图文配图、排版、留存优化，以及发布前自检与多平台分发。海报、社媒图与短视频请改用 zien-visual-system。
 metadata:
-  version: "1.7.0"
-  updated: "2026-10-14"
+  version: "1.8.0"
+  updated: "2026-10-15"
   maintainer: "载恩国际商务（ZIEN）"
   brand_color: "#E8D91B"
 ---
@@ -32,15 +32,15 @@ metadata:
 
 | 维度 | 锁定值 | 锁定的理由 |
 | --- | --- | --- |
-| 品牌黄（唯一锁定的品牌常量） | `#E8D91B`（满底）／`#F7E486 → #F2C94C`（金色罩）。**任何画面都必须有它在场（3–10%），且不能用别的黄替代** | 与 zien-visual-system 的品牌黄 `#FFD400` 同族；2026-10-12 起升为唯一常量 |
-| 强调色 | 品牌蓝 `#021EAA`（默认）。用于小标题（一/二/三级）、句内强调、往期箭头 | 四平台唯一的识别色；**不再是唯一选项**，可从色卡库另选强调色，品牌黄仍在场即可 |
+| 品牌黄（唯一锁定的品牌常量） | `#E8D91B`（满底）／`#F7E486 → #F2C94C`（金色罩）。**任何画面都必须有它在场（3–10%，一处），且不能用别的黄替代** | 与 zien-visual-system 的品牌黄同值（两个技能已统一）；2026-10-12 起为唯一常量 |
+| 强调色 | 品牌蓝 `#021EAA`（默认）。用于小标题（一/二/三级）、句内强调、往期箭头 | 四平台唯一的识别色；**不再是唯一选项**，可从本篇配对的主色另选，品牌黄仍在场即可 |
 | 正文字号 | `14.5px`（行高 1.8、字距 0.02em、段距 20px） | 2026-09 定稿：比账号历史 14px 略大，比平台基准 17px 小 |
-| 深色文字 | 墨蓝 `#0B1C36` **或**色卡深端锚点（封面 / 深底）／`#1A1A1A`（正文） | 墨蓝 2026-10-12 起降级为深色选项之一，不再是唯一深底 |
+| 深色文字 | 墨蓝 `#0B1C36` **或**本篇配对的底色（封面 / 深底）／`#1A1A1A`（正文） | 墨蓝 2026-10-12 起降级为深色选项之一，不再是唯一深底 |
 | 小字灰 | `#6B7280`，只用于图注、来源、免责声明 | 4.8:1 达标；历史用的 `#B2B2B2` 只有 2.12:1 |
 | 警示红 | `#FF2941`，只做边框或底色，不做文字色 | 3.72:1，够不上正文 4.5:1 门槛 |
 | 链接色 | 平台默认 `#576B95`，不要用品牌蓝 | 让读者分得清"重点"和"可点" |
 | 封面尺寸 | 1276×544（2.35:1）＋ 543×544（1:1），两张都要，方图单独排版 | 方图靠裁图会丢掉中文标题 |
-| 色彩基调 | **底色基调多选**：从 [references/palette-library.md](references/palette-library.md) 的 60 套色卡里按篇选一套，底色／主色／次色都从那 5 个色块里取。**按"篇"换基调，不按"张"换**；品牌黄 `#E8D91B` 是唯一锁定色 | 2026-10-12 起墨蓝解禁——不再有唯一默认基调；品牌黄必须进场，其余跟着题材走 |
+| **色彩基调（本版核心）** | **一篇选一组撞色配对**：从 [references/pairing-library.md](references/pairing-library.md) 的 **43 组**里挑一组，**底色用该组的 B、主色用 A**；品牌黄 `#E8D91B` 另行放在一处 | 2026-10-15 起替换旧的 43 组配对——一组配对天生就是「底色 + 主色」，不用再自己判角色 |
 | 版式轮换 | 六套版式（L1–L6）按篇轮换，相邻两篇不重复；正文 14.5px、色值、图片比例在六套里完全一致 | 换的是形状不是识别度——版式可以一版一换，字号不能一版一变 |
 | 正文配图 | 1.9:1、居中、圆角 8px、每 250–350 字一张 | 跨平台一致性由图片承担 |
 | 结尾三件套 | 免责声明 → 往期推荐（5–6 条）→ 平台引导 | 缺任何一项，老读者的入口就断了 |
@@ -49,13 +49,13 @@ metadata:
 
 **可以随内容演进的部分**：文章类型的结构模板、封面与配图的色彩基调搭配、**六套版式与图形语言（[references/layout-styles.md](references/layout-styles.md)）**、配图种类、参考来源、标题公式与标题候选。**字号、品牌黄 `#E8D91B`、图片比例、封面尺寸永远在这层之外**——版式可以一版一换，字号不能一版一变。
 
-**画面色彩的尺度**（2026-10-12 修订）：**底色基调现在是多选**，从 60 套色卡里按篇选一套，按"篇"换，不按"张"换。
+**画面色彩的尺度**（2026-10-15 修订）：**一篇选一组撞色配对**，按"篇"换，不按"张"换。
 
 - **唯一锁定的品牌常量是品牌黄 `#E8D91B`**：每张封面、每张配图里都要有它，面积 3–10%，集中在一处视觉重心。
-- **墨蓝 `#0B1C36` 已解禁**：它降级为深色选项之一，仍然好用，但不再是默认，也不是必选。品牌蓝 `#021EAA` 同样从"唯一强调色"降为"默认强调色"。
-- **封面**：从 [palette-library.md](references/palette-library.md) 的八个起手式里挑一个（深场荧光／深海青／暗夜粉紫／暖赭／冷调灰蓝／电光青／纸白文档／满黄满底），相邻两篇的底色不重复。
-- **配图**：一篇只用同一套色卡，整组统一；与封面**同卡但分量降一档**（封面深底 → 配图用同卡的中间色做浅底）。
-- **有色角色最多 3 个**：1 主色 + 1 次色 + 品牌黄。
+- **配色来自 43 组配对**：每组已经是「底色 B + 主色 A」，直接取用。实测规则（ΔH ≥100°、ΔV ≥0.30、面积近乎 1:1、一高一低饱和）见 [pairing-library.md](references/pairing-library.md) 第二、三节。
+- **封面**：先按题材定关系（强结论/风险 → 互补色；信息图 → 中差色；安静 → 同类色），再从表里选一组；相邻两篇的配对不重复。
+- **配图**：一篇只用**同一组配对**，整组统一；分量比封面降一档（封面用 B 铺满，配图用 B 做小面积色块 + 纸白底）。
+- **有色角色最多 3 个**：底色 B + 主色 A + 品牌黄。**不要再加第四个彩色**。
 
 要守住的是品牌黄的在场与品牌色的辨识度，不是"底色只能是墨蓝"。深底、浅底、渐变底、色块分层、大留白对比、实拍叠色都可以用，但同一篇里不要来回跳。
 
@@ -152,7 +152,7 @@ F:\文章\
 4. **大纲**：用 [references/writing.md](references/writing.md) 的结构模板，先定 3–6 个小标题，再填内容；小标题尽量写成读者会问的问题。
 5. **撰文**：段落 50–60 字、单段 ≤4 行（手机）、每 250–350 字一张图或一个结论卡；开篇三句用钩子；术语首次出现给英文缩写。留存写作法与完稿自检见 [references/writing.md](references/writing.md)。
 6. **原创度自检**（有参考原文时）：`python scripts/check_originality.py 发布稿.md 原文.txt`，结论为 PASS 再往下走；WARN 就把列出的段落整段重写。
-7. **配图**：先跑 `python assets/stock/pick_stock.py --report` 看还剩多少新图，用 `--plan --n 6` 挑一套**没用过**的素材（定稿后 `--commit --issue <期号>` 记账，保证每期不重复）；再从 [references/palette-library.md](references/palette-library.md) 定色卡与起手式，按 [references/visual-design.md](references/visual-design.md) 出「图片 + 底色 + 文本」三层配图。库里没有的题材用 `python assets/stock/expand_stock.py --query "<英文主题>" --role "<业务线>"` 现抓。图种、比例、图注见 [references/images.md](references/images.md)。
+7. **配图**：先跑 `python assets/stock/pick_stock.py --report` 看还剩多少新图，用 `--plan --n 6` 挑一套**没用过**的素材（定稿后 `--commit --issue <期号>` 记账，保证每期不重复）；再从 [references/pairing-library.md](references/pairing-library.md) 定色卡与起手式，按 [references/visual-design.md](references/visual-design.md) 出「图片 + 底色 + 文本」三层配图。库里没有的题材用 `python assets/stock/expand_stock.py --query "<英文主题>" --role "<业务线>"` 现抓。图种、比例、图注见 [references/images.md](references/images.md)。
 8. **封面**：大图与小图各出一张，**方图必须单独排版**。图文合成用 `assets/cover-photo-2x1.html`（1276×544）与 `assets/cover-photo-1x1.html`（543×544），纯底色/实拍用 `assets/cover-2x1.html` 与 `assets/cover-1x1.html`；四个版式与文案规范见 [references/visual-design.md](references/visual-design.md) 与 [references/titles-and-covers.md](references/titles-and-covers.md)。
 9. **标题候选包**：正文定稿后按 [references/titles-and-covers.md](references/titles-and-covers.md) 出 6–8 个候选（覆盖 ≥4 种动机，各带字数、适合平台、推荐分），存 `标题候选.md`，跑 `python scripts/check_titles.py 标题候选.md`；选定首选后回填元信息与封面主标题。
 10. **排版**：按选定风格生成：`python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html --layout L3`；规格、结构件与六套版式见 [references/typesetting.md](references/typesetting.md) 与 [references/layout-styles.md](references/layout-styles.md)。
@@ -163,23 +163,23 @@ F:\文章\
 
 | 项目 | 值 |
 | --- | --- |
-| 品牌蓝（默认强调色：小标题 / 句内强调 / 往期箭头） | `#021EAA`；2026-10-12 起不再是唯一强调色，可从色卡另选 |
+| 品牌蓝（默认强调色：小标题 / 句内强调 / 往期箭头） | `#021EAA`；2026-10-12 起不再是唯一强调色，可从本篇配对的主色另选 |
 | 正文色 | `rgba(0,0,0,.9)` 或 `#1A1A1A` |
 | 警示红（只做风险提示，不做装饰） | `#FF2941`，且只用于边框/底色，不用于小字正文 |
 | 品牌黄（唯一锁定的品牌常量） | `#E8D91B` / `#F7E486`（金色罩）；**每张画面都要有它，3–10%，一处** |
-| 深色文字（封面 / 深底） | 墨蓝 `#0B1C36` 或色卡深端锚点，或 `#1A1A1A` |
+| 深色文字（封面 / 深底） | 墨蓝 `#0B1C36` 或本篇配对的底色，或 `#1A1A1A` |
 | 小字灰（图注 / 免责声明） | `#6B7280`（4.8:1）；不要再用更浅的 `#B2B2B2` 或 `#9AA0A6` |
 | 链接色 | 保持平台默认 `#576B95`，不要用品牌蓝 |
 | 正文字体 | 平台默认（PingFang SC / 系统黑体栈），不指定特殊字体 |
 | 正文规格 | **14.5px** / 行高 1.8 / 字距 0.02em / 段距 20px / 两端对齐 |
 | 排版风格 | 六套轮换（L1 经典报告 / L2 编号清单 / L3 杂志编者按 / L4 问答解读 / L5 深底章节 / L6 要点前置）；相邻两篇不重复，字号色值不变 |
 | 封面尺寸 | 大图 1276×544（2.35:1）＋ 方图 543×544（1:1），两张都要 |
-| 封面基调（多选，按篇一套） | 深场荧光 / 深海青 / 暗夜粉紫 / 暖赭 / 冷调灰蓝 / 电光青 / 纸白文档 / 满黄满底；每篇选一个，相邻两篇的底色不重复。配方与可引用色卡见 [palette-library.md](references/palette-library.md) |
+| 封面配色（按篇一组） | 从 43 组配对里按题材选一组（强结论→互补色、信息图→中差色、安静→同类色）；相邻两篇不重复。43 组清单见 [pairing-library.md](references/pairing-library.md) |
 | 图文合成版式（2026-10-14 新增） | 封面四式 `mode-panel`（默认）/ `mode-band` / `mode-scrim` / `mode-duotone`；方图三式；正文配图三式。见 [visual-design.md](references/visual-design.md) |
 | 可商用素材库 | `assets/stock/img/`（持续扩充，张数见 `manifest.json`）；Pexels License ＋ CC0 ＋ CC BY，**免署名、无传染性**；授权 `assets/stock/CREDITS.md`，实测 `assets/stock/manifest.json`，运维手册 `assets/stock/README.md` |
 | 素材不重复 | `assets/stock/usage.json` 使用台账 ＋ `pick_stock.py` 选图器：只挑没被往期用过的图，一期一记账 |
 | 素材扩充 | `expand_stock.py`（任意主题联网检索，无需密钥）／`fetch_api.py`（Pexels·Pixabay 免费密钥，批量）／`fetch_stock.py`（人工精选批次）；库内去重用 64 位感知哈希（`DUP_TOL=6`） |
-| 正文配图基调 | **一篇只用一个基调**，且与封面同一套色卡、分量降一档；有色角色最多 3 个（1 主 + 1 次 + 品牌黄）。不做轮转 |
+| 正文配图基调 | **一篇只用一个基调**，且与封面同一组配对、分量降一档；有色角色最多 3 个（1 主 + 1 次 + 品牌黄）。不做轮转 |
 | 正文配图 | 统一 1.9:1、居中、圆角 8px、每 250–350 字一张 |
 | 单篇图片体积预算 | 合计 ≤3MB（历史文章 13.14MB，是反例） |
 | 发布渠道 | 公众号（样式生效）／知乎／百家号／今日头条（样式由平台渲染，图片统一） |
@@ -193,7 +193,7 @@ F:\文章\
 - **留存自检**：开篇钩子、每节末尾的推进钩子、一份可带走的清单或结论卡、结语三段收尾——[references/writing.md](references/writing.md) 的完稿自检 8 条全过。
 - 有参考原文的稿子，`scripts/check_originality.py` 结论为 PASS（16 字窗口实质重合 ≤3 处）。
 - 信息增量：本篇至少 3 个可核验的新增信息点，各自标了来源与日期；与 30 天内的旧文没有重复选题。
-- 画面色彩：封面与配图同一套色卡，**品牌黄 `#E8D91B` 在每张画面里都在场且只在一处（3–10%）**；有色角色 ≤3 个；整组配图只有一个基调。
+- 画面色彩：封面与配图同一组配对，**品牌黄 `#E8D91B` 在每张画面里都在场且只在一处（3–10%）**；有色角色 ≤3 个；整组配图只有一个基调。
 - **图文合成可读性**（2026-10-14 新增）：文字区的实测对比度 **≥4.5:1**（大字 ≥3:1）；**文字不压照片的高频纹理**（文字带与照片主体不重叠）；文字距边缘 ≥4.7%（横图）/ ≥6%（方图）；一张封面只用一张照片。素材从 `assets/stock/` 里选，不要用库外图片。
 - **素材不与往期重复**（2026-10-14 新增）：`python assets/stock/pick_stock.py --report` 确认本期用的图都是没用过的；定稿后 `--commit --issue <期号>` 记账。封面用 `out_size[0] ≥ 1280` 的图，配图 `≥1024`。
 - **品牌黄只在一处定义**（2026-10-14 新增）：`python assets/stock/check_brand_tokens.py --strict` 必须 0 违规。
@@ -213,8 +213,8 @@ F:\文章\
 | 正文排版规格、平台底座事实、历史问题清单 | [references/typesetting.md](references/typesetting.md) |
 | Markdown 排版稿格式、四平台差异与一稿多发顺序 | [references/platforms.md](references/platforms.md) |
 | 选排版风格、轮换规则、结论卡与结构件语法 | [references/layout-styles.md](references/layout-styles.md) |
-| 参考图色彩研究、底色基调解禁、安静区与强调色占比 | [references/visual-composition.md](references/visual-composition.md) |
-| **选配色**：60 套色卡、按角色配色法、八个起手式 | [references/palette-library.md](references/palette-library.md) |
+| 安静区纪律、底色边界、强调色占比 | [references/visual-design.md](references/visual-design.md) 第九节 |
+| **选配色**：43 组撞色配对、实测规则、按角色配色法 | [references/pairing-library.md](references/pairing-library.md) |
 | **做图文封面/配图**：图片+底色+文本三层、Z 型动线、对比度门槛、字号阶梯、叠色归一 | [references/visual-design.md](references/visual-design.md) |
 | **挑可商用素材 / 选本期用图** | [assets/stock/README.md](assets/stock/README.md)、`assets/stock/CREDITS.md`、`assets/stock/manifest.json` |
 | 61 篇语料清单、封面与配图谱系、逐年漂移数据 | [references/account-corpus.md](references/account-corpus.md) |

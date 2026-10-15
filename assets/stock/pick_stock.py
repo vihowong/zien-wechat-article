@@ -76,7 +76,7 @@ def score(row, want_orientation=None, prefer_group=None, prefer_role=None):
         s += 25
     if prefer_role and prefer_role in (row["role"] or ""):
         s += 35
-    s -= row["card_matches"][0]["cost"] * 0.25                # closer palette match = better
+    s -= row["pairing_matches"][0]["cost"] * 0.25             # closer pairing match = better
     return s
 
 
@@ -113,12 +113,12 @@ def show(rows, title):
     print(f"\n{title}")
     for r in rows:
         rec = r["recommend"]
-        m = r["card_matches"][0]
-        base = m["base_dark"] if rec["ink"] == "white" else m["base_light"]
+        m = r["pairing_matches"][0]
         flag = "  ** 需在图注署名（CC BY）**" if needs_credit(r) else ""
         print(f"  {r['slug']:24s} {r['group'][:12]:13s} {r['orientation']:9s} "
               f"{rec['text_side']:5s}/{rec['ink']:5s} c={rec['contrast_raw']:<6} "
-              f"底色 {base}（卡 #{m['no']} {m['name'][:16]}）{flag}")
+              f"配对 P{m['no']}：底色 {m['base']} + 主色 {m['main']}"
+              f"（{m['kind']}，ΔH {m['d_hue']}°）{flag}")
         print(f"      {r['file']}   [{r['license']}]  出处 {r['source_url'][:66]}")
 
 
@@ -172,7 +172,9 @@ def main():
         if not picks:
             print("\nno fresh images match -- expand the library first")
             return
-        print("\n底色建议：同一篇里用同一套色卡，取上面第一张的底色，整组统一。")
+        print("\n用法：整篇只选一组配对（取第一张的建议即可），底色 = 该配对的底色、"
+              "主色 = 该配对的主色；\n      品牌黄 #E8D91B 另外单独放一处，面积 3–10%。"
+              "规则见 references/pairing-library.md。")
         if args.commit:
             if not args.issue:
                 raise SystemExit("--commit needs --issue <id>")

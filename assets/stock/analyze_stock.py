@@ -47,7 +47,7 @@ def group_of(role):
 
 def build():
     sources = S.load_sources()
-    cards = S.load_cards()
+    pairings = S.load_pairings()
     rows, hashes, dups = [], [], []
     for p in sorted(S.IMG.glob("*.jpg")):
         slug = p.stem
@@ -77,7 +77,7 @@ def build():
             "orientation": info["orientation"],
             "dominant": info["dominant"], "zones": info["zones"],
             "recommend": info["recommend"],
-            "card_matches": S.match_cards(info["dominant"], cards),
+            "pairing_matches": S.match_pairings(info["dominant"], pairings),
         })
 
     S.MANIFEST.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -133,21 +133,21 @@ def build():
         rec = r["recommend"]
         dr.text((cx + 6, cy + th + 14),
                 f"{rec['text_side'][:1]}/{rec['ink'][:1]} c={rec['contrast_raw']} "
-                f"#{r['card_matches'][0]['no']}", fill=(150, 200, 255))
+                f"P{r['pairing_matches'][0]['no']}", fill=(150, 200, 255))
     sheet.save(S.HERE / "contact-sheet.jpg", quality=86, optimize=True)
     return rows, dups
 
 
 def report(rows, dups):
     print(f"\n{'slug':24s} {'group':14s} {'orient':9s} {'lic':8s} {'type':6s} {'ink':6s} "
-          f"{'c_raw':6s} {'scrim':6s} top-card")
+          f"{'c_raw':6s} {'scrim':6s} 推荐配对（底色 / 主色）")
     for r in rows:
         rec = r["recommend"]
-        m = r["card_matches"][0]
+        m = r["pairing_matches"][0]
         print(f"{r['slug']:24s} {r['group'][:13]:14s} {r['orientation']:9s} "
               f"{r['license'][:7]:8s} {rec['text_side']:6s} {rec['ink']:6s} "
               f"{rec['contrast_raw']:<6} {str(rec['scrim_alpha_needed']):6s} "
-              f"#{m['no']} {m['name'][:16]}")
+              f"P{m['no']:<2d} {m['base']} / {m['main']}  [{m['kind']}]")
     tot = sum(r["bytes"] for r in rows)
     print(f"\n{len(rows)} images, {tot/1024/1024:.2f} MB")
     print("\ngroups:", dict(Counter(r["group"] for r in rows)))
@@ -180,7 +180,7 @@ if __name__ == "__main__":
                          "bytes": p.stat().st_size,
                          "recommend": {"text_side": "-", "ink": "-", "contrast_raw": "-",
                                        "scrim_alpha_needed": None},
-                         "card_matches": [{"no": "-", "name": "-"}]})
+                         "pairing_matches": [{"no": "-", "base": "-", "main": "-", "kind": "-"}]})
         print(f"{len(rows)} images in library")
         print("groups:", dict(Counter(r["group"] for r in rows)))
     else:

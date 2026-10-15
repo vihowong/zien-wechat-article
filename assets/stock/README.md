@@ -79,7 +79,7 @@ python ../../scripts/render_html.py ../cover-photo-2x1.html out.png --width 1276
 | `scrim_alpha_needed` 为空 | 不需要遮罩＝文字直接能压，画面更干净 |
 | `contrast_raw` 高 | 文字对比度余量大 |
 | 构图方向匹配 | 封面要横构图，不能拿竖图硬裁 |
-| `card_matches[0].cost` 低 | 这张图和某套色卡最配，底色不用另找 |
+| `pairing_matches[0].cost` 低 | 这张图和某组配对最配，底色不用另找 |
 | 同一业务线最多 2 张 | 一期里别全是一样的场景 |
 
 ## 扩充素材：三条路，按需选
@@ -208,3 +208,24 @@ CC BY-SA 要求演绎作品也以 CC BY-SA 发布——等于要求载恩的封�
 **相关性要人工过一眼**：关键词检索会带回语义跑偏的图（例如用 `accounting` 搜到
 「IBM 403 Accounting Machine」这种历史计算机）。`contact-sheet.jpg` 就是为此准备的——
 出图前扫一遍总览，把跑偏的图从 `img/` 删掉并重跑 `analyze_stock.py` 即可。
+
+## 色彩体系：43 组撞色配对（2026-10-15）
+
+素材库的配色建议不再来自旧的 60 套色卡，而是来自 **43 组撞色配对**
+（`assets/inspiration/pairings.json`，规则见 `references/pairing-library.md`）。
+
+每张图的 `manifest.json` 里多了一个字段：
+
+| 字段 | 含义 |
+| --- | --- |
+| `pairing_matches[0].no` | 最贴的配对编号（P1–P43） |
+| `pairing_matches[0].base` | **底色**——直接填进模板的 `--base` |
+| `pairing_matches[0].main` | **主色**——主视觉卡 / 图形主体用它 |
+| `pairing_matches[0].kind` | 关系类型：互补色 / 对比色 / 中差色 / 邻近色 / 同类色 |
+| `pairing_matches[0].d_hue` | 色相差（实测中位 112°，强撞色都在 100° 以上） |
+| `pairing_matches[0].cost` | 越低越贴（脚本把图的 dominant colours 与该配对两色逐色比过） |
+
+**用法**：整批内容只选一组配对（取第一张的建议即可），底色 = `base`、主色 = `main`；
+品牌黄 `#E8D91B` 另外单独放一处，面积 3–10%。
+
+重新计算：`cd assets/stock && python analyze_stock.py`

@@ -30,7 +30,7 @@ IMG = HERE / "img"
 SOURCES = HERE / "sources.json"
 MANIFEST = HERE / "manifest.json"
 USAGE = HERE / "usage.json"
-CARDS = HERE.parent / "inspiration" / "palettes_cards.json"
+PAIRINGS = HERE.parent / "inspiration" / "pairings.json"         # 43 组撞色配对（本版色彩体系）
 
 # ------------------------------------------------------------ export settings
 MAXW = 1400
@@ -384,8 +384,38 @@ def analyze_image(path):
             "dominant": dom, "zones": zones, "recommend": recommend(zones)}
 
 
-def load_cards():
-    return json.loads(CARDS.read_text(encoding="utf-8")) if CARDS.exists() else []
+def load_pairings():
+    """The 43 curated clash pairings (see references/pairing-library.md).
+
+    Replaces the old 60-card palette. Each entry already IS a colour scheme:
+    B (`base`) is the field colour, A (`main`) is the accent, and the harmony
+    metrics were measured from the source cards.
+    """
+    if not PAIRINGS.exists():
+        return []
+    raw = json.loads(PAIRINGS.read_text(encoding="utf-8"))
+    out = []
+    for i, r in enumerate(raw, 1):
+        cs = r.get("colors") or []
+        if len(cs) < 2:
+            continue
+        # 面积最大的两个；较暗的当底色、较亮的当主色（与 pairing-library 的表一致）
+        a, b = cs[0], cs[1]
+        if a["val"] < b["val"]:
+            a, b = b, a
+        out.append({
+            "no": i,
+            "series": r.get("series", ""),
+            "slide": r.get("slide", ""),
+            "main": a["hex"], "main_rgb": a["rgb"],
+            "base": b["hex"], "base_rgb": b["rgb"],
+            "kind": (r.get("harmony") or {}).get("kind", ""),
+            "d_hue": (r.get("harmony") or {}).get("d_hue"),
+            "d_val": (r.get("harmony") or {}).get("d_val"),
+            "share": [a["share"], b["share"]],
+            "all": [c["hex"] for c in cs],
+        })
+    return out
 
 
 BRAND_YELLOW = (232, 217, 27)      # #E8D91B -- the one locked brand constant
@@ -394,27 +424,33 @@ BRAND_YELLOW = (232, 217, 27)      # #E8D91B -- the one locked brand constant
 def is_brand_yellow_family(rgb, tol=110):
     """True if a colour is close enough to the brand yellow to compete with it.
 
-    A base tone in this family would fight the brand accent for attention, so such
-    swatches are never offered as a background -- they are skipped when picking the
-    card's dark/light anchor.
+    A field colour in this family would fight the brand accent for attention, so
+    such a colour is never offered as a background.
     """
     return dist(rgb, BRAND_YELLOW) < tol
 
 
-def match_cards(dom, cards, topn=3):
-    """Best palette cards for this photo, plus a usable dark/light base for each."""
+def match_pairings(dom, pairings, topn=3, want_kind=None):
+    """Which of the 43 pairings best explains this photo?
+
+    Cost = how far the photo's dominant colours sit from the pairing's two
+    colours, weighted by area. Lower is better, exactly like the old matcher --
+    but the answer is now a ready-made scheme (field + accent) rather than a
+    five-swatch ramp you still have to interpret.
+    """
     scored = []
-    for c in cards:
-        sw = [s["rgb"] for s in c["swatches"]]
-        non_yellow = [s for s in c["swatches"] if not is_brand_yellow_family(s["rgb"])]
-        if not non_yellow:                 # an all-yellow card cannot host a base
+    for p in pairings:
+        if is_brand_yellow_family(p["base_rgb"]) or is_brand_yellow_family(p["main_rgb"]):
+            continue                      # cannot host the brand accent
+        if want_kind and p["kind"] != want_kind:
             continue
-        total = sum(min(dist(d["rgb"], s) for s in sw) * d["share"] for d in dom)
-        dark = min(non_yellow, key=lambda s: s["val"])
-        light = max(non_yellow, key=lambda s: s["val"])
-        scored.append((round(total, 1), c["no"], c["name"].split(" ", 1)[1], c["key"],
-                       [s["hex"] for s in c["swatches"]], dark["hex"], light["hex"]))
-    scored.sort()
-    return [{"no": s[1], "name": s[2], "key": s[3], "swatches": s[4],
-             "base_dark": s[5], "base_light": s[6], "cost": s[0]}
-            for s in scored[:topn]]
+        two = [p["main_rgb"], p["base_rgb"]]
+        cost = sum(min(dist(d["rgb"], c) for c in two) * d["share"] for d in dom)
+        scored.append((round(cost, 1), p))
+    scored.sort(key=lambda t: t[0])
+    out = []
+    for cost, p in scored[:topn]:
+        q = dict(p)
+        q["cost"] = cost
+        out.append(q)
+    return out
