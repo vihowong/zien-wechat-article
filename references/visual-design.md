@@ -78,7 +78,7 @@ L1 与 L2 差 2.0 倍、L2 与 L3 差 1.6 倍。**同级之间低于 1.5 倍，�
 | `recommend.contrast_raw` | **≥4.5** 才可以直接压字；低于 4.5 用 `recommend.scrim_alpha_needed` 的遮罩浓度 |
 | `recommend.text_side` | 文字放 `left` 还是 `right`（脚本比过两侧的纹理密度与明度方差） |
 | `recommend.ink` | 用白字还是近黑字（脚本比过两种字的对比度） |
-| `pairing_matches[0]` | 底色用哪组配对——脚本把它和 43 组配对逐色比过，`cost` 越小越配；`base` 填 `--base`、`main` 是主色 |
+| `pairing_matches[0]` | 底色用哪组配对——脚本把它和 59 组配对逐色比过，`cost` 越小越配；`base` 填 `--base`、`main` 是主色 |
 
 例：`hk-skyline-dusk` → `text_side=left, ink=white, contrast_raw=6.51`，
 最配的是配对 **P40**（底色 `#455971` + 主色 `#EDC9D3`，对比色）→ 底色铺 `#455971`、白字，无需遮罩。
@@ -164,8 +164,8 @@ python scripts/render_html.py assets/cover-photo-2x1.html out.png --width 1276 -
    深底留同色暗场、浅底留同色纸白都成立；关键是"同色"。
 
 **底色边界**：底色不再是墨蓝专属，也不再从"品牌色域白名单"里取——
-**从 [pairing-library.md](pairing-library.md) 的 43 组配对里取 B 色**。
-青 / 绿 / 紫 / 品红都已解禁（43 组里它们本来就常见），约束只剩两条：
+**从 [pairing-library.md](pairing-library.md) 的 59 组配对里取 B 色**。
+青 / 绿 / 紫 / 品红都已解禁（59 组里它们本来就常见），约束只剩两条：
 品牌黄必须在场，且不与别的高饱和黄并列做主强调。
 
 > 历史说明：上一版曾把旧参考图的黑底（76–79% 暗部）误读成"深底主导的设计语法"，

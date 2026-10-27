@@ -211,7 +211,7 @@ CC BY-SA 要求演绎作品也以 CC BY-SA 发布——等于要求载恩的封�
 
 ## 色彩体系：43 组撞色配对（2026-10-15）
 
-素材库的配色建议不再来自旧的 60 套色卡，而是来自 **43 组撞色配对**
+素材库的配色建议不再来自旧的 60 套色卡，而是来自 **59 组撞色配对**
 （`assets/inspiration/pairings.json`，规则见 `references/pairing-library.md`）。
 
 每张图的 `manifest.json` 里多了一个字段：

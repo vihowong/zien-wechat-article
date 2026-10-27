@@ -40,7 +40,7 @@ metadata:
 | 警示红 | `#FF2941`，只做边框或底色，不做文字色 | 3.72:1，够不上正文 4.5:1 门槛 |
 | 链接色 | 平台默认 `#576B95`，不要用品牌蓝 | 让读者分得清"重点"和"可点" |
 | 封面尺寸 | 1276×544（2.35:1）＋ 543×544（1:1），两张都要，方图单独排版 | 方图靠裁图会丢掉中文标题 |
-| **色彩基调（本版核心）** | **一篇选一组撞色配对**：从 [references/pairing-library.md](references/pairing-library.md) 的 **43 组**里挑一组，**底色用该组的 B、主色用 A**；品牌黄 `#FFD400` 另行放在一处 | 2026-10-15 起替换旧的 43 组配对——一组配对天生就是「底色 + 主色」，不用再自己判角色 |
+| **色彩基调（本版核心）** | **一篇选一组撞色配对**：从 [references/pairing-library.md](references/pairing-library.md) 的 **59 组**里挑一组，**底色用该组的 B、主色用 A**；品牌黄 `#FFD400` 另行放在一处 | 2026-10-15 起替换旧的 59 组配对——一组配对天生就是「底色 + 主色」，不用再自己判角色 |
 | 版式轮换 | 六套版式（L1–L6）按篇轮换，相邻两篇不重复；正文 14.5px、色值、图片比例在六套里完全一致 | 换的是形状不是识别度——版式可以一版一换，字号不能一版一变 |
 | 正文配图 | 1.9:1、居中、圆角 8px、每 250–350 字一张 | 跨平台一致性由图片承担 |
 | 结尾三件套 | 免责声明 → 往期推荐（5–6 条）→ 平台引导 | 缺任何一项，老读者的入口就断了 |
@@ -52,7 +52,7 @@ metadata:
 **画面色彩的尺度**（2026-10-15 修订）：**一篇选一组撞色配对**，按"篇"换，不按"张"换。
 
 - **唯一锁定的品牌常量是品牌黄 `#FFD400`**：每张封面、每张配图里都要有它，面积 3–10%，集中在一处视觉重心。
-- **配色来自 43 组配对**：每组已经是「底色 B + 主色 A」，直接取用。实测规则（ΔH ≥100°、ΔV ≥0.30、面积近乎 1:1、一高一低饱和）见 [pairing-library.md](references/pairing-library.md) 第二、三节。
+- **配色来自 59 组配对**：每组已经是「底色 B + 主色 A」，直接取用。实测规则（ΔH ≥100°、ΔV ≥0.30、面积近乎 1:1、一高一低饱和）见 [pairing-library.md](references/pairing-library.md) 第二、三节。
 - **封面**：先按题材定关系（强结论/风险 → 互补色；信息图 → 中差色；安静 → 同类色），再从表里选一组；相邻两篇的配对不重复。
 - **配图**：一篇只用**同一组配对**，整组统一；分量比封面降一档（封面用 B 铺满，配图用 B 做小面积色块 + 纸白底）。
 - **有色角色最多 3 个**：底色 B + 主色 A + 品牌黄。**不要再加第四个彩色**。
@@ -174,7 +174,7 @@ F:\文章\
 | 正文规格 | **14.5px** / 行高 1.8 / 字距 0.02em / 段距 20px / 两端对齐 |
 | 排版风格 | 六套轮换（L1 经典报告 / L2 编号清单 / L3 杂志编者按 / L4 问答解读 / L5 深底章节 / L6 要点前置）；相邻两篇不重复，字号色值不变 |
 | 封面尺寸 | 大图 1276×544（2.35:1）＋ 方图 543×544（1:1），两张都要 |
-| 封面配色（按篇一组） | 从 43 组配对里按题材选一组（强结论→互补色、信息图→中差色、安静→同类色）；相邻两篇不重复。43 组清单见 [pairing-library.md](references/pairing-library.md) |
+| 封面配色（按篇一组） | 从 59 组配对里按题材选一组（强结论→互补色、信息图→中差色、安静→同类色）；相邻两篇不重复。59 组清单见 [pairing-library.md](references/pairing-library.md) |
 | 图文合成版式（2026-10-14 新增） | 封面四式 `mode-panel`（默认）/ `mode-band` / `mode-scrim` / `mode-duotone`；方图三式；正文配图三式。见 [visual-design.md](references/visual-design.md) |
 | 可商用素材库 | `assets/stock/img/`（持续扩充，张数见 `manifest.json`）；Pexels License ＋ CC0 ＋ CC BY，**免署名、无传染性**；授权 `assets/stock/CREDITS.md`，实测 `assets/stock/manifest.json`，运维手册 `assets/stock/README.md` |
 | 素材不重复 | `assets/stock/usage.json` 使用台账 ＋ `pick_stock.py` 选图器：只挑没被往期用过的图，一期一记账 |
@@ -214,7 +214,7 @@ F:\文章\
 | Markdown 排版稿格式、四平台差异与一稿多发顺序 | [references/platforms.md](references/platforms.md) |
 | 选排版风格、轮换规则、结论卡与结构件语法 | [references/layout-styles.md](references/layout-styles.md) |
 | 安静区纪律、底色边界、强调色占比 | [references/visual-design.md](references/visual-design.md) 第九节 |
-| **选配色**：43 组撞色配对、实测规则、按角色配色法 | [references/pairing-library.md](references/pairing-library.md) |
+| **选配色**：59 组撞色配对、实测规则、按角色配色法 | [references/pairing-library.md](references/pairing-library.md) |
 | **做图文封面/配图**：图片+底色+文本三层、Z 型动线、对比度门槛、字号阶梯、叠色归一 | [references/visual-design.md](references/visual-design.md) |
 | **挑可商用素材 / 选本期用图** | [assets/stock/README.md](assets/stock/README.md)、`assets/stock/CREDITS.md`、`assets/stock/manifest.json` |
 | 61 篇语料清单、封面与配图谱系、逐年漂移数据 | [references/account-corpus.md](references/account-corpus.md) |

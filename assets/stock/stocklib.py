@@ -30,7 +30,7 @@ IMG = HERE / "img"
 SOURCES = HERE / "sources.json"
 MANIFEST = HERE / "manifest.json"
 USAGE = HERE / "usage.json"
-PAIRINGS = HERE.parent / "inspiration" / "pairings.json"         # 43 组撞色配对（本版色彩体系）
+PAIRINGS = HERE.parent / "inspiration" / "pairings.json"         # 59 组撞色配对（本版色彩体系）
 
 # ------------------------------------------------------------ export settings
 MAXW = 1400
