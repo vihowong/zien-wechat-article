@@ -72,6 +72,8 @@ python ../../scripts/render_html.py ../cover-photo-2x1.html out.png --width 1276
 
 第 5 步：下次写文章时 `--report` 会显示"还能撑几期"。少于 3 期就先补货。
 
+**记账方法（2026-12-10 修订，审计 M15／C11）**：定稿后用台账 slug 并集＋各期 gen 脚本双重交叉核对＋直接写入 `usage.json` 记账。`pick_stock --commit` 只记它自己 `--plan` 选出的图，与实际用图不符（11-30 篇 plan 选 6 张、实际 7 张；12-07 篇 plan 选 7 张、留 0 张），不要只靠它记账。
+
 选图器打分的依据是设计规则，不是随机：
 
 | 加分项 | 为什么 |

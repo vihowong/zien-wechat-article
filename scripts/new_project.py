@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""为文章项目创建标准目录（所有文章项目统一放在 F:\\文章 下，一个项目一个文件夹）。
+"""为文章项目创建标准目录（所有文章项目统一放在 ~/workspace/文章/ 下，一个项目一个文件夹）。
 
-目录分两层：`F:\\文章\\<栏目>\\<YYYY-MM-DD>_<主题关键词>\\`
+目录分两层：`~/workspace/文章/<栏目>/<YYYY-MM-DD>_<主题关键词>/`
 
 - 栏目：内容所属的专栏，默认 `载恩国际公众号`（其它见 --column）。
 - 项目：`YYYY-MM-DD_主题关键词`——日期在前便于按时间排序，主题关键词用中文短语，
@@ -11,7 +11,7 @@
     python new_project.py 香港财务报告准则HKFRS
     python new_project.py 香港利得税指南 --date 2026-10-08
     python new_project.py 通用AI技能分类清单 --column AI技能专栏
-    python new_project.py --root D:\\文章 某主题        # 换根目录（默认 F:\\文章）
+    python new_project.py --root ~/workspace/文章 某主题        # 换根目录（默认 ~/workspace/文章）
 """
 
 import argparse
@@ -20,7 +20,7 @@ import re
 import sys
 from pathlib import Path
 
-DEFAULT_ROOT = Path(r"F:\文章")
+DEFAULT_ROOT = Path.home() / "workspace" / "文章"
 DEFAULT_COLUMN = "载恩国际公众号"
 SUBDIRS = ["封面", "配图", "素材", "_工作文件"]
 
@@ -35,9 +35,9 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
-    ap = argparse.ArgumentParser(description="创建文章项目目录（默认 F:\\文章）")
+    ap = argparse.ArgumentParser(description="创建文章项目目录（默认 ~/workspace/文章）")
     ap.add_argument("topic", help="主题关键词，例如 香港财务报告准则HKFRS")
-    ap.add_argument("--root", default=str(DEFAULT_ROOT), help="项目根目录，默认 F:\\文章")
+    ap.add_argument("--root", default=str(DEFAULT_ROOT), help="项目根目录，默认 ~/workspace/文章")
     ap.add_argument("--column", default=DEFAULT_COLUMN,
                     help=f"栏目（根目录下的专栏文件夹），默认 {DEFAULT_COLUMN}")
     ap.add_argument("--date", default=dt.date.today().isoformat(), help="日期，默认今天")

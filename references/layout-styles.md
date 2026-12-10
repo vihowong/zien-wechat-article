@@ -57,11 +57,11 @@
 ## 三、怎么选（三步，别凭手感）
 
 1. **看题材**：先按上表右列匹配，得到 2 个候选。
-2. **看最近用过的**：`python scripts/pick_layout.py` 会读 `F:\文章` 里最近几篇的元信息，告诉你哪套刚用过、哪套最久没用。
+2. **看最近用过的**：`python scripts/pick_layout.py` 会读 `~/workspace/文章` 里最近几篇的元信息，告诉你哪套刚用过、哪套最久没用。
 3. **写进元信息**：在 `发布稿.md` 的 `>` 块里写一行 `> 排版风格：L3 杂志编者按`，再按 ID 生成 HTML。这一行是下一篇轮换判断的依据，**不要省**。
 
 ```bash
-python scripts/pick_layout.py                          # 看历史 + 推荐（默认扫 F:\文章）
+python scripts/pick_layout.py                          # 看历史 + 推荐（默认扫 ~/workspace/文章）
 python scripts/pick_layout.py --column AI技能专栏        # 只看某个栏目
 python scripts/md_to_wechat_html.py 发布稿.md 公众号粘贴版.html --layout L3
 python scripts/audit_article.py 公众号粘贴版.html

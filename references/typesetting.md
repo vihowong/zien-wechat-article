@@ -92,7 +92,7 @@
 ## 五、落地方式
 
 - **推荐**：复制 `assets/article-template.html` 的段落块，替换文字，再整段粘进公众号编辑器。模板用的是内联 `style`，因为公众号编辑器会丢弃 `<style>` 与 `class`，只保留内联样式。
-- 更省事的路径：先写 Markdown 排版稿（格式见 [platforms.md](platforms.md)），再跑 `python scripts/md_to_wechat_html.py 排版稿.md 粘贴版.html` 得到内联样式 HTML，浏览器打开后全选复制、粘进公众号编辑器。
+- 更省事的路径：先写 Markdown 排版稿（格式见 [platforms.md](platforms.md)），再跑 `python scripts/md_to_wechat_html.py 排版稿.md 粘贴版.html` 得到内联样式 HTML，浏览器打开后全选复制、粘进公众号编辑器。粘贴版 HTML 全部图片 base64 内联、0 相对路径、空文件夹独立验证（`scripts/inline_images.py`，原地工作、先备份相对路径原版再内联；`md_to_wechat_html.py` 本身不内联 base64）。粘贴版内免责声明与平台引导无可见标题行（13px 灰色小字），属 `md_to_wechat_html.py` 既有行为，内容本身在版内。
 - 直接在编辑器里手排时：字号下拉通常没有 14.5px，**用内联样式粘贴（推荐）**；实在要手排，选 15px 或 16px 都不要紧，但不要再用 12–13px 当正文。行距选 1.75 或 2；段距用"段后距"统一设置，不要用空行。
 - 图片统一居中；不要逐张手调尺寸，用"宽 100%"。
 - 正文里不要留任何"来源样式"：粘贴后选中全文 → 清除格式 → 再套规格。

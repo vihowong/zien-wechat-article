@@ -18,7 +18,7 @@ import re
 import sys
 from pathlib import Path
 
-DEFAULT_ROOT = Path(r"F:\文章")
+DEFAULT_ROOT = Path.home() / "workspace" / "文章"
 
 LAYOUTS = {
     "L1": "经典报告", "L2": "编号清单", "L3": "杂志编者按",
@@ -115,7 +115,7 @@ def main():
     except Exception:
         pass
     ap = argparse.ArgumentParser(description="排版风格轮换建议")
-    ap.add_argument("--root", default=str(DEFAULT_ROOT), help="文章根目录，默认 F:\\文章")
+    ap.add_argument("--root", default=str(DEFAULT_ROOT), help="文章根目录，默认 ~/workspace/文章")
     ap.add_argument("--column", help="只看某个栏目，如 载恩国际公众号")
     ap.add_argument("--recent", type=int, default=6, help="回看最近几篇，默认 6")
     ap.add_argument("--type", dest="genre", help="本篇题材关键词，如 清单 / 税制 / 答疑 / 指南")
